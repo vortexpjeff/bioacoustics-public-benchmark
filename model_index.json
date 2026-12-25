@@ -481,8 +481,8 @@
       "zenodo_record_url": "https://zenodo.org/record/25640415"
     }
   ],
-  "index_revision": 12,
-  "updated_at_utc": "2026-12-25T20:25:17Z",
+  "index_revision": 13,
+  "updated_at_utc": "2026-12-25T20:26:37Z",
   "shared_backbone_contract": {
     "name": "Google Perch 2.0 (Perch v2, TensorFlow 2 CPU release)",
     "checkpoint_identifier": "google/bird-vocalization-classifier/tensorFlow2/perch_v2_cpu/1",
@@ -511,5 +511,17 @@
       "sample_rate": 32000,
       "merge_gap_samples": 0
     }
+  },
+  "zenodo_concept_doi": "10.5281/zenodo.25640433",
+  "zenodo_version_doi": "10.5281/zenodo.25640434",
+  "zenodo_record_id": 25640434,
+  "zenodo_record_url": "https://zenodo.org/record/25640434",
+  "zenodo": {
+    "concept_doi": "10.5281/zenodo.25640433",
+    "version_doi": "10.5281/zenodo.25640434",
+    "record_id": 25640434,
+    "record_url": "https://zenodo.org/record/25640434",
+    "github_release_url": "https://github.com/vortexpjeff/bioacoustics-public-benchmark/releases/tag/bioacoustics-public-benchmark-v1.0",
+    "huggingface_url": "https://huggingface.co/datasets/TheVortexProject/bioacoustics-public-benchmark"
   }
 }

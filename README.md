@@ -15,6 +15,8 @@ tags:
 
 # The Vortex Project — Bioacoustics Public Provenance & Evaluation Manifest
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25640433.svg)](https://doi.org/10.5281/zenodo.25640433)
+
 This dataset is a **public provenance and evaluation-protocol reference** for the four current Perch 2 bioacoustics research releases (with PigNet V4 active and InsectNet 0.4.0 + FrogNet 0.2.0 + ChickenNet 0.3.0 selected as spring candidates, not yet deployed) and three offline research prototypes (DogNet, DuckNet, GoatNet). It is not a redistribution of private field audio or private local training manifests.
 
 ## What is here
@@ -89,6 +91,10 @@ assert np.allclose(score, z["expected_scores"])
 5. Treat the continuous-activation report as an aggregate snapshot: field activation load is unlabelled; random-control results are an unbiased activation sample, not confirmed false positives; reviewed-negative-style candidate rates come from decision-form `absent` states with certainty confirmed; non-target/pre-filled absences may not be independently adjudicated; they are candidate-enriched convenience sets, not continuous FPR.
 
 ## Citation
+
+**Concept DOI:** [10.5281/zenodo.25640433](https://doi.org/10.5281/zenodo.25640433)  
+**Version DOI:** [10.5281/zenodo.25640434](https://doi.org/10.5281/zenodo.25640434)  
+**Zenodo record:** <https://zenodo.org/record/25640434>
 
 The Vortex Project (2026). *Bioacoustics Public Provenance & Evaluation Manifest* [Data set]. Hugging Face. Include the model release IDs and the dataset citations in `sources.json` / model repositories when using the underlying datasets.
 

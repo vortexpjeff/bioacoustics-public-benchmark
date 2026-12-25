@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "hub_repository": "TheVortexProject/bioacoustics-public-benchmark",
+  "hub_type": "dataset",
+  "hub_commit": "24c2874241189ec87bc67d3be4ae69a6ef278620",
+  "hub_readme_sha256": "a8b99e7d420e0688ff57d26cc03158fcec860bfa9ac214f545df9d71de1ca21f",
+  "zenodo_concept_doi": "10.5281/zenodo.25640433",
+  "zenodo_version_doi": "10.5281/zenodo.25640434",
+  "zenodo_record_id": "25640434",
+  "zenodo_record_url": "https://zenodo.org/record/25640434",
+  "verification": "full-byte mirror sync verified against Hugging Face after Zenodo DOI/citation sync"
+}
