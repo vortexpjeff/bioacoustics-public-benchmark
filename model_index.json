@@ -1,0 +1,499 @@
+{
+  "schema": "vortex_bioacoustics_public_model_index_v1",
+  "generated_at_utc": "2026-12-16T04:36:09.665826+00:00",
+  "models": [
+    {
+      "release_id": "insectnet-research-0.3.0-perch2",
+      "model_family": "InsectNet",
+      "runtime_slug": "insectnet-dev2-field-probe",
+      "bundle_id": "ff8d28f5e8d0416eb63e7b958b6b950b69dd89a0baca0089f399b20cbc3c529f",
+      "class_name": "insect_present",
+      "research_thresholds": {
+        "cicada": 0.11,
+        "insect_present": 0.85,
+        "orthoptera": 0.86
+      },
+      "field_review_threshold": 0.9995,
+      "samples": 6097,
+      "source_artifact_sha256": "9cd5f753db357220a180ead0d13019d46f69d469898b9a88bfdb12ca38fecf14",
+      "logical_dataset_hash": "825c40602fe65611c3bef36c4fc8f7b120913b62a56728b355ccf8f775e178a5",
+      "training_manifest_jsonl_sha256": "0904e001b988d03a66c402aee884f7f6a9404240bc7f33c28fc38e2822c650ee",
+      "source_repository": "https://github.com/vortexpjeff/insectnet",
+      "source_tag": "insectnet-research-0.3.0-perch2",
+      "license": "CC BY-NC-SA 4.0",
+      "release_kind": "public_noncommercial_exact_deployed_review_bundle",
+      "status": "Historical release; superseded by insectnet-research-0.4.0-perch2; bundle retained as provenance; not the current field probe.",
+      "model_family_key": "insectnet",
+      "hub_repository": "TheVortexProject/insectnet-research-0.3.0-perch2",
+      "release_summaries_dir": "release_summaries/insectnet",
+      "backbone_contract_id": "perch2-cpu-5s-32khz-mono-v1",
+      "downloadable_npz_weights": {
+        "format": "bundle/weights.npz",
+        "labels": [
+          "insect_present"
+        ],
+        "npz_keys": [
+          "scaler_mean",
+          "scaler_scale",
+          "coef",
+          "intercept"
+        ],
+        "load_rule": "numpy.load(..., allow_pickle=False)",
+        "note": "The public NPZ contains the binary broad-head linear parameters only; subtype metrics below/elsewhere are summary-only unless listed as downloadable."
+      },
+      "summary_only_metric_labels": [
+        "cicada",
+        "orthoptera"
+      ],
+      "deployment_status": "historical"
+    },
+    {
+      "release_id": "chickennet-research-0.2.0-perch2",
+      "model_family": "ChickenNet",
+      "runtime_slug": "chickennet-dev2-field-probe",
+      "bundle_id": "d81cd5aee82176065f79abe4ae19db69f5c52c0ca4818d43fd981bf7781dcc41",
+      "class_name": "chicken_vocalization_present",
+      "research_thresholds": {
+        "chicken_crow": 0.23,
+        "chicken_other_vocalization": 0.58,
+        "chicken_vocalization_present": 0.47
+      },
+      "field_review_threshold": 0.9999,
+      "samples": 5492,
+      "source_artifact_sha256": "d1595cc65a484ea963172dcc3c8d4b20e0fb6fbc0771883b40105b77668d6686",
+      "logical_dataset_hash": "eae3953337fa2014596d5e95f0c63387421366196fed38888a5723da01f33935",
+      "training_manifest_jsonl_sha256": "afe315fcb4f6f8a096ea45a0cc20c6b86256b868b7f5e5589257aec8a228d1d5",
+      "source_repository": "https://github.com/vortexpjeff/chickennet",
+      "source_tag": "chickennet-research-0.2.0-perch2",
+      "license": "CC BY-NC-SA 4.0",
+      "release_kind": "public_noncommercial_exact_deployed_review_bundle",
+      "status": "Historical release; superseded by chickennet-research-0.3.0-perch2; bundle retained as provenance; not the current field probe.",
+      "model_family_key": "chickennet",
+      "hub_repository": "TheVortexProject/chickennet-research-0.2.0-perch2",
+      "release_summaries_dir": "release_summaries/chickennet",
+      "backbone_contract_id": "perch2-cpu-5s-32khz-mono-v1",
+      "downloadable_npz_weights": {
+        "format": "bundle/weights.npz",
+        "labels": [
+          "chicken_vocalization_present"
+        ],
+        "npz_keys": [
+          "scaler_mean",
+          "scaler_scale",
+          "coef",
+          "intercept"
+        ],
+        "load_rule": "numpy.load(..., allow_pickle=False)",
+        "note": "The public NPZ contains the binary broad-head linear parameters only; subtype metrics below/elsewhere are summary-only unless listed as downloadable."
+      },
+      "summary_only_metric_labels": [
+        "chicken_crow",
+        "chicken_other_vocalization"
+      ],
+      "deployment_status": "historical"
+    },
+    {
+      "release_id": "pignet-research-0.3.0-perch2",
+      "model_family": "PigNet",
+      "runtime_slug": "pignet-v3-research-candidate",
+      "bundle_id": "91321ea5533456443d180296506ad0428f07a36958deaa442d1299a88288fdcf",
+      "class_name": "pig_vocalization_present",
+      "research_thresholds": {
+        "pig_vocalization_present": 0.37692097058561097
+      },
+      "field_review_threshold": 0.37692097058561097,
+      "samples": 13362,
+      "source_artifact_sha256": "b3a146dfac2b96ee3fc50e3986f9b0de11bfb347ee1a8442877507a3028910ea",
+      "logical_dataset_hash": "f9c33da58900ca42be53e03ec4c4becfda2bf75848485a688bd1abd5786bd2b5",
+      "training_manifest_jsonl_sha256": "afa8a478a816f778715623e63e971fcb3b8a94ad21d27b84f0334312e8d2f8a2",
+      "source_repository": "https://github.com/vortexpjeff/pignet",
+      "source_tag": "pignet-research-0.3.0-perch2",
+      "license": "CC BY-NC-SA 4.0",
+      "release_kind": "public_noncommercial_research_candidate",
+      "status": "Historical release; superseded by pignet-research-0.4.0-perch2 (active PigNet field probe). Bundle retained as provenance; not current.",
+      "model_family_key": "pignet",
+      "hub_repository": "TheVortexProject/pignet-research-0.3.0-perch2",
+      "release_summaries_dir": "release_summaries/pignet",
+      "backbone_contract_id": "perch2-cpu-5s-32khz-mono-v1",
+      "downloadable_npz_weights": {
+        "format": "bundle/weights.npz",
+        "labels": [
+          "pig_vocalization_present"
+        ],
+        "npz_keys": [
+          "scaler_mean",
+          "scaler_scale",
+          "coef",
+          "intercept"
+        ],
+        "load_rule": "numpy.load(..., allow_pickle=False)",
+        "note": "The public NPZ contains the binary broad-head linear parameters only; subtype metrics below/elsewhere are summary-only unless listed as downloadable."
+      },
+      "summary_only_metric_labels": [],
+      "deployment_status": "historical"
+    },
+    {
+      "release_id": "frognet-research-0.1.0-perch2",
+      "model_family": "FrogNet",
+      "runtime_slug": "frognet-dev4-field-probe",
+      "bundle_id": "db54359b42526010a2e7782837d2ff8a5e7d98beeebba9214211a2ee83572fa8",
+      "class_name": "frog_present",
+      "research_thresholds": null,
+      "field_review_threshold": 0.95,
+      "samples": 7505,
+      "source_artifact_sha256": "7d4b706163addae41008d7685945678082562c213f02e0f3bee289a9fcbd2a39",
+      "logical_dataset_hash": "9e086599c55dd698f60bb43ac18944ef602b8ebd5decc091e48dea5588bba245",
+      "training_manifest_jsonl_sha256": "b65fc499de40c58b8f85e9274a620a9e8e446ad501a7eaacd024d1e77024c90e",
+      "source_repository": "https://github.com/vortexpjeff/frognet",
+      "source_tag": "frognet-research-0.1.0-perch2",
+      "license": "cc-by-nc-sa-4.0",
+      "release_kind": "public_prerelease_noncommercial_research_field_probe",
+      "status": "Historical release; superseded by frognet-research-0.2.0-perch2; bundle retained as provenance; not the current field probe.",
+      "model_family_key": "frognet",
+      "hub_repository": "TheVortexProject/frognet-research-0.1.0-perch2",
+      "release_summaries_dir": "release_summaries/frognet",
+      "backbone_contract_id": "perch2-cpu-5s-32khz-mono-v1",
+      "downloadable_npz_weights": {
+        "format": "bundle/weights.npz",
+        "labels": [
+          "frog_present"
+        ],
+        "npz_keys": [
+          "scaler_mean",
+          "scaler_scale",
+          "coef",
+          "intercept"
+        ],
+        "load_rule": "numpy.load(..., allow_pickle=False)",
+        "note": "The public NPZ contains the binary broad-head linear parameters only; subtype metrics below/elsewhere are summary-only unless listed as downloadable."
+      },
+      "summary_only_metric_labels": [],
+      "deployment_status": "historical; FrogNet inactive"
+    },
+    {
+      "release_id": "dognet-research-0.1.0-perch2",
+      "model_family": "DogNet",
+      "runtime_slug": "dognet-research-candidate",
+      "bundle_id": "597f0c6211e1394c4e3ae044837ccfe7189c4964d12bedd1e63b970fabc0fbae",
+      "class_name": "dog_vocalization_present",
+      "research_thresholds": {
+        "dog_vocalization_present": 0.57
+      },
+      "field_review_threshold": null,
+      "samples": 2933,
+      "source_artifact_sha256": "68c92f91c1f2755bef8bbeb830080be3708dd2bbb872333e95ae3c6b82cb8756",
+      "logical_dataset_hash": "bec94dea0ed6ac2e9cd5835fb153ec084165383b54519b600f6b785bd3488863",
+      "training_manifest_jsonl_sha256": "39714ccc2d7dfffa528b6dd8238082e3e4f28b876450905d5bd9bbba00bd6a0b",
+      "source_repository": "https://github.com/vortexpjeff/dognet",
+      "source_tag": "dognet-research-0.1.0-perch2",
+      "license": "CC BY-NC-SA 4.0",
+      "release_kind": "offline_research_prototype_not_deployed",
+      "status": "Offline research prototype; not deployed; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
+      "model_family_key": "dognet",
+      "hub_repository": "TheVortexProject/dognet-research-0.1.0-perch2",
+      "release_summaries_dir": "release_summaries/dognet",
+      "backbone_contract_id": "perch2-cpu-5s-32khz-mono-v1",
+      "downloadable_npz_weights": {
+        "format": "bundle/weights.npz",
+        "labels": [
+          "dog_vocalization_present"
+        ],
+        "npz_keys": [
+          "scaler_mean",
+          "scaler_scale",
+          "coef",
+          "intercept"
+        ],
+        "load_rule": "numpy.load(..., allow_pickle=False)",
+        "note": "Binary broad-head linear parameters only; offline research prototype, not a deployed field bundle."
+      },
+      "summary_only_metric_labels": [],
+      "deployment_status": "not_deployed",
+      "field_validation": "none",
+      "local_negative_status": "no_explicit_local_negatives"
+    },
+    {
+      "release_id": "ducknet-research-0.1.0-perch2",
+      "model_family": "DuckNet",
+      "runtime_slug": "ducknet-research-candidate",
+      "bundle_id": "d1accae9b5d739c3c39c0e15682fb533689c05e4586e1a0cb46bae669b6da0db",
+      "class_name": "duck_vocalization_present",
+      "research_thresholds": {
+        "duck_vocalization_present": 0.63
+      },
+      "field_review_threshold": null,
+      "samples": 2994,
+      "source_artifact_sha256": "aa5b176e46f7a78edd50ed51e91987acd9858e5c787fb83311d051b1eb0c6568",
+      "logical_dataset_hash": "754a59a27ad847afd2c711e3ae130f2816a347afe3ed2e20bb7fec28db4b8f8e",
+      "training_manifest_jsonl_sha256": "d187547ccc4deb0000036907de3b487edc2fc45c0f0c56c36b406dc9d06732f2",
+      "source_repository": "https://github.com/vortexpjeff/ducknet",
+      "source_tag": "ducknet-research-0.1.0-perch2",
+      "license": "CC BY-NC-SA 4.0",
+      "release_kind": "offline_research_prototype_not_deployed",
+      "status": "Offline research prototype; not deployed; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
+      "model_family_key": "ducknet",
+      "hub_repository": "TheVortexProject/ducknet-research-0.1.0-perch2",
+      "release_summaries_dir": "release_summaries/ducknet",
+      "backbone_contract_id": "perch2-cpu-5s-32khz-mono-v1",
+      "downloadable_npz_weights": {
+        "format": "bundle/weights.npz",
+        "labels": [
+          "duck_vocalization_present"
+        ],
+        "npz_keys": [
+          "scaler_mean",
+          "scaler_scale",
+          "coef",
+          "intercept"
+        ],
+        "load_rule": "numpy.load(..., allow_pickle=False)",
+        "note": "Binary broad-head linear parameters only; offline research prototype, not a deployed field bundle."
+      },
+      "summary_only_metric_labels": [],
+      "deployment_status": "not_deployed",
+      "field_validation": "none",
+      "local_negative_status": "no_explicit_local_negatives"
+    },
+    {
+      "release_id": "goatnet-research-0.1.0-perch2",
+      "model_family": "GoatNet",
+      "runtime_slug": "goatnet-research-candidate",
+      "bundle_id": "4875c3ab61a1fecedaa0a75451e46b3ec9396ca9abd72567902da6a97f289990",
+      "class_name": "goat_vocalization_present",
+      "research_thresholds": {
+        "goat_vocalization_present": 0.63
+      },
+      "field_review_threshold": null,
+      "samples": 3617,
+      "source_artifact_sha256": "334a55eee6f17bbbb8e5ed7c6a714c83ae87def9e15ae4e3e6e92b0232ba837f",
+      "logical_dataset_hash": "1301217f2223142fa43601b53c7f0db285f5b23876b3e27dd349df64229f3523",
+      "training_manifest_jsonl_sha256": "ba683011aebb49609976cbc211663d9acd8e5a092dc06fd3cba25d0332558aed",
+      "source_repository": "https://github.com/vortexpjeff/goatnet",
+      "source_tag": "goatnet-research-0.1.0-perch2",
+      "license": "CC BY-NC-SA 4.0",
+      "release_kind": "offline_research_prototype_not_deployed",
+      "status": "Offline research prototype; not deployed; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
+      "model_family_key": "goatnet",
+      "hub_repository": "TheVortexProject/goatnet-research-0.1.0-perch2",
+      "release_summaries_dir": "release_summaries/goatnet",
+      "backbone_contract_id": "perch2-cpu-5s-32khz-mono-v1",
+      "downloadable_npz_weights": {
+        "format": "bundle/weights.npz",
+        "labels": [
+          "goat_vocalization_present"
+        ],
+        "npz_keys": [
+          "scaler_mean",
+          "scaler_scale",
+          "coef",
+          "intercept"
+        ],
+        "load_rule": "numpy.load(..., allow_pickle=False)",
+        "note": "Binary broad-head linear parameters only; offline research prototype, not a deployed field bundle."
+      },
+      "summary_only_metric_labels": [],
+      "deployment_status": "not_deployed",
+      "field_validation": "none",
+      "local_negative_status": "no_explicit_local_negatives"
+    },
+    {
+      "release_id": "pignet-research-0.4.0-perch2",
+      "model_family": "PigNet",
+      "runtime_slug": "pignet-v4-field-probe",
+      "bundle_id": "4cd1baba7425354e5e65d43a9707fa556354aa93eaa5ac59b75b6b701c15d517",
+      "class_name": "pig_vocalization_present",
+      "research_thresholds": {
+        "pig_vocalization_present": 0.8
+      },
+      "field_review_threshold": 0.8,
+      "samples": 16570,
+      "source_artifact_sha256": "aad14b4751ad34d6955429b893c50ec09de05d1845e960f9c3bdce2ae269f63b",
+      "logical_dataset_hash": "7e4f2ca316490c270357ba852e8fc8de293a530787089b4af0eec13543a556f1",
+      "training_manifest_jsonl_sha256": "5ddbc4e5b761322711c67f030a4aca3033edeb26edb4ccbdd4beaf59fd9fb37b",
+      "source_repository": "https://github.com/vortexpjeff/pignet",
+      "source_tag": "pignet-research-0.4.0-perch2",
+      "license": "CC BY-NC-SA 4.0",
+      "release_kind": "public_noncommercial_active_field_probe",
+      "status": "Active review-only field probe; exact public bundle deployed at threshold 0.80; not calibrated; new local dog/other negatives; prior 0.3.0 historical.",
+      "model_family_key": "pignet",
+      "hub_repository": "TheVortexProject/pignet-research-0.4.0-perch2",
+      "release_summaries_dir": "release_summaries/pignet-v4",
+      "backbone_contract_id": "perch2-cpu-5s-32khz-mono-v1",
+      "downloadable_npz_weights": {
+        "format": "bundle/weights.npz",
+        "labels": [
+          "pig_vocalization_present"
+        ],
+        "npz_keys": [
+          "scaler_mean",
+          "scaler_scale",
+          "coef",
+          "intercept"
+        ],
+        "load_rule": "numpy.load(..., allow_pickle=False)",
+        "note": "Binary broad-head linear parameters; exact active PigNet V4 field bundle."
+      },
+      "summary_only_metric_labels": []
+    },
+    {
+      "release_id": "frognet-research-0.2.0-perch2",
+      "model_family": "FrogNet",
+      "runtime_slug": "frognet-dev5-field-probe",
+      "bundle_id": "ba30c573e36de63be1989149f6c16b929ada2c17459f1b8485fa0b8afeaabc28",
+      "class_name": "frog_present",
+      "research_thresholds": {
+        "frog_present": 0.9
+      },
+      "field_review_threshold": 0.9,
+      "samples": 12794,
+      "source_artifact_sha256": "ca53c5369a31f31bf642fc30a9bf1a450ae9157d4df253b0803b12f685a7318e",
+      "logical_dataset_hash": null,
+      "training_manifest_jsonl_sha256": null,
+      "logical_manifest_id": "frognet-0.2.0-candidate-20261225",
+      "source_repository": "https://github.com/vortexpjeff/frognet",
+      "source_tag": "frognet-research-0.2.0-perch2",
+      "license": "CC BY-NC-SA 4.0",
+      "release_kind": "public_noncommercial_research_candidate_not_deployed",
+      "status": "Current public research release and selected spring field candidate; threshold 0.90; NOT deployed; live listener remains only pignet-v4-field-probe (FrogNet inactive). Frozen local/OOF and open challenge evidence; not calibrated; no species or occurrence claims. Local labels are candidate-enriched; no prospective field validation.",
+      "model_family_key": "frognet",
+      "hub_repository": "TheVortexProject/frognet-research-0.2.0-perch2",
+      "release_summaries_dir": "release_summaries/frognet-0.2.0",
+      "backbone_contract_id": "perch2-cpu-5s-32khz-mono-v1",
+      "downloadable_npz_weights": {
+        "format": "bundle/weights.npz",
+        "labels": [
+          "frog_present"
+        ],
+        "npz_keys": [
+          "scaler_mean",
+          "scaler_scale",
+          "coef",
+          "intercept"
+        ],
+        "load_rule": "numpy.load(..., allow_pickle=False)",
+        "note": "The public NPZ contains the binary frog_present linear parameters with event_threshold 0.90 in model.json; selected spring candidate, not deployed."
+      },
+      "summary_only_metric_labels": [],
+      "deployment_status": "not_deployed",
+      "field_validation": "no_prospective_field_block",
+      "threshold_status": "selected_0.90_from_local_oof_and_open_lane_sweep_provisional"
+    },
+    {
+      "release_id": "insectnet-research-0.4.0-perch2",
+      "model_family": "InsectNet",
+      "runtime_slug": "insectnet-dev3-field-probe",
+      "bundle_id": "c83642d342cc7f8993172c0a24067601e653bb4b92c1a209cf1b569e5440dfa0",
+      "class_name": "insect_present",
+      "research_thresholds": {
+        "insect_present": 0.85
+      },
+      "field_review_threshold": 0.85,
+      "samples": 11775,
+      "source_artifact_sha256": "5a514be04f74d4264b4a6d011a62a60bb45def6a2e31a2ac253b44a7535e6bf3",
+      "logical_dataset_hash": null,
+      "training_manifest_jsonl_sha256": "a80ca57b023b0a8b56006d90dbaca0c9343729322ca593e4d1211ffe24483462",
+      "logical_manifest_id": "insectnet-0.4.0-candidate-e-20261225",
+      "source_repository": "https://github.com/vortexpjeff/insectnet",
+      "source_tag": "insectnet-research-0.4.0-perch2",
+      "license": "CC BY-NC-SA 4.0",
+      "release_kind": "public_noncommercial_research_candidate_not_deployed",
+      "status": "Current public research release and selected spring field candidate; threshold 0.85; NOT deployed; live listener unchanged. Local date-grouped OOF and open challenge evidence; not calibrated; no species or occurrence claims. Local labels candidate-enriched; no prospective field validation.",
+      "model_family_key": "insectnet-0.4.0",
+      "hub_repository": "TheVortexProject/insectnet-research-0.4.0-perch2",
+      "release_summaries_dir": "release_summaries/insectnet-0.4.0",
+      "backbone_contract_id": "perch2-cpu-5s-32khz-mono-v1",
+      "downloadable_npz_weights": {
+        "format": "bundle/weights.npz",
+        "labels": [
+          "insect_present"
+        ],
+        "npz_keys": [
+          "scaler_mean",
+          "scaler_scale",
+          "coef",
+          "intercept"
+        ],
+        "load_rule": "numpy.load(..., allow_pickle=False)",
+        "note": "Binary broad-head linear parameters with event_threshold 0.85; selected spring candidate, not deployed."
+      },
+      "summary_only_metric_labels": [],
+      "deployment_status": "not_deployed",
+      "field_validation": "no_prospective_field_block",
+      "threshold_status": "selected_0.85_from_local_oof_and_open_lane_sweep_provisional"
+    },
+    {
+      "release_id": "chickennet-research-0.3.0-perch2",
+      "model_family": "ChickenNet",
+      "runtime_slug": "chickennet-dev3-field-probe",
+      "bundle_id": "4532c9a2e6ce4677322abb97f2bd86028ee8c6f81798f0707086a0d101dc5f9c",
+      "class_name": "chicken_vocalization_present",
+      "research_thresholds": {
+        "chicken_vocalization_present": 0.6
+      },
+      "field_review_threshold": 0.6,
+      "samples": 8396,
+      "source_artifact_sha256": "e1e28dce990340d0cdb2648e95fb48e04962a33c0703617965c3beda4e1ba1da",
+      "logical_dataset_hash": null,
+      "training_manifest_jsonl_sha256": "2c6cc5cdd62d0c0ef05a26ba705ce2b00d341d259dadc5166dadd8c7f0f1ece1",
+      "logical_manifest_id": "chickennet-0.3.0-candidate-e-20261225",
+      "source_repository": "https://github.com/vortexpjeff/chickennet",
+      "source_tag": "chickennet-research-0.3.0-perch2",
+      "license": "CC BY-NC-SA 4.0",
+      "release_kind": "public_noncommercial_research_candidate_not_deployed",
+      "status": "Current public research release and selected spring field candidate; threshold 0.60; NOT deployed; live listener unchanged. Local date-grouped OOF and open challenge evidence; not calibrated; no welfare/behavior/health claims. Local labels candidate-enriched; no prospective field validation.",
+      "model_family_key": "chickennet-0.3.0",
+      "hub_repository": "TheVortexProject/chickennet-research-0.3.0-perch2",
+      "release_summaries_dir": "release_summaries/chickennet-0.3.0",
+      "backbone_contract_id": "perch2-cpu-5s-32khz-mono-v1",
+      "downloadable_npz_weights": {
+        "format": "bundle/weights.npz",
+        "labels": [
+          "chicken_vocalization_present"
+        ],
+        "npz_keys": [
+          "scaler_mean",
+          "scaler_scale",
+          "coef",
+          "intercept"
+        ],
+        "load_rule": "numpy.load(..., allow_pickle=False)",
+        "note": "Binary broad-head linear parameters with event_threshold 0.60; selected spring candidate, not deployed."
+      },
+      "summary_only_metric_labels": [],
+      "deployment_status": "not_deployed",
+      "field_validation": "no_prospective_field_block",
+      "threshold_status": "selected_0.60_from_local_oof_and_open_lane_sweep_provisional"
+    }
+  ],
+  "index_revision": 8,
+  "updated_at_utc": "2026-12-25T19:30:38Z",
+  "shared_backbone_contract": {
+    "name": "Google Perch 2.0 (Perch v2, TensorFlow 2 CPU release)",
+    "checkpoint_identifier": "google/bird-vocalization-classifier/tensorFlow2/perch_v2_cpu/1",
+    "model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff",
+    "hash_scope": "verified Perch model-tree SHA-256 recorded in each bundle model.json; Perch weights are not redistributed in the model repositories",
+    "input": {
+      "sample_rate_hz": 32000,
+      "channels": 1,
+      "channel_mix": "mono downmix via ffmpeg recipe",
+      "window_s": 5.0,
+      "hop_s": 5.0,
+      "window_samples": 160000,
+      "hop_samples": 160000,
+      "overlap_s": 0.0,
+      "window_rule": "non-overlapping 5 s windows; a 15 s recording yields three windows",
+      "dtype": "float32",
+      "preprocess_recipe_id": "ffmpeg-mono-32khz-f32le-5s-nonoverlap-v1"
+    },
+    "embedding": {
+      "dimension": 1536,
+      "feature_dtype_for_linear_head": "float64",
+      "normalization": "No global L2 normalization. Each bundle contains its own fitted StandardScaler mean/scale; z = (embedding - scaler_mean) / scaler_scale before the linear head.",
+      "score_semantics": "uncalibrated case/control ranking score; not a calibrated probability"
+    },
+    "runtime_event_config": {
+      "sample_rate": 32000,
+      "merge_gap_samples": 0
+    }
+  }
+}

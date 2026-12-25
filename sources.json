@@ -1,0 +1,2738 @@
+{
+  "schema": "vortex_bioacoustics_public_sources_v1",
+  "generated_at_utc": "2026-12-25T19:25:13Z",
+  "models": {
+    "insectnet": {
+      "release_id": "insectnet-research-0.3.0-perch2",
+      "model_family": "InsectNet",
+      "total_samples": 6097,
+      "rights": {
+        "core_releasable_windows": 4137,
+        "private_training_windows": 0,
+        "research_noncommercial_windows": 1960
+      },
+      "source_summary": [
+        {
+          "dataset": "esc50",
+          "explicit_or_declared_negative": 1960,
+          "groups": 1498,
+          "label_authorities": {
+            "dataset_category_label": 1960
+          },
+          "partitions": {
+            "test": 281,
+            "train": 1409,
+            "validation": 270
+          },
+          "positive": 0,
+          "recordings": 1960,
+          "rights_lanes": {
+            "research_noncommercial": 1960
+          },
+          "rows": 1960,
+          "source_locator_field_coverage": {},
+          "unknown": 0
+        },
+        {
+          "dataset": "inat-cat-negatives",
+          "explicit_or_declared_negative": 26,
+          "groups": 26,
+          "label_authorities": {
+            "source_taxon_negative_for_insect_targets": 26
+          },
+          "partitions": {
+            "test": 5,
+            "train": 18,
+            "validation": 3
+          },
+          "positive": 0,
+          "recordings": 26,
+          "rights_lanes": {
+            "core_releasable": 26
+          },
+          "rows": 26,
+          "source_locator_field_coverage": {},
+          "unknown": 0
+        },
+        {
+          "dataset": "inat-chicken-negatives",
+          "explicit_or_declared_negative": 42,
+          "groups": 30,
+          "label_authorities": {
+            "source_taxon_weak_label": 42
+          },
+          "partitions": {
+            "test": 2,
+            "train": 29,
+            "validation": 11
+          },
+          "positive": 0,
+          "recordings": 42,
+          "rights_lanes": {
+            "core_releasable": 42
+          },
+          "rows": 42,
+          "source_locator_field_coverage": {},
+          "unknown": 0
+        },
+        {
+          "dataset": "insectset459",
+          "explicit_or_declared_negative": 0,
+          "groups": 334,
+          "label_authorities": {
+            "source_weak_label": 2096
+          },
+          "partitions": {
+            "test": 236,
+            "train": 1441,
+            "validation": 419
+          },
+          "positive": 2096,
+          "recordings": 2096,
+          "rights_lanes": {
+            "core_releasable": 2096
+          },
+          "rows": 2096,
+          "source_locator_field_coverage": {},
+          "unknown": 0
+        },
+        {
+          "dataset": "oxfordshire-full-train",
+          "explicit_or_declared_negative": 623,
+          "groups": 76,
+          "label_authorities": {
+            "expert_temporal_annotation_overlap": 1656
+          },
+          "partitions": {
+            "train": 1656
+          },
+          "positive": 1033,
+          "recordings": 552,
+          "rights_lanes": {
+            "core_releasable": 1656
+          },
+          "rows": 1656,
+          "source_locator_field_coverage": {
+            "doi": 1656,
+            "license": 1656,
+            "source_member": 1656
+          },
+          "unknown": 0
+        },
+        {
+          "dataset": "ross308-negatives",
+          "explicit_or_declared_negative": 317,
+          "groups": 14,
+          "label_authorities": {
+            "bundled_readme_environment_label": 59,
+            "manual_temporal_annotation": 258
+          },
+          "partitions": {
+            "test": 74,
+            "train": 150,
+            "validation": 93
+          },
+          "positive": 0,
+          "recordings": 26,
+          "rights_lanes": {
+            "core_releasable": 317
+          },
+          "rows": 317,
+          "source_locator_field_coverage": {},
+          "unknown": 0
+        }
+      ],
+      "split_audit": {
+        "duplicate_window_ids": 0,
+        "groups_crossing_partitions": 0,
+        "missing_required_fields": 0,
+        "recordings_crossing_partitions": 0
+      },
+      "training_manifest_public": false,
+      "note": "Counts extracted verbatim from the public release/training-summary.json; exact row-level local manifests remain private.",
+      "dataset_citations_file": "release_summaries/insectnet/dataset-citations.json",
+      "dataset_citations": {
+        "schema_version": 1,
+        "release_id": "insectnet-research-0.3.0-perch2",
+        "note": "Dataset-level citation and rights ledger. Counts match the retained release training summary; public source labels are provenance, not field-occurrence truth.",
+        "sources": [
+          {
+            "id": "esc50",
+            "name": "ESC-50",
+            "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015\u20131018). ACM. https://doi.org/10.1145/2733373.2806390",
+            "doi": "10.1145/2733373.2806390",
+            "license": "CC BY-NC 3.0",
+            "url": "https://github.com/karolpiczak/ESC-50",
+            "rights_lane": "research_noncommercial",
+            "role": "Environmental and animal-sound negatives; official folds and source-file groups preserved.",
+            "rows_in_training": 1960,
+            "positive": 0,
+            "negative": 1960
+          },
+          {
+            "id": "insectset459",
+            "name": "InsectSet459",
+            "role": "Insect acoustic positives (Orthoptera and Cicadidae) for the broad insect_present head; source groups preserved.",
+            "citation": "Fai\u00df, M., & Stowell, D. (2026). InsectSet459: A large dataset for automatic acoustic identification of insects (Orthoptera and Cicadidae) (Version 1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.18554693",
+            "doi": "10.5281/zenodo.18554693",
+            "license": "CC BY 4.0; source items CC0\u2013CC BY",
+            "url": "https://doi.org/10.5281/zenodo.18554693",
+            "rights_lane": "core_releasable",
+            "rows_in_training": 2096,
+            "positive": 2096,
+            "negative": 0
+          },
+          {
+            "id": "oxfordshire-full-train",
+            "name": "Oxfordshire Orthoptera Passive Acoustic Monitoring Dataset",
+            "role": "Field Orthoptera/background training windows with expert temporal-overlap annotations; locked sites retained as an external challenge.",
+            "citation": "Isupova, O., Browning, E., Kuzin, D., Mills, T., & Reece, S. (2026). Orthoptera Passive Acoustic Monitoring Dataset: Unlabelled and Active-Learning-Labelled UK Field Recordings [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20625750",
+            "doi": "10.5281/zenodo.20625750",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.20625750",
+            "rights_lane": "core_releasable",
+            "rows_in_training": 1656,
+            "positive": 1033,
+            "negative": 623
+          },
+          {
+            "id": "ross308-negatives",
+            "name": "Ross-308 broiler vocalization dataset",
+            "role": "Broiler/ambient audio negatives; grouped by individual bird.",
+            "citation": "Ibars Minguella, A., & Bonay Giner, E. (2026). Vocalization Audio Dataset of Ross-308 Broiler Chickens [Data set]. CORA. https://doi.org/10.34810/DATA3437",
+            "attribution_note": "Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record.",
+            "doi": "10.34810/DATA3437",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.34810/DATA3437",
+            "rights_lane": "core_releasable",
+            "rows_in_training": 317,
+            "positive": 0,
+            "negative": 317
+          },
+          {
+            "id": "inat-cat-negatives",
+            "name": "iNaturalist domestic cat sound negatives",
+            "role": "Domestic cat sound negatives; source-taxon weak label, CC0/CC BY only.",
+            "citation": "iNaturalist contributors (2026). Observation sound media accessed through the iNaturalist API; per-sound-object licenses CC0 or CC BY only. Snapshot 2026-07-15, domestic cat.",
+            "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+            "url": "https://www.inaturalist.org",
+            "rights_lane": "core_releasable",
+            "rows_in_training": 26,
+            "positive": 0,
+            "negative": 26
+          },
+          {
+            "id": "inat-chicken-negatives",
+            "name": "iNaturalist domestic chicken sound negatives",
+            "role": "Domestic chicken sound negatives; source-taxon weak label, CC0/CC BY only.",
+            "citation": "iNaturalist contributors (2026). Observation sound media accessed through the iNaturalist API; per-sound-object licenses CC0 or CC BY only. Snapshot 2026-07-15, domestic chicken.",
+            "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+            "url": "https://www.inaturalist.org",
+            "rights_lane": "core_releasable",
+            "rows_in_training": 42,
+            "positive": 0,
+            "negative": 42
+          },
+          {
+            "id": "perch2-backbone",
+            "name": "Perch 2.0 frozen feature backbone",
+            "role": "External frozen feature backbone; weights are not included in this release.",
+            "citation": "van Merri\u00ebnboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665",
+            "license": "Not redistributed; see upstream Google Research model terms",
+            "url": "https://arxiv.org/abs/2508.04665",
+            "rights_lane": "external_dependency_not_redistributed",
+            "model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff"
+          }
+        ]
+      }
+    },
+    "chickennet": {
+      "release_id": "chickennet-research-0.2.0-perch2",
+      "model_family": "ChickenNet",
+      "total_samples": 5492,
+      "rights": {
+        "core_releasable_windows": 3492,
+        "private_training_windows": 0,
+        "research_noncommercial_windows": 2000
+      },
+      "source_summary": [
+        {
+          "dataset": "esc50",
+          "explicit_or_declared_negative": 1920,
+          "groups": 1524,
+          "label_authorities": {
+            "dataset_category_label": 2000
+          },
+          "partitions": {
+            "test": 289,
+            "train": 1434,
+            "validation": 277
+          },
+          "positive": 80,
+          "recordings": 2000,
+          "rights_lanes": {
+            "research_noncommercial": 2000
+          },
+          "rows": 2000,
+          "source_locator_field_coverage": {},
+          "unknown": 0
+        },
+        {
+          "dataset": "laying-hen-control-first",
+          "explicit_or_declared_negative": 0,
+          "groups": 4,
+          "label_authorities": {
+            "weak_recording_context_chicken_present": 96
+          },
+          "partitions": {
+            "train": 96
+          },
+          "positive": 96,
+          "recordings": 32,
+          "rights_lanes": {
+            "core_releasable": 96
+          },
+          "rows": 96,
+          "source_locator_field_coverage": {
+            "doi": 96,
+            "license": 96
+          },
+          "unknown": 0
+        },
+        {
+          "dataset": "poultry-health-first",
+          "explicit_or_declared_negative": 0,
+          "groups": 30,
+          "label_authorities": {
+            "candidate_negative_not_reviewed_absence": 25,
+            "dataset_chicken_bearing_class": 54
+          },
+          "partitions": {
+            "train": 79
+          },
+          "positive": 54,
+          "recordings": 30,
+          "rights_lanes": {
+            "core_releasable": 79
+          },
+          "rows": 79,
+          "source_locator_field_coverage": {
+            "doi": 79,
+            "license": 79
+          },
+          "unknown": 25
+        },
+        {
+          "dataset": "ross308",
+          "explicit_or_declared_negative": 59,
+          "groups": 14,
+          "label_authorities": {
+            "bundled_readme_environment_label": 59,
+            "manual_temporal_annotation": 258
+          },
+          "partitions": {
+            "test": 74,
+            "train": 150,
+            "validation": 93
+          },
+          "positive": 258,
+          "recordings": 26,
+          "rights_lanes": {
+            "core_releasable": 317
+          },
+          "rows": 317,
+          "source_locator_field_coverage": {},
+          "unknown": 0
+        },
+        {
+          "dataset": "smartears-full",
+          "explicit_or_declared_negative": 1000,
+          "groups": 65,
+          "label_authorities": {
+            "dataset_chicken_bearing_class": 2000,
+            "dataset_explicit_no_chicken_sound": 1000
+          },
+          "partitions": {
+            "test": 502,
+            "train": 2028,
+            "validation": 470
+          },
+          "positive": 2000,
+          "recordings": 3000,
+          "rights_lanes": {
+            "core_releasable": 3000
+          },
+          "rows": 3000,
+          "source_locator_field_coverage": {
+            "doi": 3000,
+            "license": 3000
+          },
+          "unknown": 0
+        }
+      ],
+      "split_audit": {
+        "duplicate_window_ids": 0,
+        "groups_crossing_partitions": 0,
+        "missing_required_fields": 0,
+        "recordings_crossing_partitions": 0
+      },
+      "training_manifest_public": false,
+      "note": "Counts extracted verbatim from the public release/training-summary.json; exact row-level local manifests remain private.",
+      "dataset_citations_file": "release_summaries/chickennet/dataset-citations.json",
+      "dataset_citations": {
+        "schema_version": 1,
+        "release_id": "chickennet-research-0.2.0-perch2",
+        "note": "Dataset-level citation and rights ledger. Counts match the retained release training summary; public source labels are provenance, not field-occurrence truth.",
+        "sources": [
+          {
+            "id": "esc50",
+            "name": "ESC-50",
+            "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015\u20131018). ACM. https://doi.org/10.1145/2733373.2806390",
+            "doi": "10.1145/2733373.2806390",
+            "license": "CC BY-NC 3.0",
+            "url": "https://github.com/karolpiczak/ESC-50",
+            "rights_lane": "research_noncommercial",
+            "role": "Environmental/animal sounds and ESC-50 chicken positives; official folds and source-file groups preserved.",
+            "rows_in_training": 2000,
+            "positive": 80,
+            "negative": 1920
+          },
+          {
+            "id": "laying-hen-control-first",
+            "name": "Vocalization Patterns in Laying Hens",
+            "role": "Laying-hen vocalization positives from weak recording-context labels; experimental stress-context labels are provenance only, not target labels.",
+            "citation": "Neethirajan, S. (2023). Vocalization Patterns in Laying Hens - An Analysis of Stress-Induced Audio Responses [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10433023",
+            "doi": "10.5281/zenodo.10433023",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.10433023",
+            "rights_lane": "core_releasable",
+            "rows_in_training": 96,
+            "positive": 96,
+            "negative": 0
+          },
+          {
+            "id": "poultry-health-first",
+            "name": "Poultry Vocalization Signal Dataset for Early Disease Detection",
+            "role": "Poultry-bearing clips (54 positive) plus 25 candidate noise windows explicitly not human-reviewed as chicken absence.",
+            "citation": "Aworinde, H., Adebayo, S., Akinwunmi, A., Alabi, O., Ayandiji, A., Oke, O., Oyebamiji, A., Adeyemo, A., Sakpere, A., & Echetama, K. (2023). Poultry Vocalization Signal Dataset for Early Disease Detection (Version 1) [Data set]. Mendeley Data. https://doi.org/10.17632/zp4nf2dxbh.1",
+            "doi": "10.17632/zp4nf2dxbh.1",
+            "license": "CC BY 4.0",
+            "url": "https://data.mendeley.com/datasets/zp4nf2dxbh/1",
+            "rights_lane": "core_releasable",
+            "rows_in_training": 79,
+            "positive": 54,
+            "negative": 0,
+            "unknown": 25
+          },
+          {
+            "id": "ross308",
+            "name": "Ross-308 broiler vocalization dataset",
+            "role": "Ross-308 broiler positives and environment/ambient negatives; grouped by individual bird.",
+            "citation": "Ibars Minguella, A., & Bonay Giner, E. (2026). Vocalization Audio Dataset of Ross-308 Broiler Chickens [Data set]. CORA. https://doi.org/10.34810/DATA3437",
+            "attribution_note": "Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record.",
+            "doi": "10.34810/DATA3437",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.34810/DATA3437",
+            "rights_lane": "core_releasable",
+            "rows_in_training": 317,
+            "positive": 258,
+            "negative": 59
+          },
+          {
+            "id": "smartears-full",
+            "name": "SmartEars poultry respiratory dataset",
+            "role": "SmartEars chicken-bearing (2,000) and explicit no-chicken (1,000) audio classes.",
+            "citation": "Huang, J. (2025). SmartEars: A Practical Framework for Poultry Respiratory Monitoring via Spectrogram-Based Audio Classification and AI-Assisted Labeling (Version 2) [Data set]. Mendeley Data. https://doi.org/10.17632/dy6gtvt4mk.2",
+            "doi": "10.17632/dy6gtvt4mk.2",
+            "license": "CC BY 4.0",
+            "url": "https://data.mendeley.com/datasets/dy6gtvt4mk/2",
+            "rights_lane": "core_releasable",
+            "rows_in_training": 3000,
+            "positive": 2000,
+            "negative": 1000
+          },
+          {
+            "id": "perch2-backbone",
+            "name": "Perch 2.0 frozen feature backbone",
+            "role": "External frozen feature backbone; weights are not included in this release.",
+            "citation": "van Merri\u00ebnboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665",
+            "license": "Not redistributed; see upstream Google Research model terms",
+            "url": "https://arxiv.org/abs/2508.04665",
+            "rights_lane": "external_dependency_not_redistributed",
+            "model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff"
+          }
+        ]
+      }
+    },
+    "pignet": {
+      "release_id": "pignet-research-0.3.0-perch2",
+      "model_family": "PigNet",
+      "total_samples": 13362,
+      "rights": {
+        "core_releasable": 5516,
+        "external_bootstrap_only": 4375,
+        "private_local_diagnostic": 1000,
+        "private_local_training": 163,
+        "public_cc_by_auxiliary": 874,
+        "research_noncommercial": 1434
+      },
+      "source_summary": [
+        {
+          "dataset": "esc50",
+          "explicit_or_declared_negative": 1409,
+          "groups": 1092,
+          "label_authorities": {
+            "dataset_category_label": 1434
+          },
+          "positive": 25,
+          "rights_lanes": {
+            "research_noncommercial": 1434
+          },
+          "rows": 1434,
+          "unknown": 0
+        },
+        {
+          "dataset": "fsd50k",
+          "explicit_or_declared_negative": 0,
+          "groups": 2,
+          "label_authorities": {
+            "human_collection_oink_label+source_title_explicit_vocal_form": 18,
+            "source_title_explicit_vocal_form": 1
+          },
+          "positive": 19,
+          "rights_lanes": {
+            "core_releasable": 19
+          },
+          "rows": 19,
+          "unknown": 0
+        },
+        {
+          "dataset": "inat-cat",
+          "explicit_or_declared_negative": 18,
+          "groups": 18,
+          "label_authorities": {
+            "source_taxon_negative_for_insect_targets": 18
+          },
+          "positive": 0,
+          "rights_lanes": {
+            "core_releasable": 18
+          },
+          "rows": 18,
+          "unknown": 0
+        },
+        {
+          "dataset": "inat-chicken",
+          "explicit_or_declared_negative": 29,
+          "groups": 20,
+          "label_authorities": {
+            "source_taxon_weak_label": 29
+          },
+          "positive": 0,
+          "rights_lanes": {
+            "core_releasable": 29
+          },
+          "rows": 29,
+          "unknown": 0
+        },
+        {
+          "dataset": "insectset459",
+          "explicit_or_declared_negative": 1441,
+          "groups": 235,
+          "label_authorities": {
+            "source_weak_label": 1441
+          },
+          "positive": 0,
+          "rights_lanes": {
+            "core_releasable": 1441
+          },
+          "rows": 1441,
+          "unknown": 0
+        },
+        {
+          "dataset": "laying-hen",
+          "explicit_or_declared_negative": 96,
+          "groups": 4,
+          "label_authorities": {
+            "weak_recording_context_chicken_present": 96
+          },
+          "positive": 0,
+          "rights_lanes": {
+            "core_releasable": 96
+          },
+          "rows": 96,
+          "unknown": 0
+        },
+        {
+          "dataset": "local-pig-v3",
+          "explicit_or_declared_negative": 88,
+          "groups": 108,
+          "label_authorities": {
+            "jeffrey_human_confirmed_legacy_positive": 35,
+            "jeffrey_human_seed_review_batch_v1": 128
+          },
+          "positive": 75,
+          "rights_lanes": {
+            "private_local_training": 163
+          },
+          "rows": 163,
+          "unknown": 0
+        },
+        {
+          "dataset": "local-reviewed-negative",
+          "explicit_or_declared_negative": 1000,
+          "groups": 1000,
+          "label_authorities": {
+            "human_confirmed_reviewed_archive_pig_absent": 1000
+          },
+          "positive": 0,
+          "rights_lanes": {
+            "private_local_diagnostic": 1000
+          },
+          "rows": 1000,
+          "unknown": 0
+        },
+        {
+          "dataset": "oxfordshire",
+          "explicit_or_declared_negative": 1656,
+          "groups": 76,
+          "label_authorities": {
+            "expert_temporal_annotation_overlap": 1656
+          },
+          "positive": 0,
+          "rights_lanes": {
+            "core_releasable": 1656
+          },
+          "rows": 1656,
+          "unknown": 0
+        },
+        {
+          "dataset": "poultry-health",
+          "explicit_or_declared_negative": 79,
+          "groups": 30,
+          "label_authorities": {
+            "candidate_negative_not_reviewed_absence": 25,
+            "dataset_chicken_bearing_class": 54
+          },
+          "positive": 0,
+          "rights_lanes": {
+            "core_releasable": 79
+          },
+          "rows": 79,
+          "unknown": 0
+        },
+        {
+          "dataset": "ross308",
+          "explicit_or_declared_negative": 150,
+          "groups": 8,
+          "label_authorities": {
+            "manual_temporal_annotation": 150
+          },
+          "positive": 0,
+          "rights_lanes": {
+            "core_releasable": 150
+          },
+          "rows": 150,
+          "unknown": 0
+        },
+        {
+          "dataset": "smartears",
+          "explicit_or_declared_negative": 2028,
+          "groups": 52,
+          "label_authorities": {
+            "dataset_chicken_bearing_class": 1381,
+            "dataset_explicit_no_chicken_sound": 647
+          },
+          "positive": 0,
+          "rights_lanes": {
+            "core_releasable": 2028
+          },
+          "rows": 2028,
+          "unknown": 0
+        },
+        {
+          "dataset": "soundwel",
+          "explicit_or_declared_negative": 0,
+          "groups": 3,
+          "label_authorities": {
+            "soundwel_extracted_pig_call": 4375
+          },
+          "positive": 4375,
+          "rights_lanes": {
+            "external_bootstrap_only": 4375
+          },
+          "rows": 4375,
+          "unknown": 0
+        },
+        {
+          "dataset": "zenodo",
+          "explicit_or_declared_negative": 199,
+          "groups": 161,
+          "label_authorities": {
+            "not_recorded": 874
+          },
+          "positive": 675,
+          "rights_lanes": {
+            "public_cc_by_auxiliary": 874
+          },
+          "rows": 874,
+          "unknown": 0
+        }
+      ],
+      "split_audit": {
+        "duplicate_window_ids": 0,
+        "groups_crossing_partitions": 0,
+        "missing_required_fields": 0,
+        "note": "Training manifest contains only fitting rows; public validation/test partitions are reported in the challenge summary and were not fitted."
+      },
+      "training_manifest_public": null,
+      "note": "Counts extracted verbatim from the public release/training-summary.json; exact row-level local manifests remain private.",
+      "dataset_citations_file": "release_summaries/pignet/dataset-citations.json",
+      "dataset_citations": {
+        "schema_version": 1,
+        "release_id": "pignet-research-0.3.0-perch2",
+        "note": "Dataset-level citation ledger for PigNet V3. Roles describe use in this release; public source labels are not promoted to local field pig-absence review.",
+        "sources": [
+          {
+            "id": "soundwel",
+            "name": "Soundwel Database",
+            "role": "Public pig-call positive training lane; recording-team-disjoint validation/test held out.",
+            "citation": "Briefer, E. F., Sypherd, C. C. R., Leliveld, L. M. C., Padilla de la Torre, M., Read, E. R., Gu\u00e9rin, C., Deiss, V., Monestier, C., Rasmussen, J. H., \u0160pinka, M., D\u00fcpjan, S., Boissy, A., Janczak, A. M., Hillmann, E., & Tallet, C. (2022). The Soundwel Database: a labeled pig vocalization repository (Version 1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.8252482",
+            "associated_publication": "Briefer, E. F., Sypherd, C. C. R., Linhart, P., Leliveld, L. M. C., Padilla de la Torre, M., Read, E. R., Gu\u00e9rin, C., Deiss, V., Monestier, C., Rasmussen, J. H., \u0160pinka, M., D\u00fcpjan, S., Boissy, A., Janczak, A. M., Hillmann, E., & Tallet, C. (2022). Classification of pig calls produced from birth to slaughter according to their emotional valence and context of production. Scientific Reports. https://doi.org/10.1038/s41598-022-07174-8",
+            "doi": "10.5281/zenodo.8252482",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.8252482",
+            "rights_lane": "external_bootstrap_only",
+            "rows_in_v3_training": 4375
+          },
+          {
+            "id": "esc50",
+            "name": "ESC-50",
+            "role": "Environmental and animal-sound negatives plus 25 ESC-50 pig training clips; official folds and source-file groups preserved.",
+            "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015\u20131018). ACM. https://doi.org/10.1145/2733373.2806390",
+            "doi": "10.1145/2733373.2806390",
+            "license": "CC BY-NC 3.0",
+            "url": "https://github.com/karolpiczak/ESC-50",
+            "rights_lane": "research_noncommercial",
+            "rows_in_v3_training": 1434
+          },
+          {
+            "id": "fsd50k",
+            "name": "FSD50K",
+            "role": "Public pig-clip positive training lane; only CC0/CC BY clip licenses admitted.",
+            "citation": "Fonseca, E., Favory, X., Pons, J., Font, F., & Serra, X. (2022). FSD50K: An Open Dataset of Human-Labeled Sound Events. IEEE/ACM Transactions on Audio, Speech, and Language Processing, 30, 829\u2013852. https://doi.org/10.1109/TASLP.2021.3133208",
+            "dataset_doi": "10.5281/zenodo.4060432",
+            "license": "Dataset curation CC BY 4.0; item-level Freesound licenses vary; only CC0/CC BY items used",
+            "url": "https://doi.org/10.5281/zenodo.4060432",
+            "rights_lane": "core_releasable",
+            "rows_in_v3_training": 19
+          },
+          {
+            "id": "zenodo-14636641",
+            "name": "Ungulate vocalization dataset (domestic pig, wild boar, other ungulates)",
+            "role": "Public pig/wild-boar positives and other-ungulate hard negatives; animal-group-held-out positives reserved as an external challenge.",
+            "citation": "Lef\u00e8vre, R. A., Sypherd, C. C.-R., & Mandel-Briefer, \u00c9. F. (2025). Machine Learning Algorithms Can Predict Emotional Valence Across Ungulate Vocalizations [Data set]. Zenodo. https://doi.org/10.5281/zenodo.14636641",
+            "doi": "10.5281/zenodo.14636641",
+            "concept_doi": "10.5281/zenodo.10089548",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.14636641",
+            "rights_lane": "public_cc_by_auxiliary",
+            "rows_in_v3_training": 874,
+            "notes": "Source context and valence fields are provenance only; no emotion, valence, welfare, or behavior target is trained."
+          },
+          {
+            "id": "smartears",
+            "name": "SmartEars poultry respiratory dataset",
+            "role": "Chicken-bearing and no-chicken farm-audio negatives.",
+            "citation": "Huang, J. (2025). SmartEars: A Practical Framework for Poultry Respiratory Monitoring via Spectrogram-Based Audio Classification and AI-Assisted Labeling (Version 2) [Data set]. Mendeley Data. https://doi.org/10.17632/dy6gtvt4mk.2",
+            "doi": "10.17632/dy6gtvt4mk.2",
+            "license": "CC BY 4.0",
+            "url": "https://data.mendeley.com/datasets/dy6gtvt4mk/2",
+            "rights_lane": "core_releasable",
+            "rows_in_v3_training": 2028
+          },
+          {
+            "id": "ross308",
+            "name": "Ross-308 broiler vocalization dataset",
+            "role": "Broiler/ambient audio negatives; grouped by individual bird.",
+            "citation": "Ibars Minguella, A., & Bonay Giner, E. (2026). Vocalization Audio Dataset of Ross-308 Broiler Chickens [Data set]. CORA. https://doi.org/10.34810/DATA3437",
+            "attribution_note": "Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record.",
+            "doi": "10.34810/DATA3437",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.34810/DATA3437",
+            "rights_lane": "core_releasable",
+            "rows_in_v3_training": 150
+          },
+          {
+            "id": "poultry-health",
+            "name": "Poultry Vocalization Signal Dataset for Early Disease Detection",
+            "role": "Poultry/ambient audio negatives. Includes 25 Noise windows recorded as candidate negatives, not human-reviewed for pig absence.",
+            "citation": "Aworinde, H., Adebayo, S., Akinwunmi, A., Alabi, O., Ayandiji, A., Oke, O., Oyebamiji, A., Adeyemo, A., Sakpere, A., & Echetama, K. (2023). Poultry Vocalization Signal Dataset for Early Disease Detection (Version 1) [Data set]. Mendeley Data. https://doi.org/10.17632/zp4nf2dxbh.1",
+            "doi": "10.17632/zp4nf2dxbh.1",
+            "license": "CC BY 4.0",
+            "url": "https://data.mendeley.com/datasets/zp4nf2dxbh/1",
+            "rights_lane": "core_releasable",
+            "rows_in_v3_training": 79
+          },
+          {
+            "id": "laying-hen",
+            "name": "Vocalization Patterns in Laying Hens",
+            "role": "Laying-hen control audio negatives.",
+            "citation": "Neethirajan, S. (2023). Vocalization Patterns in Laying Hens - An Analysis of Stress-Induced Audio Responses [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10433023",
+            "doi": "10.5281/zenodo.10433023",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.10433023",
+            "rights_lane": "core_releasable",
+            "rows_in_v3_training": 96,
+            "notes": "Experimental stress-context labels are provenance only and are not PigNet targets."
+          },
+          {
+            "id": "insectset459",
+            "name": "InsectSet459",
+            "role": "Insect/background audio negatives.",
+            "citation": "Fai\u00df, M., & Stowell, D. (2026). InsectSet459: A large dataset for automatic acoustic identification of insects (Orthoptera and Cicadidae) (Version 1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.18554693",
+            "doi": "10.5281/zenodo.18554693",
+            "license": "CC BY 4.0; source items CC0\u2013CC BY",
+            "url": "https://doi.org/10.5281/zenodo.18554693",
+            "rights_lane": "core_releasable",
+            "rows_in_v3_training": 1441
+          },
+          {
+            "id": "oxfordshire-pam",
+            "name": "Orthoptera Passive Acoustic Monitoring Dataset",
+            "role": "Field-soundscape audio negatives; locked test sites retained as an external negative challenge.",
+            "citation": "Isupova, O., Browning, E., Kuzin, D., Mills, T., & Reece, S. (2026). Orthoptera Passive Acoustic Monitoring Dataset: Unlabelled and Active-Learning-Labelled UK Field Recordings [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20625750",
+            "doi": "10.5281/zenodo.20625750",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.20625750",
+            "rights_lane": "core_releasable",
+            "rows_in_v3_training": 1656
+          },
+          {
+            "id": "inaturalist-2026",
+            "name": "iNaturalist observation sound media",
+            "role": "Domestic chicken and domestic cat negatives; domestic dog external negative challenge; Sus scrofa external weak-positive probe.",
+            "citation": "iNaturalist contributors (2026). Observation sound media accessed through the iNaturalist API (https://api.inaturalist.org/v1/observations), snapshots 2026-07-15 for domestic chicken, domestic cat, and domestic dog, and 2026-08-03 for Sus scrofa. Per-sound-object licenses: CC0 or CC BY only.",
+            "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+            "url": "https://www.inaturalist.org",
+            "rights_lane": "core_releasable / open_external_challenge",
+            "rows_in_v3_training": 47,
+            "notes": "Taxon observation is not audited vocalization truth; the Sus scrofa probe is reported as a weak diagnostic, not recall."
+          },
+          {
+            "id": "pine-hollow-local",
+            "name": "Private local acoustic archive",
+            "role": "Local development positives and human-confirmed reviewed local negatives; local leave-one-date-out evaluation.",
+            "citation": "The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-reviewed acoustic curation decisions; audio and exact local manifests are not redistributed.",
+            "license": "Private local research material; no redistribution",
+            "url": null,
+            "rights_lane": "private_local_training / private_local_diagnostic",
+            "rows_in_v3_training": 1163,
+            "notes": "The 1,000 added local negatives are human-confirmed pig-absent archive clips. No coordinates, source paths, or private observation locations are published."
+          },
+          {
+            "id": "perch2-backbone",
+            "name": "Perch 2.0 frozen feature backbone",
+            "role": "External dependency; weights are not included in this release.",
+            "citation": "van Merri\u00ebnboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665",
+            "license": "Not redistributed; see upstream Google Research model terms",
+            "url": "https://arxiv.org/abs/2508.04665",
+            "model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff",
+            "rights_lane": "external_dependency_not_redistributed"
+          }
+        ]
+      }
+    },
+    "frognet": {
+      "release_id": "frognet-research-0.1.0-perch2",
+      "model_family": "FrogNet",
+      "total_samples": 7505,
+      "rights": {
+        "core_releasable_windows": 4197,
+        "private_diagnostic_only_windows": 1308,
+        "research_noncommercial_windows": 2000
+      },
+      "source_summary": [
+        {
+          "dataset": "esc50",
+          "rows": 2000,
+          "positive": 40,
+          "explicit_or_declared_negative": 1960,
+          "unknown": 0,
+          "groups": 1524,
+          "recordings": 2000,
+          "partitions": {
+            "test": 289,
+            "train": 1434,
+            "validation": 277
+          },
+          "rights_lanes": {
+            "research_noncommercial": 2000
+          },
+          "label_authorities": {
+            "dataset_category_label": 2000
+          },
+          "source_locator_field_coverage": {}
+        },
+        {
+          "dataset": "regional-inat",
+          "rows": 128,
+          "positive": 128,
+          "explicit_or_declared_negative": 0,
+          "unknown": 0,
+          "groups": 28,
+          "recordings": 128,
+          "partitions": {
+            "test": 47,
+            "train": 73,
+            "validation": 8
+          },
+          "rights_lanes": {
+            "core_releasable": 128
+          },
+          "label_authorities": {
+            "research_grade_source_taxon_weak_window_label": 128
+          },
+          "source_locator_field_coverage": {}
+        },
+        {
+          "dataset": "insectset-negatives",
+          "rows": 2096,
+          "positive": 0,
+          "explicit_or_declared_negative": 2096,
+          "unknown": 0,
+          "groups": 334,
+          "recordings": 2096,
+          "partitions": {
+            "test": 236,
+            "train": 1441,
+            "validation": 419
+          },
+          "rights_lanes": {
+            "core_releasable": 2096
+          },
+          "label_authorities": {
+            "source_taxon_weak_frog_absence": 2096
+          },
+          "source_locator_field_coverage": {}
+        },
+        {
+          "dataset": "oxfordshire-negatives",
+          "rows": 1656,
+          "positive": 0,
+          "explicit_or_declared_negative": 1656,
+          "unknown": 0,
+          "groups": 76,
+          "recordings": 552,
+          "partitions": {
+            "train": 1656
+          },
+          "rights_lanes": {
+            "core_releasable": 1656
+          },
+          "label_authorities": {
+            "site_annotation_weak_frog_absence": 1656
+          },
+          "source_locator_field_coverage": {}
+        },
+        {
+          "dataset": "ross308-negatives",
+          "rows": 317,
+          "positive": 0,
+          "explicit_or_declared_negative": 317,
+          "unknown": 0,
+          "groups": 14,
+          "recordings": 26,
+          "partitions": {
+            "test": 74,
+            "train": 150,
+            "validation": 93
+          },
+          "rights_lanes": {
+            "core_releasable": 317
+          },
+          "label_authorities": {
+            "controlled_poultry_recording_frog_absent": 317
+          },
+          "source_locator_field_coverage": {}
+        },
+        {
+          "dataset": "local-frog",
+          "rows": 1308,
+          "positive": 1257,
+          "explicit_or_declared_negative": 0,
+          "unknown": 51,
+          "groups": 23,
+          "recordings": 436,
+          "partitions": {
+            "test": 24,
+            "train": 1266,
+            "validation": 18
+          },
+          "rights_lanes": {
+            "private_diagnostic_only": 1308
+          },
+          "label_authorities": {
+            "reviewed_private_archive_with_perch_screen": 1308
+          },
+          "source_locator_field_coverage": {}
+        }
+      ],
+      "split_audit": {
+        "duplicate_window_ids": 0,
+        "groups_crossing_partitions": 0,
+        "missing_required_fields": 0,
+        "recordings_crossing_partitions": 0
+      },
+      "training_manifest_public": false,
+      "training_manifest_jsonl_sha256": "b65fc499de40c58b8f85e9274a620a9e8e446ad501a7eaacd024d1e77024c90e",
+      "logical_dataset_hash": "9e086599c55dd698f60bb43ac18944ef602b8ebd5decc091e48dea5588bba245",
+      "source_artifact_sha256": "7d4b706163addae41008d7685945678082562c213f02e0f3bee289a9fcbd2a39",
+      "note": "Aggregate counts verified against the retained private 7,505-row dev4 training manifest and the public release artifact; exact row-level manifests remain private. The legacy bundle key training_manifest_hash contains the logical dataset hash; the exact JSONL byte hash is recorded separately.",
+      "dataset_citations_file": "release_summaries/frognet/dataset-citations.json",
+      "dataset_citations": {
+        "schema_version": 1,
+        "release_id": "frognet-research-0.1.0-perch2",
+        "note": "Historical-release citation ledger added retrospectively from the existing card training-source table and provenance files; counts and roles follow the retained release records.",
+        "sources": [
+          {
+            "id": "esc50",
+            "name": "ESC-50",
+            "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015\u20131018). ACM. https://doi.org/10.1145/2733373.2806390",
+            "doi": "10.1145/2733373.2806390",
+            "license": "CC BY-NC 3.0",
+            "url": "https://github.com/karolpiczak/ESC-50",
+            "rights_lane": "research_noncommercial",
+            "role": "Environmental/animal-sound negatives and frog-positive training rows; official folds/source groups preserved.",
+            "rows_in_training": 2000,
+            "positive": 40,
+            "negative": 1960,
+            "unknown": 0
+          },
+          {
+            "id": "regional-inaturalist-anura",
+            "name": "iNaturalist regional Anura benchmark snapshot (2026-07-22)",
+            "citation": "iNaturalist contributors (2026). Observation sound media accessed through the iNaturalist API; snapshots 2026-07-15 for domestic chicken, domestic cat, and domestic dog where applicable. Per-observation licenses CC0 or CC BY only.",
+            "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+            "url": "https://www.inaturalist.org",
+            "rights_lane": "core_releasable",
+            "role": "Permissively licensed regional frog positives; also used for held-out regional validation/test.",
+            "rows_in_training": 128,
+            "positive": 128,
+            "negative": 0
+          },
+          {
+            "id": "insectset459",
+            "name": "InsectSet459",
+            "citation": "Fai\u00df, M., & Stowell, D. (2026). InsectSet459: A large dataset for automatic acoustic identification of insects (Orthoptera and Cicadidae) (Version 1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.18554693",
+            "doi": "10.5281/zenodo.18554693",
+            "license": "CC BY 4.0; source items CC0\u2013CC BY",
+            "url": "https://doi.org/10.5281/zenodo.18554693",
+            "rights_lane": "core_releasable",
+            "role": "Insect/background audio negatives; source-taxon weak frog-absence authority.",
+            "rows_in_training": 2096,
+            "positive": 0,
+            "negative": 2096
+          },
+          {
+            "id": "oxfordshire-pam",
+            "name": "Oxfordshire Orthoptera Passive Acoustic Monitoring Dataset",
+            "citation": "Isupova, O., Browning, E., Kuzin, D., Mills, T., & Reece, S. (2026). Orthoptera Passive Acoustic Monitoring Dataset: Unlabelled and Active-Learning-Labelled UK Field Recordings [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20625750",
+            "doi": "10.5281/zenodo.20625750",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.20625750",
+            "rights_lane": "core_releasable",
+            "role": "Field-soundscape audio negatives; locked sites retained as external challenge.",
+            "rows_in_training": 1656,
+            "positive": 0,
+            "negative": 1656
+          },
+          {
+            "id": "ross308",
+            "name": "Ross-308 broiler vocalization dataset",
+            "citation": "Ibars Minguella, A., & Bonay Giner, E. (2026). Vocalization Audio Dataset of Ross-308 Broiler Chickens [Data set]. CORA. https://doi.org/10.34810/DATA3437",
+            "attribution_note": "Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record.",
+            "doi": "10.34810/DATA3437",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.34810/DATA3437",
+            "rights_lane": "core_releasable",
+            "role": "Broiler/ambient audio negatives.",
+            "rows_in_training": 317,
+            "positive": 0,
+            "negative": 317
+          },
+          {
+            "id": "private-local-research",
+            "name": "Private local acoustic research collection; location withheld",
+            "role": "Private diagnostic local frog rows (1,257 frog-positive and 51 unknown-label not counted as negatives).",
+            "citation": "The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-reviewed local acoustic curation decisions; audio and exact local manifests are not redistributed.",
+            "license": "Private local research material; no redistribution",
+            "url": null,
+            "rights_lane": "private_local_research",
+            "rows_in_training": 1308,
+            "positive": 1257,
+            "unknown": 51
+          },
+          {
+            "id": "smartears",
+            "name": "SmartEars poultry respiratory dataset",
+            "citation": "Huang, J. (2025). SmartEars: A Practical Framework for Poultry Respiratory Monitoring via Spectrogram-Based Audio Classification and AI-Assisted Labeling (Version 2) [Data set]. Mendeley Data. https://doi.org/10.17632/dy6gtvt4mk.2",
+            "doi": "10.17632/dy6gtvt4mk.2",
+            "license": "CC BY 4.0",
+            "url": "https://data.mendeley.com/datasets/dy6gtvt4mk/2",
+            "rights_lane": "core_releasable",
+            "role": "Locked external confound/control lane only; not used for fitting.",
+            "rows_in_training": 0,
+            "rows_in_evaluation": null
+          },
+          {
+            "id": "laying-hen",
+            "name": "Vocalization Patterns in Laying Hens",
+            "citation": "Neethirajan, S. (2023). Vocalization Patterns in Laying Hens - An Analysis of Stress-Induced Audio Responses [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10433023",
+            "doi": "10.5281/zenodo.10433023",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.10433023",
+            "rights_lane": "core_releasable",
+            "role": "Locked external laying-hen control lane only; not used for fitting.",
+            "rows_in_training": 0,
+            "rows_in_evaluation": null
+          },
+          {
+            "id": "perch2-backbone",
+            "name": "Perch 2.0 frozen feature backbone",
+            "role": "External frozen feature backbone; weights are not included in this release.",
+            "citation": "van Merri\u00ebnboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665",
+            "license": "Not redistributed; see upstream Google Research model terms",
+            "url": "https://arxiv.org/abs/2508.04665",
+            "rights_lane": "external_dependency_not_redistributed",
+            "model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff"
+          }
+        ]
+      }
+    },
+    "dognet": {
+      "release_id": "dognet-research-0.1.0-perch2",
+      "model_family": "DogNet",
+      "total_samples": 2933,
+      "rights": {
+        "core_releasable": 671,
+        "private_local": 262,
+        "research_noncommercial": 2000
+      },
+      "source_summary": [
+        {
+          "dataset": "esc50",
+          "name": "ESC-50",
+          "role": "40 ESC-50 dog clips as positives plus 1,960 non-dog environmental and animal-sound clips as negatives.",
+          "rows": 2000,
+          "positive": 40,
+          "negative": 1960,
+          "groups": 1524,
+          "partitions": {
+            "train": 1434,
+            "validation": 277,
+            "test": 289
+          },
+          "rights_lane": "research_noncommercial",
+          "license": "CC BY-NC 3.0",
+          "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015\u20131018). ACM. https://doi.org/10.1145/2733373.2806390"
+        },
+        {
+          "dataset": "fsd50k",
+          "name": "FSD50K",
+          "role": "521 dog/bark-labelled clips as positives and 150 non-dog clips as negatives; only CC0/CC BY items admitted.",
+          "rows": 671,
+          "positive": 521,
+          "negative": 150,
+          "groups": 392,
+          "partitions": {
+            "train": 459,
+            "validation": 87,
+            "test": 125
+          },
+          "rights_lane": "core_releasable",
+          "license": "Dataset curation CC BY 4.0; item-level Freesound licenses vary; only CC0/CC BY items used",
+          "citation": "Fonseca, E., Favory, X., Pons, J., Font, F., & Serra, X. (2022). FSD50K: An Open Dataset of Human-Labeled Sound Events. IEEE/ACM Transactions on Audio, Speech, and Language Processing, 30, 829\u2013852. https://doi.org/10.1109/TASLP.2021.3133208"
+        },
+        {
+          "dataset": "local",
+          "name": "Private local acoustic research collection; location withheld",
+          "role": "Local positive field clips from the 2026-12-24 human tag backfill; grouped by source recording. No local negatives are included in this prototype.",
+          "rows": 262,
+          "positive": 262,
+          "negative": 0,
+          "groups": 218,
+          "partitions": {
+            "train": 180,
+            "validation": 34,
+            "test": 48
+          },
+          "rights_lane": "private_local",
+          "license": "Private local research material; no redistribution",
+          "citation": "The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-reviewed acoustic curation decisions; audio and exact local manifests are not redistributed."
+        },
+        {
+          "dataset": "perch2",
+          "name": "Google Perch 2.0 feature backbone",
+          "role": "Frozen 1,536-dimensional feature backbone; weights not redistributed.",
+          "rows": null,
+          "rights_lane": "external_dependency_not_redistributed",
+          "citation": "van Merri\u00ebnboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665"
+        }
+      ],
+      "split_audit": {
+        "grouping": "recording/source-group hashed partitions",
+        "local_positive_counts": {
+          "spans": 262,
+          "recordings": 218,
+          "dates": 38
+        },
+        "local_negative_status": "no explicit local negatives; local specificity unmeasured",
+        "field_validation": "none"
+      },
+      "training_manifest_public": false,
+      "note": "Offline research prototype; public open/permissive plus tag-backfilled local positives; not deployed; not field-validated.",
+      "dataset_citations_file": "release_summaries/dognet/dataset-citations.json",
+      "dataset_citations": {
+        "schema_version": 1,
+        "release_id": "dognet-research-0.1.0-perch2",
+        "note": "Dataset-level citation ledger for this research prototype. Roles describe use in this release; public source labels are not promoted to local field absence review.",
+        "sources": [
+          {
+            "name": "ESC-50",
+            "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015\u20131018). ACM. https://doi.org/10.1145/2733373.2806390",
+            "doi": "10.1145/2733373.2806390",
+            "license": "CC BY-NC 3.0",
+            "url": "https://github.com/karolpiczak/ESC-50",
+            "rights_lane": "research_noncommercial",
+            "id": "esc50",
+            "role": "40 ESC-50 dog clips as positives plus 1,960 non-dog environmental and animal-sound clips as negatives.",
+            "rows_used": 2000,
+            "positives": 40,
+            "negatives": 1960
+          },
+          {
+            "name": "FSD50K",
+            "citation": "Fonseca, E., Favory, X., Pons, J., Font, F., & Serra, X. (2022). FSD50K: An Open Dataset of Human-Labeled Sound Events. IEEE/ACM Transactions on Audio, Speech, and Language Processing, 30, 829\u2013852. https://doi.org/10.1109/TASLP.2021.3133208",
+            "dataset_doi": "10.5281/zenodo.4060432",
+            "license": "Dataset curation CC BY 4.0; item-level Freesound licenses vary; only CC0/CC BY items used",
+            "url": "https://doi.org/10.5281/zenodo.4060432",
+            "rights_lane": "core_releasable",
+            "id": "fsd50k",
+            "role": "521 dog/bark-labelled clips as positives and 150 non-dog clips as negatives; only CC0/CC BY items admitted.",
+            "rows_used": 671,
+            "positives": 521,
+            "negatives": 150
+          },
+          {
+            "name": "Private local acoustic research collection; location withheld",
+            "citation": "The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-reviewed acoustic curation decisions; audio and exact local manifests are not redistributed.",
+            "license": "Private local research material; no redistribution",
+            "url": null,
+            "rights_lane": "private_local",
+            "id": "local",
+            "role": "Local positive field clips from the 2026-12-24 human tag backfill; grouped by source recording. No local negatives are included in this prototype.",
+            "rows_used": 262,
+            "positives": 262,
+            "negatives": 0,
+            "local_aggregate": {
+              "spans": 262,
+              "recordings": 218,
+              "dates": 38
+            }
+          },
+          {
+            "name": "Google Perch 2.0 feature backbone",
+            "citation": "van Merri\u00ebnboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665",
+            "license": "Upstream Perch model terms apply; weights are not redistributed here",
+            "url": "https://arxiv.org/abs/2508.04665",
+            "rights_lane": "external_dependency_not_redistributed",
+            "id": "perch2",
+            "role": "Frozen 1,536-dimensional feature backbone; weights not redistributed.",
+            "rows_used": null,
+            "positives": null,
+            "negatives": null
+          }
+        ]
+      }
+    },
+    "ducknet": {
+      "release_id": "ducknet-research-0.1.0-perch2",
+      "model_family": "DuckNet",
+      "total_samples": 2994,
+      "rights": {
+        "core_releasable": 933,
+        "private_local": 61,
+        "research_noncommercial": 2000
+      },
+      "source_summary": [
+        {
+          "dataset": "esc50",
+          "name": "ESC-50",
+          "role": "2,000 environmental and animal-sound clips as negatives.",
+          "rows": 2000,
+          "positive": 0,
+          "negative": 2000,
+          "groups": 1524,
+          "partitions": {
+            "train": 1434,
+            "validation": 277,
+            "test": 289
+          },
+          "rights_lane": "research_noncommercial",
+          "license": "CC BY-NC 3.0",
+          "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015\u20131018). ACM. https://doi.org/10.1145/2733373.2806390"
+        },
+        {
+          "dataset": "fsd50k",
+          "name": "FSD50K",
+          "role": "671 clips as negatives, including dog/bark and non-dog clips; only CC0/CC BY items admitted.",
+          "rows": 671,
+          "positive": 0,
+          "negative": 671,
+          "groups": 392,
+          "partitions": {
+            "train": 459,
+            "validation": 87,
+            "test": 125
+          },
+          "rights_lane": "core_releasable",
+          "license": "Dataset curation CC BY 4.0; item-level Freesound licenses vary; only CC0/CC BY items used",
+          "citation": "Fonseca, E., Favory, X., Pons, J., Font, F., & Serra, X. (2022). FSD50K: An Open Dataset of Human-Labeled Sound Events. IEEE/ACM Transactions on Audio, Speech, and Language Processing, 30, 829\u2013852. https://doi.org/10.1109/TASLP.2021.3133208"
+        },
+        {
+          "dataset": "inat_ducks",
+          "name": "iNaturalist duck sound observations",
+          "role": "262 research-grade Mallard and Muscovy Duck sound observations as positives; observation-grouped partitions; per-observation CC0/CC BY only.",
+          "rows": 262,
+          "positive": 262,
+          "negative": 0,
+          "groups": 248,
+          "partitions": {
+            "train": 187,
+            "validation": 34,
+            "test": 41
+          },
+          "rights_lane": "core_releasable",
+          "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+          "citation": "iNaturalist contributors (2026). Observation sound media accessed through the iNaturalist API, snapshot 2026-12-25: Mallard (Anas platyrhynchos) and Muscovy Duck (Cairina moschata). Per-observation CC0 or CC BY only. https://www.inaturalist.org"
+        },
+        {
+          "dataset": "local",
+          "name": "Private local acoustic research collection; location withheld",
+          "role": "Local positive field clips from the 2026-12-24 human tag backfill; grouped by source recording. No local negatives are included in this prototype.",
+          "rows": 61,
+          "positive": 61,
+          "negative": 0,
+          "groups": 48,
+          "partitions": {
+            "train": 46,
+            "validation": 6,
+            "test": 9
+          },
+          "rights_lane": "private_local",
+          "license": "Private local research material; no redistribution",
+          "citation": "The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-reviewed acoustic curation decisions; audio and exact local manifests are not redistributed."
+        },
+        {
+          "dataset": "perch2",
+          "name": "Google Perch 2.0 feature backbone",
+          "role": "Frozen 1,536-dimensional feature backbone; weights not redistributed.",
+          "rows": null,
+          "rights_lane": "external_dependency_not_redistributed",
+          "citation": "van Merri\u00ebnboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665"
+        }
+      ],
+      "split_audit": {
+        "grouping": "recording/source-group hashed partitions",
+        "local_positive_counts": {
+          "spans": 61,
+          "recordings": 48,
+          "dates": 27
+        },
+        "local_negative_status": "no explicit local negatives; local specificity unmeasured",
+        "field_validation": "none"
+      },
+      "training_manifest_public": false,
+      "note": "Offline research prototype; public open/permissive plus tag-backfilled local positives; not deployed; not field-validated.",
+      "dataset_citations_file": "release_summaries/ducknet/dataset-citations.json",
+      "dataset_citations": {
+        "schema_version": 1,
+        "release_id": "ducknet-research-0.1.0-perch2",
+        "note": "Dataset-level citation ledger for this research prototype. Roles describe use in this release; public source labels are not promoted to local field absence review.",
+        "sources": [
+          {
+            "name": "ESC-50",
+            "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015\u20131018). ACM. https://doi.org/10.1145/2733373.2806390",
+            "doi": "10.1145/2733373.2806390",
+            "license": "CC BY-NC 3.0",
+            "url": "https://github.com/karolpiczak/ESC-50",
+            "rights_lane": "research_noncommercial",
+            "id": "esc50",
+            "role": "2,000 environmental and animal-sound clips as negatives.",
+            "rows_used": 2000,
+            "positives": 0,
+            "negatives": 2000
+          },
+          {
+            "name": "FSD50K",
+            "citation": "Fonseca, E., Favory, X., Pons, J., Font, F., & Serra, X. (2022). FSD50K: An Open Dataset of Human-Labeled Sound Events. IEEE/ACM Transactions on Audio, Speech, and Language Processing, 30, 829\u2013852. https://doi.org/10.1109/TASLP.2021.3133208",
+            "dataset_doi": "10.5281/zenodo.4060432",
+            "license": "Dataset curation CC BY 4.0; item-level Freesound licenses vary; only CC0/CC BY items used",
+            "url": "https://doi.org/10.5281/zenodo.4060432",
+            "rights_lane": "core_releasable",
+            "id": "fsd50k",
+            "role": "671 clips as negatives, including dog/bark and non-dog clips; only CC0/CC BY items admitted.",
+            "rows_used": 671,
+            "positives": 0,
+            "negatives": 671
+          },
+          {
+            "name": "iNaturalist duck sound observations",
+            "citation": "iNaturalist contributors (2026). Observation sound media accessed through the iNaturalist API, snapshot 2026-12-25: Mallard (Anas platyrhynchos) and Muscovy Duck (Cairina moschata). Per-observation CC0 or CC BY only. https://www.inaturalist.org",
+            "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+            "url": "https://www.inaturalist.org",
+            "rights_lane": "core_releasable",
+            "id": "inat_ducks",
+            "role": "262 research-grade Mallard and Muscovy Duck sound observations as positives; observation-grouped partitions; per-observation CC0/CC BY only.",
+            "rows_used": 262,
+            "positives": 262,
+            "negatives": 0
+          },
+          {
+            "name": "Private local acoustic research collection; location withheld",
+            "citation": "The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-reviewed acoustic curation decisions; audio and exact local manifests are not redistributed.",
+            "license": "Private local research material; no redistribution",
+            "url": null,
+            "rights_lane": "private_local",
+            "id": "local",
+            "role": "Local positive field clips from the 2026-12-24 human tag backfill; grouped by source recording. No local negatives are included in this prototype.",
+            "rows_used": 61,
+            "positives": 61,
+            "negatives": 0,
+            "local_aggregate": {
+              "spans": 61,
+              "recordings": 48,
+              "dates": 27
+            }
+          },
+          {
+            "name": "Google Perch 2.0 feature backbone",
+            "citation": "van Merri\u00ebnboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665",
+            "license": "Upstream Perch model terms apply; weights are not redistributed here",
+            "url": "https://arxiv.org/abs/2508.04665",
+            "rights_lane": "external_dependency_not_redistributed",
+            "id": "perch2",
+            "role": "Frozen 1,536-dimensional feature backbone; weights not redistributed.",
+            "rows_used": null,
+            "positives": null,
+            "negatives": null
+          }
+        ]
+      }
+    },
+    "goatnet": {
+      "release_id": "goatnet-research-0.1.0-perch2",
+      "model_family": "GoatNet",
+      "total_samples": 3617,
+      "rights": {
+        "core_releasable": 1610,
+        "private_local": 7,
+        "research_noncommercial": 2000
+      },
+      "source_summary": [
+        {
+          "dataset": "esc50",
+          "name": "ESC-50",
+          "role": "2,000 environmental and animal-sound clips as negatives.",
+          "rows": 2000,
+          "positive": 0,
+          "negative": 2000,
+          "groups": 1524,
+          "partitions": {
+            "train": 1434,
+            "validation": 277,
+            "test": 289
+          },
+          "rights_lane": "research_noncommercial",
+          "license": "CC BY-NC 3.0",
+          "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015\u20131018). ACM. https://doi.org/10.1145/2733373.2806390"
+        },
+        {
+          "dataset": "fsd50k",
+          "name": "FSD50K",
+          "role": "671 clips as negatives, including dog/bark and non-dog clips; only CC0/CC BY items admitted.",
+          "rows": 671,
+          "positive": 0,
+          "negative": 671,
+          "groups": 392,
+          "partitions": {
+            "train": 459,
+            "validation": 87,
+            "test": 125
+          },
+          "rights_lane": "core_releasable",
+          "license": "Dataset curation CC BY 4.0; item-level Freesound licenses vary; only CC0/CC BY items used",
+          "citation": "Fonseca, E., Favory, X., Pons, J., Font, F., & Serra, X. (2022). FSD50K: An Open Dataset of Human-Labeled Sound Events. IEEE/ACM Transactions on Audio, Speech, and Language Processing, 30, 829\u2013852. https://doi.org/10.1109/TASLP.2021.3133208"
+        },
+        {
+          "dataset": "goat_bleatings",
+          "name": "Goat Bleatings (VOCAPRA)",
+          "role": "939 public goat vocalization clips balanced across eight emission contexts (120 each except social isolation 99); context labels are provenance only. Source is a four-dairy-farm dataset, not a sanctuary/free-range corpus.",
+          "rows": 939,
+          "positive": 939,
+          "negative": 0,
+          "groups": 502,
+          "partitions": {
+            "train": 654,
+            "validation": 117,
+            "test": 168
+          },
+          "rights_lane": "core_releasable",
+          "license": "CC BY 4.0",
+          "citation": "Ntalampiras, S., Ludovico, L. A., Presti, G., Vena, M. V., Fantini, D., Ogel, T., Celozzi, S., Battini, M., & Mattiello, S. (2023). Goat Bleatings [Data set]. Zenodo. https://doi.org/10.5281/zenodo.7530401"
+        },
+        {
+          "dataset": "local",
+          "name": "Private local acoustic research collection; location withheld",
+          "role": "Local positive field clips from the 2026-12-24 human tag backfill; grouped by source recording. No local negatives are included in this prototype.",
+          "rows": 7,
+          "positive": 7,
+          "negative": 0,
+          "groups": 7,
+          "partitions": {
+            "train": 5,
+            "validation": 0,
+            "test": 2
+          },
+          "rights_lane": "private_local",
+          "license": "Private local research material; no redistribution",
+          "citation": "The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-reviewed acoustic curation decisions; audio and exact local manifests are not redistributed."
+        },
+        {
+          "dataset": "perch2",
+          "name": "Google Perch 2.0 feature backbone",
+          "role": "Frozen 1,536-dimensional feature backbone; weights not redistributed.",
+          "rows": null,
+          "rights_lane": "external_dependency_not_redistributed",
+          "citation": "van Merri\u00ebnboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665"
+        }
+      ],
+      "split_audit": {
+        "grouping": "recording/source-group hashed partitions",
+        "local_positive_counts": {
+          "spans": 7,
+          "recordings": 7,
+          "dates": 3
+        },
+        "local_negative_status": "no explicit local negatives; local specificity unmeasured",
+        "field_validation": "none"
+      },
+      "training_manifest_public": false,
+      "note": "Offline research prototype; public open/permissive plus tag-backfilled local positives; not deployed; not field-validated.",
+      "dataset_citations_file": "release_summaries/goatnet/dataset-citations.json",
+      "dataset_citations": {
+        "schema_version": 1,
+        "release_id": "goatnet-research-0.1.0-perch2",
+        "note": "Dataset-level citation ledger for this research prototype. Roles describe use in this release; public source labels are not promoted to local field absence review.",
+        "sources": [
+          {
+            "name": "ESC-50",
+            "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015\u20131018). ACM. https://doi.org/10.1145/2733373.2806390",
+            "doi": "10.1145/2733373.2806390",
+            "license": "CC BY-NC 3.0",
+            "url": "https://github.com/karolpiczak/ESC-50",
+            "rights_lane": "research_noncommercial",
+            "id": "esc50",
+            "role": "2,000 environmental and animal-sound clips as negatives.",
+            "rows_used": 2000,
+            "positives": 0,
+            "negatives": 2000
+          },
+          {
+            "name": "FSD50K",
+            "citation": "Fonseca, E., Favory, X., Pons, J., Font, F., & Serra, X. (2022). FSD50K: An Open Dataset of Human-Labeled Sound Events. IEEE/ACM Transactions on Audio, Speech, and Language Processing, 30, 829\u2013852. https://doi.org/10.1109/TASLP.2021.3133208",
+            "dataset_doi": "10.5281/zenodo.4060432",
+            "license": "Dataset curation CC BY 4.0; item-level Freesound licenses vary; only CC0/CC BY items used",
+            "url": "https://doi.org/10.5281/zenodo.4060432",
+            "rights_lane": "core_releasable",
+            "id": "fsd50k",
+            "role": "671 clips as negatives, including dog/bark and non-dog clips; only CC0/CC BY items admitted.",
+            "rows_used": 671,
+            "positives": 0,
+            "negatives": 671
+          },
+          {
+            "name": "Goat Bleatings (VOCAPRA)",
+            "citation": "Ntalampiras, S., Ludovico, L. A., Presti, G., Vena, M. V., Fantini, D., Ogel, T., Celozzi, S., Battini, M., & Mattiello, S. (2023). Goat Bleatings [Data set]. Zenodo. https://doi.org/10.5281/zenodo.7530401",
+            "doi": "10.5281/zenodo.7530401",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.7530401",
+            "rights_lane": "core_releasable",
+            "id": "goat_bleatings",
+            "role": "939 public goat vocalization clips balanced across eight emission contexts (120 each except social isolation 99); context labels are provenance only. Source is a four-dairy-farm dataset, not a sanctuary/free-range corpus.",
+            "rows_used": 939,
+            "positives": 939,
+            "negatives": 0
+          },
+          {
+            "name": "Private local acoustic research collection; location withheld",
+            "citation": "The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-reviewed acoustic curation decisions; audio and exact local manifests are not redistributed.",
+            "license": "Private local research material; no redistribution",
+            "url": null,
+            "rights_lane": "private_local",
+            "id": "local",
+            "role": "Local positive field clips from the 2026-12-24 human tag backfill; grouped by source recording. No local negatives are included in this prototype.",
+            "rows_used": 7,
+            "positives": 7,
+            "negatives": 0,
+            "local_aggregate": {
+              "spans": 7,
+              "recordings": 7,
+              "dates": 3
+            }
+          },
+          {
+            "name": "Google Perch 2.0 feature backbone",
+            "citation": "van Merri\u00ebnboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665",
+            "license": "Upstream Perch model terms apply; weights are not redistributed here",
+            "url": "https://arxiv.org/abs/2508.04665",
+            "rights_lane": "external_dependency_not_redistributed",
+            "id": "perch2",
+            "role": "Frozen 1,536-dimensional feature backbone; weights not redistributed.",
+            "rows_used": null,
+            "positives": null,
+            "negatives": null
+          }
+        ]
+      }
+    },
+    "pignet-v4": {
+      "release_id": "pignet-research-0.4.0-perch2",
+      "model_family": "PigNet",
+      "total_samples": 16570,
+      "rights": {
+        "external_bootstrap_only": 4375,
+        "research_noncommercial": 1434,
+        "core_releasable": 5516,
+        "public_cc_by_auxiliary": 874,
+        "private_local_training": 3371,
+        "private_local_diagnostic": 1000
+      },
+      "source_summary": [
+        {
+          "dataset": "esc50",
+          "rows": 1434,
+          "positive": 25,
+          "negative": 1409,
+          "rights_lane": "research_noncommercial",
+          "label_authority": "public_dataset_label"
+        },
+        {
+          "dataset": "fsd50k",
+          "rows": 19,
+          "positive": 19,
+          "negative": 0,
+          "rights_lane": "core_releasable",
+          "label_authority": "public_dataset_label"
+        },
+        {
+          "dataset": "inat-cat",
+          "rows": 18,
+          "positive": 0,
+          "negative": 18,
+          "rights_lane": "core_releasable",
+          "label_authority": "public_dataset_label"
+        },
+        {
+          "dataset": "inat-chicken",
+          "rows": 29,
+          "positive": 0,
+          "negative": 29,
+          "rights_lane": "core_releasable",
+          "label_authority": "public_dataset_label"
+        },
+        {
+          "dataset": "insectset459",
+          "rows": 1441,
+          "positive": 0,
+          "negative": 1441,
+          "rights_lane": "core_releasable",
+          "label_authority": "public_dataset_label"
+        },
+        {
+          "dataset": "laying-hen",
+          "rows": 96,
+          "positive": 0,
+          "negative": 96,
+          "rights_lane": "core_releasable",
+          "label_authority": "public_dataset_label"
+        },
+        {
+          "dataset": "local-dog-hard-negative",
+          "rows": 227,
+          "positive": 0,
+          "negative": 227,
+          "rights_lane": "private_local_training",
+          "label_authority": "human_confirmed_or_v3_local_lane"
+        },
+        {
+          "dataset": "local-pig-v3",
+          "rows": 163,
+          "positive": 75,
+          "negative": 88,
+          "rights_lane": "private_local_training",
+          "label_authority": "human_confirmed_or_v3_local_lane"
+        },
+        {
+          "dataset": "local-reviewed-negative",
+          "rows": 1000,
+          "positive": 0,
+          "negative": 1000,
+          "rights_lane": "private_local_diagnostic",
+          "label_authority": "human_confirmed_or_v3_local_lane"
+        },
+        {
+          "dataset": "local-reviewed-negative-new",
+          "rows": 2207,
+          "positive": 0,
+          "negative": 2207,
+          "rights_lane": "private_local_training",
+          "label_authority": "human_confirmed_or_v3_local_lane"
+        },
+        {
+          "dataset": "local-reviewed-positive-new",
+          "rows": 774,
+          "positive": 774,
+          "negative": 0,
+          "rights_lane": "private_local_training",
+          "label_authority": "human_confirmed_or_v3_local_lane"
+        },
+        {
+          "dataset": "oxfordshire",
+          "rows": 1656,
+          "positive": 0,
+          "negative": 1656,
+          "rights_lane": "core_releasable",
+          "label_authority": "public_dataset_label"
+        },
+        {
+          "dataset": "poultry-health",
+          "rows": 79,
+          "positive": 0,
+          "negative": 79,
+          "rights_lane": "core_releasable",
+          "label_authority": "public_dataset_label"
+        },
+        {
+          "dataset": "ross308",
+          "rows": 150,
+          "positive": 0,
+          "negative": 150,
+          "rights_lane": "core_releasable",
+          "label_authority": "public_dataset_label"
+        },
+        {
+          "dataset": "smartears",
+          "rows": 2028,
+          "positive": 0,
+          "negative": 2028,
+          "rights_lane": "core_releasable",
+          "label_authority": "public_dataset_label"
+        },
+        {
+          "dataset": "soundwel",
+          "rows": 4375,
+          "positive": 4375,
+          "negative": 0,
+          "rights_lane": "external_bootstrap_only",
+          "label_authority": "public_dataset_label"
+        },
+        {
+          "dataset": "zenodo",
+          "rows": 874,
+          "positive": 675,
+          "negative": 199,
+          "rights_lane": "public_cc_by_auxiliary",
+          "label_authority": "public_dataset_label"
+        }
+      ],
+      "split_audit": {
+        "grouping": "recording/source-group and capture-date grouped",
+        "local_oof_folds": 5,
+        "note": "Local OOF is date-grouped; open validation/test held out; local labels candidate-enriched."
+      },
+      "training_manifest_public": false,
+      "note": "Active review-only field probe; new local positives/dog hard negatives added; prior 0.3.0 historical.",
+      "dataset_citations_file": "release_summaries/pignet-v4/dataset-citations.json",
+      "dataset_citations": {
+        "schema_version": 1,
+        "release_id": "pignet-research-0.4.0-perch2",
+        "note": "Dataset-level citation ledger for PigNet V4 (0.4.0). Roles describe use in this release; public source labels are not promoted to local field absence review.",
+        "sources": [
+          {
+            "id": "soundwel",
+            "name": "Soundwel Database",
+            "role": "Public pig-call positive training lane; recording-team-disjoint validation/test held out.",
+            "citation": "Briefer, E. F., Sypherd, C. C. R., Leliveld, L. M. C., Padilla de la Torre, M., Read, E. R., Gu\u00e9rin, C., Deiss, V., Monestier, C., Rasmussen, J. H., \u0160pinka, M., D\u00fcpjan, S., Boissy, A., Janczak, A. M., Hillmann, E., & Tallet, C. (2022). The Soundwel Database: a labeled pig vocalization repository (Version 1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.8252482",
+            "associated_publication": "Briefer, E. F., Sypherd, C. C. R., Linhart, P., Leliveld, L. M. C., Padilla de la Torre, M., Read, E. R., Gu\u00e9rin, C., Deiss, V., Monestier, C., Rasmussen, J. H., \u0160pinka, M., D\u00fcpjan, S., Boissy, A., Janczak, A. M., Hillmann, E., & Tallet, C. (2022). Classification of pig calls produced from birth to slaughter according to their emotional valence and context of production. Scientific Reports. https://doi.org/10.1038/s41598-022-07174-8",
+            "doi": "10.5281/zenodo.8252482",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.8252482",
+            "rights_lane": "external_bootstrap_only",
+            "rows_in_v3_training": 4375,
+            "rows_in_v4_training": 4375
+          },
+          {
+            "id": "esc50",
+            "name": "ESC-50",
+            "role": "Environmental and animal-sound negatives plus 25 ESC-50 pig training clips; official folds and source-file groups preserved.",
+            "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015\u20131018). ACM. https://doi.org/10.1145/2733373.2806390",
+            "doi": "10.1145/2733373.2806390",
+            "license": "CC BY-NC 3.0",
+            "url": "https://github.com/karolpiczak/ESC-50",
+            "rights_lane": "research_noncommercial",
+            "rows_in_v3_training": 1434,
+            "rows_in_v4_training": 1434
+          },
+          {
+            "id": "fsd50k",
+            "name": "FSD50K",
+            "role": "Public pig-clip positive training lane; only CC0/CC BY clip licenses admitted.",
+            "citation": "Fonseca, E., Favory, X., Pons, J., Font, F., & Serra, X. (2022). FSD50K: An Open Dataset of Human-Labeled Sound Events. IEEE/ACM Transactions on Audio, Speech, and Language Processing, 30, 829\u2013852. https://doi.org/10.1109/TASLP.2021.3133208",
+            "dataset_doi": "10.5281/zenodo.4060432",
+            "license": "Dataset curation CC BY 4.0; item-level Freesound licenses vary; only CC0/CC BY items used",
+            "url": "https://doi.org/10.5281/zenodo.4060432",
+            "rights_lane": "core_releasable",
+            "rows_in_v3_training": 19,
+            "rows_in_v4_training": 19
+          },
+          {
+            "id": "zenodo-14636641",
+            "name": "Ungulate vocalization dataset (domestic pig, wild boar, other ungulates)",
+            "role": "Public pig/wild-boar positives and other-ungulate hard negatives; animal-group-held-out positives reserved as an external challenge.",
+            "citation": "Lef\u00e8vre, R. A., Sypherd, C. C.-R., & Mandel-Briefer, \u00c9. F. (2025). Machine Learning Algorithms Can Predict Emotional Valence Across Ungulate Vocalizations [Data set]. Zenodo. https://doi.org/10.5281/zenodo.14636641",
+            "doi": "10.5281/zenodo.14636641",
+            "concept_doi": "10.5281/zenodo.10089548",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.14636641",
+            "rights_lane": "public_cc_by_auxiliary",
+            "rows_in_v3_training": 874,
+            "notes": "Source context and valence fields are provenance only; no emotion, valence, welfare, or behavior target is trained.",
+            "rows_in_v4_training": 874
+          },
+          {
+            "id": "smartears",
+            "name": "SmartEars poultry respiratory dataset",
+            "role": "Chicken-bearing and no-chicken farm-audio negatives.",
+            "citation": "Huang, J. (2025). SmartEars: A Practical Framework for Poultry Respiratory Monitoring via Spectrogram-Based Audio Classification and AI-Assisted Labeling (Version 2) [Data set]. Mendeley Data. https://doi.org/10.17632/dy6gtvt4mk.2",
+            "doi": "10.17632/dy6gtvt4mk.2",
+            "license": "CC BY 4.0",
+            "url": "https://data.mendeley.com/datasets/dy6gtvt4mk/2",
+            "rights_lane": "core_releasable",
+            "rows_in_v3_training": 2028,
+            "rows_in_v4_training": 2028
+          },
+          {
+            "id": "ross308",
+            "name": "Ross-308 broiler vocalization dataset",
+            "role": "Broiler/ambient audio negatives; grouped by individual bird.",
+            "citation": "Ibars Minguella, A., & Bonay Giner, E. (2026). Vocalization Audio Dataset of Ross-308 Broiler Chickens [Data set]. CORA. https://doi.org/10.34810/DATA3437",
+            "attribution_note": "Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record.",
+            "doi": "10.34810/DATA3437",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.34810/DATA3437",
+            "rights_lane": "core_releasable",
+            "rows_in_v3_training": 150,
+            "rows_in_v4_training": 150
+          },
+          {
+            "id": "poultry-health",
+            "name": "Poultry Vocalization Signal Dataset for Early Disease Detection",
+            "role": "Poultry/ambient audio negatives. Includes 25 Noise windows recorded as candidate negatives, not human-reviewed for pig absence.",
+            "citation": "Aworinde, H., Adebayo, S., Akinwunmi, A., Alabi, O., Ayandiji, A., Oke, O., Oyebamiji, A., Adeyemo, A., Sakpere, A., & Echetama, K. (2023). Poultry Vocalization Signal Dataset for Early Disease Detection (Version 1) [Data set]. Mendeley Data. https://doi.org/10.17632/zp4nf2dxbh.1",
+            "doi": "10.17632/zp4nf2dxbh.1",
+            "license": "CC BY 4.0",
+            "url": "https://data.mendeley.com/datasets/zp4nf2dxbh/1",
+            "rights_lane": "core_releasable",
+            "rows_in_v3_training": 79,
+            "rows_in_v4_training": 79
+          },
+          {
+            "id": "laying-hen",
+            "name": "Vocalization Patterns in Laying Hens",
+            "role": "Laying-hen control audio negatives.",
+            "citation": "Neethirajan, S. (2023). Vocalization Patterns in Laying Hens - An Analysis of Stress-Induced Audio Responses [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10433023",
+            "doi": "10.5281/zenodo.10433023",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.10433023",
+            "rights_lane": "core_releasable",
+            "rows_in_v3_training": 96,
+            "notes": "Experimental stress-context labels are provenance only and are not PigNet targets.",
+            "rows_in_v4_training": 96
+          },
+          {
+            "id": "insectset459",
+            "name": "InsectSet459",
+            "role": "Insect/background audio negatives.",
+            "citation": "Fai\u00df, M., & Stowell, D. (2026). InsectSet459: A large dataset for automatic acoustic identification of insects (Orthoptera and Cicadidae) (Version 1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.18554693",
+            "doi": "10.5281/zenodo.18554693",
+            "license": "CC BY 4.0; source items CC0\u2013CC BY",
+            "url": "https://doi.org/10.5281/zenodo.18554693",
+            "rights_lane": "core_releasable",
+            "rows_in_v3_training": 1441,
+            "rows_in_v4_training": 1441
+          },
+          {
+            "id": "oxfordshire-pam",
+            "name": "Orthoptera Passive Acoustic Monitoring Dataset",
+            "role": "Field-soundscape audio negatives; locked test sites retained as an external negative challenge.",
+            "citation": "Isupova, O., Browning, E., Kuzin, D., Mills, T., & Reece, S. (2026). Orthoptera Passive Acoustic Monitoring Dataset: Unlabelled and Active-Learning-Labelled UK Field Recordings [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20625750",
+            "doi": "10.5281/zenodo.20625750",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.20625750",
+            "rights_lane": "core_releasable",
+            "rows_in_v3_training": 1656,
+            "rows_in_v4_training": 1656
+          },
+          {
+            "id": "inaturalist-2026",
+            "name": "iNaturalist observation sound media",
+            "role": "Domestic chicken and domestic cat negatives; domestic dog external negative challenge; Sus scrofa external weak-positive probe.",
+            "citation": "iNaturalist contributors (2026). Observation sound media accessed through the iNaturalist API (https://api.inaturalist.org/v1/observations), snapshots 2026-07-15 for domestic chicken, domestic cat, and domestic dog, and 2026-08-03 for Sus scrofa. Per-sound-object licenses: CC0 or CC BY only.",
+            "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+            "url": "https://www.inaturalist.org",
+            "rights_lane": "core_releasable / open_external_challenge",
+            "rows_in_v3_training": 47,
+            "notes": "Taxon observation is not audited vocalization truth; the Sus scrofa probe is reported as a weak diagnostic, not recall.",
+            "rows_in_v4_training": 47
+          },
+          {
+            "id": "pine-hollow-local",
+            "name": "Private local acoustic archive",
+            "role": "Local development positives and new reviewed local positives, dog hard negatives, and other local negatives; local date-grouped OOF evaluation; V3 local dev/negative lanes preserved.",
+            "citation": "The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-reviewed acoustic curation decisions; audio and exact local manifests are not redistributed.",
+            "license": "Private local research material; no redistribution",
+            "url": null,
+            "rights_lane": "private_local_training / private_local_diagnostic",
+            "rows_in_v3_training": 1163,
+            "notes": "The 1,000 added local negatives are human-confirmed pig-absent archive clips. No coordinates, source paths, or private observation locations are published.",
+            "rows_in_v4_training": 4371,
+            "v4_new_local_rows": 3208,
+            "v4_local_positive_rows": 849,
+            "v4_local_negative_rows": 3522,
+            "note": "3,371 private_local_training rows (including 3,208 new local rows) + 1,000 private_local_diagnostic reviewed negatives; no audio or exact local manifests redistributed."
+          },
+          {
+            "id": "perch2-backbone",
+            "name": "Perch 2.0 frozen feature backbone",
+            "role": "External dependency; weights are not included in this release.",
+            "citation": "van Merri\u00ebnboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665",
+            "license": "Not redistributed; see upstream Google Research model terms",
+            "url": "https://arxiv.org/abs/2508.04665",
+            "model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff",
+            "rights_lane": "external_dependency_not_redistributed"
+          }
+        ]
+      }
+    },
+    "frognet-0.2.0": {
+      "release_id": "frognet-research-0.2.0-perch2",
+      "model_family": "FrogNet",
+      "total_samples": 12794,
+      "rights": {
+        "research_noncommercial": 1434,
+        "core_releasable": 5684,
+        "private_local_research": 5676
+      },
+      "source_summary": [
+        {
+          "dataset": "esc50",
+          "name": "ESC-50",
+          "rows": 1434,
+          "positive": 32,
+          "negative": 1402,
+          "rights_lane": "research_noncommercial",
+          "label_authority": "dataset_category_label"
+        },
+        {
+          "dataset": "regional-inaturalist-anura-2026-07-22",
+          "name": "iNaturalist regional Anura benchmark (2026-07-22 snapshot)",
+          "rows": 73,
+          "positive": 73,
+          "negative": 0,
+          "rights_lane": "core_releasable",
+          "label_authority": "research_grade_source_taxon_weak_window_label"
+        },
+        {
+          "dataset": "global-inaturalist-anura-20261225",
+          "name": "iNaturalist global Anura training tranche (2026-12-25 snapshot)",
+          "rows": 240,
+          "positive": 240,
+          "negative": 0,
+          "rights_lane": "core_releasable",
+          "label_authority": "research_grade_source_taxon_weak_window_label"
+        },
+        {
+          "dataset": "insectset459",
+          "name": "InsectSet459",
+          "rows": 1441,
+          "positive": 0,
+          "negative": 1441,
+          "rights_lane": "core_releasable",
+          "label_authority": "source_taxon_weak_frog_absence"
+        },
+        {
+          "dataset": "oxfordshire-pam",
+          "name": "Oxfordshire Orthoptera Passive Acoustic Monitoring Dataset",
+          "rows": 1656,
+          "positive": 0,
+          "negative": 1656,
+          "rights_lane": "core_releasable",
+          "label_authority": "site_annotation_weak_frog_absence"
+        },
+        {
+          "dataset": "smartears",
+          "name": "SmartEars poultry respiratory dataset",
+          "rows": 2028,
+          "positive": 0,
+          "negative": 2028,
+          "rights_lane": "core_releasable",
+          "label_authority": "controlled_poultry_recording_frog_absent"
+        },
+        {
+          "dataset": "ross308",
+          "name": "Ross-308 broiler vocalization dataset",
+          "rows": 150,
+          "positive": 0,
+          "negative": 150,
+          "rights_lane": "core_releasable",
+          "label_authority": "controlled_poultry_recording_frog_absent"
+        },
+        {
+          "dataset": "laying-hen",
+          "name": "Vocalization Patterns in Laying Hens",
+          "rows": 96,
+          "positive": 0,
+          "negative": 96,
+          "rights_lane": "core_releasable",
+          "label_authority": "controlled_poultry_recording_frog_absent"
+        },
+        {
+          "dataset": "local-frog-base",
+          "name": "Private local acoustic research collection \u2014 base local development rows",
+          "rows": 1244,
+          "positive": 1244,
+          "negative": 0,
+          "rights_lane": "private_local_research",
+          "label_authority": "human_reviewed_local_positive"
+        },
+        {
+          "dataset": "local-archive-positive",
+          "name": "Private local acoustic research collection \u2014 archive frog-positive rows",
+          "rows": 1575,
+          "positive": 1575,
+          "negative": 0,
+          "rights_lane": "private_local_research",
+          "label_authority": "human_reviewed_local_positive"
+        },
+        {
+          "dataset": "local-archive-insect-negative",
+          "name": "Private local acoustic research collection \u2014 insect-present / frog-absent rows",
+          "rows": 705,
+          "positive": 0,
+          "negative": 705,
+          "rights_lane": "private_local_research",
+          "label_authority": "human_reviewed_local_frog_absent_insect_present"
+        },
+        {
+          "dataset": "local-archive-other-negative",
+          "name": "Private local acoustic research collection \u2014 other frog-absent rows",
+          "rows": 2152,
+          "positive": 0,
+          "negative": 2152,
+          "rights_lane": "private_local_research",
+          "label_authority": "human_reviewed_local_frog_absent"
+        }
+      ],
+      "split_audit": {
+        "local_oof_grouping": "capture_date (5 folds)",
+        "global_anura_split": "species-disjoint train/validation/pilot; 120 training species; 30 held-out validation species",
+        "exact_row_level_manifest_public": false,
+        "private_manifest_note": "No exact row-level private training manifest was retained for this candidate; the frozen bundle training_manifest_hash is the logical candidate identifier, not a JSONL byte hash. The source joblib remains private."
+      },
+      "training_manifest_public": false,
+      "training_manifest_jsonl_sha256": null,
+      "logical_manifest_id": "frognet-0.2.0-candidate-20261225",
+      "source_artifact_sha256": "ca53c5369a31f31bf642fc30a9bf1a450ae9157d4df253b0803b12f685a7318e",
+      "note": "Selected spring candidate; threshold 0.90; NOT deployed. Local rows are private human-reviewed curation decisions; public source labels are weak-absence authorities. No audio or exact private manifests are redistributed.",
+      "dataset_citations_file": "release_summaries/frognet-0.2.0/dataset-citations.json",
+      "dataset_citations": {
+        "schema_version": 1,
+        "release_id": "frognet-research-0.2.0-perch2",
+        "note": "Dataset-level citation ledger for FrogNet Research 0.2.0. Roles describe training or evaluation use; public source labels are weak-absence authorities, not local human review.",
+        "sources": [
+          {
+            "id": "esc50",
+            "name": "ESC-50",
+            "role": "Environmental/animal-sound negatives (1,402) and frog-positive training clips (32); official folds and source-file groups preserved.",
+            "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015\u20131018). ACM. https://doi.org/10.1145/2733373.2806390",
+            "doi": "10.1145/2733373.2806390",
+            "license": "CC BY-NC 3.0",
+            "url": "https://github.com/karolpiczak/ESC-50",
+            "rights_lane": "research_noncommercial",
+            "rows_in_training": 1434
+          },
+          {
+            "id": "regional-inaturalist-anura",
+            "name": "iNaturalist regional Anura benchmark snapshot",
+            "role": "Permissively licensed regional frog positives for training (73) and held-out regional validation/test evaluation.",
+            "citation": "iNaturalist contributors (2026). Research-grade Anura observation sound media accessed through the iNaturalist API; regional benchmark snapshot 2026-07-22. Per-sound-object licenses: CC0 or CC BY only.",
+            "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+            "url": "https://www.inaturalist.org",
+            "rights_lane": "core_releasable",
+            "rows_in_training": 73
+          },
+          {
+            "id": "global-inaturalist-anura",
+            "name": "iNaturalist global Anura training tranche (2026-12-25)",
+            "role": "Global species-balanced frog positives: 240 training clips from 120 species; 60 validation clips from 30 held-out species used only for evaluation.",
+            "citation": "iNaturalist contributors (2026). Research-grade Anura observation sound media accessed through the iNaturalist API; global species-balanced tranche snapshot 2026-12-25. Per-sound-object licenses: CC0 or CC BY only; per-record attribution retained in the private acquisition ledger.",
+            "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+            "url": "https://www.inaturalist.org",
+            "rights_lane": "core_releasable",
+            "rows_in_training": 240,
+            "notes": "Species-disjoint split: training species and held-out validation species are disjoint; no source audio is redistributed."
+          },
+          {
+            "id": "insectset459",
+            "name": "InsectSet459",
+            "role": "Insect/background audio negatives; source-taxon weak frog-absence authority.",
+            "citation": "Fai\u00df, M., & Stowell, D. (2026). InsectSet459: A large dataset for automatic acoustic identification of insects (Orthoptera and Cicadidae) (Version 1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.18554693",
+            "doi": "10.5281/zenodo.18554693",
+            "license": "CC BY 4.0; source items CC0\u2013CC BY",
+            "url": "https://doi.org/10.5281/zenodo.18554693",
+            "rights_lane": "core_releasable",
+            "rows_in_training": 1441
+          },
+          {
+            "id": "oxfordshire-pam",
+            "name": "Oxfordshire Orthoptera Passive Acoustic Monitoring Dataset",
+            "role": "Field-soundscape audio negatives; locked test sites retained as an external negative challenge.",
+            "citation": "Isupova, O., Browning, E., Kuzin, D., Mills, T., & Reece, S. (2026). Orthoptera Passive Acoustic Monitoring Dataset: Unlabelled and Active-Learning-Labelled UK Field Recordings [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20625750",
+            "doi": "10.5281/zenodo.20625750",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.20625750",
+            "rights_lane": "core_releasable",
+            "rows_in_training": 1656
+          },
+          {
+            "id": "smartears",
+            "name": "SmartEars poultry respiratory dataset",
+            "role": "Chicken-bearing and no-chicken farm-audio negatives; controlled recording context.",
+            "citation": "Huang, J. (2025). SmartEars: A Practical Framework for Poultry Respiratory Monitoring via Spectrogram-Based Audio Classification and AI-Assisted Labeling (Version 2) [Data set]. Mendeley Data. https://doi.org/10.17632/dy6gtvt4mk.2",
+            "doi": "10.17632/dy6gtvt4mk.2",
+            "license": "CC BY 4.0",
+            "url": "https://data.mendeley.com/datasets/dy6gtvt4mk/2",
+            "rights_lane": "core_releasable",
+            "rows_in_training": 2028
+          },
+          {
+            "id": "ross308",
+            "name": "Ross-308 broiler vocalization dataset",
+            "role": "Broiler/ambient audio negatives; grouped by individual bird.",
+            "citation": "Ibars Minguella, A., & Bonay Giner, E. (2026). Vocalization Audio Dataset of Ross-308 Broiler Chickens [Data set]. CORA. https://doi.org/10.34810/DATA3437",
+            "attribution_note": "Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record.",
+            "doi": "10.34810/DATA3437",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.34810/DATA3437",
+            "rights_lane": "core_releasable",
+            "rows_in_training": 150
+          },
+          {
+            "id": "laying-hen",
+            "name": "Vocalization Patterns in Laying Hens",
+            "role": "Laying-hen control audio negatives; experimental stress-context labels are provenance only, not FrogNet targets.",
+            "citation": "Neethirajan, S. (2023). Vocalization Patterns in Laying Hens - An Analysis of Stress-Induced Audio Responses [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10433023",
+            "doi": "10.5281/zenodo.10433023",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.10433023",
+            "rights_lane": "core_releasable",
+            "rows_in_training": 96
+          },
+          {
+            "id": "private-local-research",
+            "name": "Private local acoustic research collection; location withheld",
+            "role": "Local development positives, archive frog positives, and human-reviewed frog-absent insect-present and other negatives; local date-grouped OOF benchmark.",
+            "citation": "The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-reviewed local acoustic curation decisions; audio and exact local manifests are not redistributed.",
+            "license": "Private local research material; no redistribution",
+            "url": null,
+            "rights_lane": "private_local_research",
+            "rows_in_training": 5676,
+            "note": "1,244 base local development positives + 1,575 archive frog positives + 705 archive frog-absent insect-present negatives + 2,152 archive other frog-absent negatives. No audio, coordinates, private paths, or private observation locations are published."
+          },
+          {
+            "id": "perch2-backbone",
+            "name": "Perch 2.0 frozen feature backbone",
+            "role": "External frozen feature backbone; weights are not included in this release.",
+            "citation": "van Merri\u00ebnboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665",
+            "license": "Not redistributed; see upstream Google Research model terms",
+            "url": "https://arxiv.org/abs/2508.04665",
+            "rights_lane": "external_dependency_not_redistributed",
+            "model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff"
+          }
+        ]
+      }
+    },
+    "insectnet-0.4.0": {
+      "release_id": "insectnet-research-0.4.0-perch2",
+      "model_family": "InsectNet",
+      "total_samples": 11775,
+      "rights": {
+        "core_releasable": 5736,
+        "research_noncommercial": 1409,
+        "private_local_research": 4431,
+        "public_cc_by_auxiliary": 199
+      },
+      "source_summary": [
+        {
+          "id": "esc50",
+          "name": "ESC-50",
+          "rows": 1409,
+          "positive": 0,
+          "negative": 1409,
+          "rights_lane": "research_noncommercial",
+          "role": "Environmental/animal-sound negatives; official source groups preserved."
+        },
+        {
+          "id": "insectset459",
+          "name": "InsectSet459",
+          "rows": 1441,
+          "positive": 1441,
+          "negative": 0,
+          "rights_lane": "core_releasable",
+          "role": "Insect acoustic positives (Orthoptera/Cicadidae) from the grouped training partition; validation/test retained as held-out evaluation."
+        },
+        {
+          "id": "oxfordshire-pam",
+          "name": "Oxfordshire Orthoptera Passive Acoustic Monitoring Dataset",
+          "rows": 1656,
+          "positive": 1033,
+          "negative": 623,
+          "rights_lane": "core_releasable",
+          "role": "Field Orthoptera/background train windows with expert temporal-overlap annotations; locked test sites retained as external challenge."
+        },
+        {
+          "id": "ross308",
+          "name": "Ross-308 broiler vocalization dataset",
+          "rows": 150,
+          "positive": 0,
+          "negative": 150,
+          "rights_lane": "core_releasable",
+          "role": "Broiler/ambient audio negatives; grouped by individual bird.",
+          "attribution_note": "Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record."
+        },
+        {
+          "id": "inat-cat-negatives",
+          "name": "iNaturalist domestic cat sound negatives",
+          "rows": 18,
+          "positive": 0,
+          "negative": 18,
+          "rights_lane": "core_releasable",
+          "role": "Domestic cat sound negatives; source-taxon weak label; training partition only."
+        },
+        {
+          "id": "inat-chicken-negatives",
+          "name": "iNaturalist domestic chicken sound negatives",
+          "rows": 29,
+          "positive": 0,
+          "negative": 29,
+          "rights_lane": "core_releasable",
+          "role": "Domestic chicken sound negatives; source-taxon weak label; training partition only."
+        },
+        {
+          "id": "global-inat-insecta",
+          "name": "iNaturalist global Insecta training tranche (2026-12-25)",
+          "rows": 239,
+          "positive": 239,
+          "negative": 0,
+          "rights_lane": "core_releasable",
+          "role": "Species-balanced global insect positives (120 training species; 60 validation clips/30 held-out species evaluated only)."
+        },
+        {
+          "id": "smartears",
+          "name": "SmartEars poultry respiratory dataset",
+          "rows": 2028,
+          "positive": 0,
+          "negative": 2028,
+          "rights_lane": "core_releasable",
+          "role": "Chicken-bearing and no-chicken farm-audio negatives; training partition only."
+        },
+        {
+          "id": "laying-hen",
+          "name": "Vocalization Patterns in Laying Hens",
+          "rows": 96,
+          "positive": 0,
+          "negative": 96,
+          "rights_lane": "core_releasable",
+          "role": "Laying-hen control audio negatives; training partition only; experimental stress-context labels are provenance only."
+        },
+        {
+          "id": "poultry-health",
+          "name": "Poultry Vocalization Signal Dataset for Early Disease Detection",
+          "rows": 79,
+          "positive": 0,
+          "negative": 79,
+          "rights_lane": "core_releasable",
+          "role": "Poultry/ambient audio negatives; training partition only; candidate-negative noise not human-reviewed for insect absence."
+        },
+        {
+          "id": "zenodo-14636641",
+          "name": "Ungulate vocalization dataset (domestic pig, wild boar, other ungulates)",
+          "rows": 199,
+          "positive": 0,
+          "negative": 199,
+          "rights_lane": "public_cc_by_auxiliary",
+          "role": "Declared other-animal/other-ungulate negatives; source context is provenance only."
+        },
+        {
+          "id": "private-local-research",
+          "name": "Private local acoustic research collection; location withheld",
+          "rows": 4431,
+          "positive": 1426,
+          "negative": 3005,
+          "rights_lane": "private_local_research",
+          "role": "Local confirmed insect-positive rows and local hard negatives: frog-only 852, chicken-present 1055, other-animal 962, no-other-head 136; date-grouped OOF benchmark and final fit.",
+          "note": "No audio, coordinates, private paths, or private observation locations are published. Local positives are concentrated Jul\u2013Oct 2026; no positive windows in Nov/Dec."
+        },
+        {
+          "id": "perch2-backbone",
+          "name": "Perch 2.0 frozen feature backbone",
+          "rows": 0,
+          "positive": 0,
+          "negative": 0,
+          "rights_lane": "external_dependency_not_redistributed",
+          "role": "External frozen feature backbone; weights are not included in this release."
+        }
+      ],
+      "split_audit": {
+        "local_oof_grouping": "balanced capture_date (5 folds)",
+        "open_positive_split": "InsectSet459 official grouped train/val/test; iNaturalist Insecta 120 train species / 30 held-out validation species",
+        "training_manifest_public": false,
+        "training_manifest_jsonl_sha256": "a80ca57b023b0a8b56006d90dbaca0c9343729322ca593e4d1211ffe24483462",
+        "note": "Exact row-level manifest is retained privately and hashed by SHA-256; no private paths or rows are redistributed in the public release."
+      },
+      "training_manifest_public": false,
+      "training_manifest_jsonl_sha256": "a80ca57b023b0a8b56006d90dbaca0c9343729322ca593e4d1211ffe24483462",
+      "logical_manifest_id": "insectnet-0.4.0-candidate-e-20261225",
+      "source_artifact_sha256": "5a514be04f74d4264b4a6d011a62a60bb45def6a2e31a2ac253b44a7535e6bf3",
+      "note": "Selected spring candidate; threshold 0.85; NOT deployed. Local rows are private human-confirmed curation decisions; public source labels are weak authorities. No audio or exact private manifests redistributed.",
+      "dataset_citations_file": "release_summaries/insectnet-0.4.0/dataset-citations.json",
+      "dataset_citations": {
+        "schema_version": 1,
+        "release_id": "insectnet-research-0.4.0-perch2",
+        "note": "Dataset-level citation and rights ledger for InsectNet Research 0.4.0. Counts match the retained candidate E training manifest; public source labels are weak-absence/taxon authorities, not local field truth.",
+        "sources": [
+          {
+            "id": "esc50",
+            "name": "ESC-50",
+            "rows": 1409,
+            "positive": 0,
+            "negative": 1409,
+            "rights_lane": "research_noncommercial",
+            "role": "Environmental/animal-sound negatives; official source groups preserved.",
+            "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015\u20131018). ACM. https://doi.org/10.1145/2733373.2806390",
+            "doi": "10.1145/2733373.2806390",
+            "license": "CC BY-NC 3.0",
+            "url": "https://github.com/karolpiczak/ESC-50"
+          },
+          {
+            "id": "insectset459",
+            "name": "InsectSet459",
+            "rows": 1441,
+            "positive": 1441,
+            "negative": 0,
+            "rights_lane": "core_releasable",
+            "role": "Insect acoustic positives (Orthoptera/Cicadidae) from the grouped training partition; validation/test retained as held-out evaluation.",
+            "citation": "Fai\u00df, M., & Stowell, D. (2026). InsectSet459: A large dataset for automatic acoustic identification of insects (Orthoptera and Cicadidae) (Version 1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.18554693",
+            "doi": "10.5281/zenodo.18554693",
+            "license": "CC BY 4.0; source items CC0\u2013CC BY",
+            "url": "https://doi.org/10.5281/zenodo.18554693"
+          },
+          {
+            "id": "oxfordshire-pam",
+            "name": "Oxfordshire Orthoptera Passive Acoustic Monitoring Dataset",
+            "rows": 1656,
+            "positive": 1033,
+            "negative": 623,
+            "rights_lane": "core_releasable",
+            "role": "Field Orthoptera/background train windows with expert temporal-overlap annotations; locked test sites retained as external challenge.",
+            "citation": "Isupova, O., Browning, E., Kuzin, D., Mills, T., & Reece, S. (2026). Orthoptera Passive Acoustic Monitoring Dataset: Unlabelled and Active-Learning-Labelled UK Field Recordings [Data set]. Zenodo. https://doi.org/10.5281/zenodo.20625750",
+            "doi": "10.5281/zenodo.20625750",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.20625750"
+          },
+          {
+            "id": "ross308",
+            "name": "Ross-308 broiler vocalization dataset",
+            "rows": 150,
+            "positive": 0,
+            "negative": 150,
+            "rights_lane": "core_releasable",
+            "role": "Broiler/ambient audio negatives; grouped by individual bird.",
+            "citation": "Ibars Minguella, A., & Bonay Giner, E. (2026). Vocalization Audio Dataset of Ross-308 Broiler Chickens [Data set]. CORA. https://doi.org/10.34810/DATA3437",
+            "attribution_note": "Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record.",
+            "doi": "10.34810/DATA3437",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.34810/DATA3437"
+          },
+          {
+            "id": "inat-cat-negatives",
+            "name": "iNaturalist domestic cat sound negatives",
+            "rows": 18,
+            "positive": 0,
+            "negative": 18,
+            "rights_lane": "core_releasable",
+            "role": "Domestic cat sound negatives; source-taxon weak label; training partition only.",
+            "citation": "iNaturalist contributors (2026). Observation sound media accessed through the iNaturalist API; snapshot 2026-07-15, domestic cat. Per-observation licenses CC0 or CC BY only.",
+            "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+            "url": "https://www.inaturalist.org"
+          },
+          {
+            "id": "inat-chicken-negatives",
+            "name": "iNaturalist domestic chicken sound negatives",
+            "rows": 29,
+            "positive": 0,
+            "negative": 29,
+            "rights_lane": "core_releasable",
+            "role": "Domestic chicken sound negatives; source-taxon weak label; training partition only.",
+            "citation": "iNaturalist contributors (2026). Observation sound media accessed through the iNaturalist API; snapshot 2026-07-15, domestic chicken. Per-observation licenses CC0 or CC BY only.",
+            "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+            "url": "https://www.inaturalist.org"
+          },
+          {
+            "id": "global-inat-insecta",
+            "name": "iNaturalist global Insecta training tranche (2026-12-25)",
+            "rows": 239,
+            "positive": 239,
+            "negative": 0,
+            "rights_lane": "core_releasable",
+            "role": "Species-balanced global insect positives (120 training species; 60 validation clips/30 held-out species evaluated only).",
+            "citation": "iNaturalist contributors (2026). Research-grade Insecta observation sound media accessed through the iNaturalist API; global species-balanced tranche snapshot 2026-12-25. Per-observation licenses CC0 or CC BY only; per-record attribution retained in the private acquisition ledger.",
+            "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+            "url": "https://www.inaturalist.org",
+            "notes": "Normalized species names overlap InsectSet459 for 72 of 150 species, with different recordings; 78 species names are additional. Not an independently species-disjoint superset."
+          },
+          {
+            "id": "smartears",
+            "name": "SmartEars poultry respiratory dataset",
+            "rows": 2028,
+            "positive": 0,
+            "negative": 2028,
+            "rights_lane": "core_releasable",
+            "role": "Chicken-bearing and no-chicken farm-audio negatives; training partition only.",
+            "citation": "Huang, J. (2025). SmartEars: A Practical Framework for Poultry Respiratory Monitoring via Spectrogram-Based Audio Classification and AI-Assisted Labeling (Version 2) [Data set]. Mendeley Data. https://doi.org/10.17632/dy6gtvt4mk.2",
+            "doi": "10.17632/dy6gtvt4mk.2",
+            "license": "CC BY 4.0",
+            "url": "https://data.mendeley.com/datasets/dy6gtvt4mk/2"
+          },
+          {
+            "id": "laying-hen",
+            "name": "Vocalization Patterns in Laying Hens",
+            "rows": 96,
+            "positive": 0,
+            "negative": 96,
+            "rights_lane": "core_releasable",
+            "role": "Laying-hen control audio negatives; training partition only; experimental stress-context labels are provenance only.",
+            "citation": "Neethirajan, S. (2023). Vocalization Patterns in Laying Hens - An Analysis of Stress-Induced Audio Responses [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10433023",
+            "doi": "10.5281/zenodo.10433023",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.10433023"
+          },
+          {
+            "id": "poultry-health",
+            "name": "Poultry Vocalization Signal Dataset for Early Disease Detection",
+            "rows": 79,
+            "positive": 0,
+            "negative": 79,
+            "rights_lane": "core_releasable",
+            "role": "Poultry/ambient audio negatives; training partition only; candidate-negative noise not human-reviewed for insect absence.",
+            "citation": "Aworinde, H., Adebayo, S., Akinwunmi, A., Alabi, O., Ayandiji, A., Oke, O., Oyebamiji, A., Adeyemo, A., Sakpere, A., & Echetama, K. (2023). Poultry Vocalization Signal Dataset for Early Disease Detection (Version 1) [Data set]. Mendeley Data. https://doi.org/10.17632/zp4nf2dxbh.1",
+            "doi": "10.17632/zp4nf2dxbh.1",
+            "license": "CC BY 4.0",
+            "url": "https://data.mendeley.com/datasets/zp4nf2dxbh/1"
+          },
+          {
+            "id": "zenodo-14636641",
+            "name": "Ungulate vocalization dataset (domestic pig, wild boar, other ungulates)",
+            "rows": 199,
+            "positive": 0,
+            "negative": 199,
+            "rights_lane": "public_cc_by_auxiliary",
+            "role": "Declared other-animal/other-ungulate negatives; source context is provenance only.",
+            "citation": "Lef\u00e8vre, R. A., Sypherd, C. C.-R., & Mandel-Briefer, \u00c9. F. (2025). Machine Learning Algorithms Can Predict Emotional Valence Across Ungulate Vocalizations [Data set]. Zenodo. https://doi.org/10.5281/zenodo.14636641",
+            "doi": "10.5281/zenodo.14636641",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.14636641"
+          },
+          {
+            "id": "private-local-research",
+            "name": "Private local acoustic research collection; location withheld",
+            "rows": 4431,
+            "positive": 1426,
+            "negative": 3005,
+            "rights_lane": "private_local_research",
+            "role": "Local confirmed insect-positive rows and local hard negatives: frog-only 852, chicken-present 1055, other-animal 962, no-other-head 136; date-grouped OOF benchmark and final fit.",
+            "citation": "The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-confirmed local acoustic curation decisions; audio and exact local manifests are not redistributed.",
+            "license": "Private local research material; no redistribution",
+            "url": null,
+            "note": "No audio, coordinates, private paths, or private observation locations are published. Local positives are concentrated Jul\u2013Oct 2026; no positive windows in Nov/Dec."
+          },
+          {
+            "id": "perch2-backbone",
+            "name": "Perch 2.0 frozen feature backbone",
+            "rows": 0,
+            "positive": 0,
+            "negative": 0,
+            "rights_lane": "external_dependency_not_redistributed",
+            "role": "External frozen feature backbone; weights are not included in this release.",
+            "citation": "van Merri\u00ebnboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665",
+            "license": "Not redistributed; see upstream Google Research model terms",
+            "url": "https://arxiv.org/abs/2508.04665"
+          }
+        ]
+      }
+    },
+    "chickennet-0.3.0": {
+      "release_id": "chickennet-research-0.3.0-perch2",
+      "model_family": "ChickenNet",
+      "total_samples": 8396,
+      "rights": {
+        "research_noncommercial": 1434,
+        "core_releasable": 2328,
+        "private_local_research": 4435,
+        "public_cc_by_auxiliary": 199
+      },
+      "source_summary": [
+        {
+          "id": "esc50",
+          "name": "ESC-50",
+          "rows": 1434,
+          "positive": 55,
+          "negative": 1379,
+          "rights_lane": "research_noncommercial",
+          "role": "Environmental-sound negatives plus ESC-50 chicken-call positives; official source groups preserved."
+        },
+        {
+          "id": "laying-hen",
+          "name": "Vocalization Patterns in Laying Hens",
+          "rows": 96,
+          "positive": 96,
+          "negative": 0,
+          "rights_lane": "core_releasable",
+          "role": "Laying-hen vocalization positives from weak recording-context labels; experimental stress labels are provenance only."
+        },
+        {
+          "id": "poultry-health",
+          "name": "Poultry Vocalization Signal Dataset for Early Disease Detection",
+          "rows": 54,
+          "positive": 54,
+          "negative": 0,
+          "rights_lane": "core_releasable",
+          "role": "Poultry-bearing positives; 25 candidate-noise/unknown windows excluded from fitting."
+        },
+        {
+          "id": "ross308",
+          "name": "Ross-308 broiler vocalization dataset",
+          "rows": 150,
+          "positive": 150,
+          "negative": 0,
+          "rights_lane": "core_releasable",
+          "role": "Ross-308 broiler positives from the grouped training partition; individual-bird groups preserved."
+        },
+        {
+          "id": "smartears",
+          "name": "SmartEars poultry respiratory dataset",
+          "rows": 2028,
+          "positive": 1381,
+          "negative": 647,
+          "rights_lane": "core_releasable",
+          "role": "SmartEars chicken-bearing and no-chicken audio from the grouped training partition."
+        },
+        {
+          "id": "zenodo-14636641",
+          "name": "Ungulate vocalization dataset (domestic pig, wild boar, other ungulates)",
+          "rows": 199,
+          "positive": 0,
+          "negative": 199,
+          "rights_lane": "public_cc_by_auxiliary",
+          "role": "Declared other-animal/other-ungulate negatives; source context is provenance only."
+        },
+        {
+          "id": "inat-2026-evaluation",
+          "name": "iNaturalist observation sound media (evaluation only)",
+          "rows": 0,
+          "positive": 0,
+          "negative": 0,
+          "rights_lane": "core_releasable",
+          "role": "Held-out evaluation lanes only: domestic chicken weak-positive challenge 42, domestic cat negative 26, domestic dog negative 26; not used for fitting."
+        },
+        {
+          "id": "private-local-research",
+          "name": "Private local acoustic research collection; location withheld",
+          "rows": 4435,
+          "positive": 1245,
+          "negative": 3190,
+          "rights_lane": "private_local_research",
+          "role": "Local confirmed chicken-positive rows plus field hard negatives: frog-negative 1564, insect-negative 528, other-animal 962, no-other 136.",
+          "note": "Local family counts: chicken-positive 1245; frog-negative 1564; insect-negative 528; no-other-head 136; other-animal 962. Local positives span Jul\u2013Dec 2026; no audio, coordinates, private paths, or private observation locations are published."
+        },
+        {
+          "id": "perch2-backbone",
+          "name": "Perch 2.0 frozen feature backbone",
+          "rows": 0,
+          "positive": 0,
+          "negative": 0,
+          "rights_lane": "external_dependency_not_redistributed",
+          "role": "External frozen feature backbone; weights are not included in this release."
+        }
+      ],
+      "split_audit": {
+        "local_oof_grouping": "balanced capture_date (5 folds)",
+        "open_positive_split": "ESC-50, Ross-308, SmartEars official partitions; iNaturalist challenge evaluation-only",
+        "training_manifest_public": false,
+        "training_manifest_jsonl_sha256": "2c6cc5cdd62d0c0ef05a26ba705ce2b00d341d259dadc5166dadd8c7f0f1ece1",
+        "note": "Exact row-level manifest retained privately and hashed by SHA-256; no private rows or paths are redistributed in the public release."
+      },
+      "training_manifest_public": false,
+      "training_manifest_jsonl_sha256": "2c6cc5cdd62d0c0ef05a26ba705ce2b00d341d259dadc5166dadd8c7f0f1ece1",
+      "logical_manifest_id": "chickennet-0.3.0-candidate-e-20261225",
+      "source_artifact_sha256": "e1e28dce990340d0cdb2648e95fb48e04962a33c0703617965c3beda4e1ba1da",
+      "note": "Selected spring candidate; threshold 0.60; NOT deployed. Local rows are private human-confirmed curation decisions; public source labels are weak/context authorities. No audio or exact private manifests redistributed.",
+      "dataset_citations_file": "release_summaries/chickennet-0.3.0/dataset-citations.json",
+      "dataset_citations": {
+        "schema_version": 1,
+        "release_id": "chickennet-research-0.3.0-perch2",
+        "note": "Dataset-level citation and rights ledger for ChickenNet Research 0.3.0. Counts match the retained candidate E training manifest; public source labels are weak/context authorities, not local field truth.",
+        "sources": [
+          {
+            "id": "esc50",
+            "name": "ESC-50",
+            "rows": 1434,
+            "positive": 55,
+            "negative": 1379,
+            "rights_lane": "research_noncommercial",
+            "role": "Environmental-sound negatives plus ESC-50 chicken-call positives; official source groups preserved.",
+            "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015\u20131018). ACM. https://doi.org/10.1145/2733373.2806390",
+            "doi": "10.1145/2733373.2806390",
+            "license": "CC BY-NC 3.0",
+            "url": "https://github.com/karolpiczak/ESC-50"
+          },
+          {
+            "id": "laying-hen",
+            "name": "Vocalization Patterns in Laying Hens",
+            "rows": 96,
+            "positive": 96,
+            "negative": 0,
+            "rights_lane": "core_releasable",
+            "role": "Laying-hen vocalization positives from weak recording-context labels; experimental stress labels are provenance only.",
+            "citation": "Neethirajan, S. (2023). Vocalization Patterns in Laying Hens - An Analysis of Stress-Induced Audio Responses [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10433023",
+            "doi": "10.5281/zenodo.10433023",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.10433023"
+          },
+          {
+            "id": "poultry-health",
+            "name": "Poultry Vocalization Signal Dataset for Early Disease Detection",
+            "rows": 54,
+            "positive": 54,
+            "negative": 0,
+            "rights_lane": "core_releasable",
+            "role": "Poultry-bearing positives; 25 candidate-noise/unknown windows excluded from fitting.",
+            "citation": "Aworinde, H., Adebayo, S., Akinwunmi, A., Alabi, O., Ayandiji, A., Oke, O., Oyebamiji, A., Adeyemo, A., Sakpere, A., & Echetama, K. (2023). Poultry Vocalization Signal Dataset for Early Disease Detection (Version 1) [Data set]. Mendeley Data. https://doi.org/10.17632/zp4nf2dxbh.1",
+            "doi": "10.17632/zp4nf2dxbh.1",
+            "license": "CC BY 4.0",
+            "url": "https://data.mendeley.com/datasets/zp4nf2dxbh/1"
+          },
+          {
+            "id": "ross308",
+            "name": "Ross-308 broiler vocalization dataset",
+            "rows": 150,
+            "positive": 150,
+            "negative": 0,
+            "rights_lane": "core_releasable",
+            "role": "Ross-308 broiler positives from the grouped training partition; individual-bird groups preserved.",
+            "citation": "Ibars Minguella, A., & Bonay Giner, E. (2026). Vocalization Audio Dataset of Ross-308 Broiler Chickens [Data set]. CORA. https://doi.org/10.34810/DATA3437",
+            "attribution_note": "Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record.",
+            "doi": "10.34810/DATA3437",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.34810/DATA3437"
+          },
+          {
+            "id": "smartears",
+            "name": "SmartEars poultry respiratory dataset",
+            "rows": 2028,
+            "positive": 1381,
+            "negative": 647,
+            "rights_lane": "core_releasable",
+            "role": "SmartEars chicken-bearing and no-chicken audio from the grouped training partition.",
+            "citation": "Huang, J. (2025). SmartEars: A Practical Framework for Poultry Respiratory Monitoring via Spectrogram-Based Audio Classification and AI-Assisted Labeling (Version 2) [Data set]. Mendeley Data. https://doi.org/10.17632/dy6gtvt4mk.2",
+            "doi": "10.17632/dy6gtvt4mk.2",
+            "license": "CC BY 4.0",
+            "url": "https://data.mendeley.com/datasets/dy6gtvt4mk/2"
+          },
+          {
+            "id": "zenodo-14636641",
+            "name": "Ungulate vocalization dataset (domestic pig, wild boar, other ungulates)",
+            "rows": 199,
+            "positive": 0,
+            "negative": 199,
+            "rights_lane": "public_cc_by_auxiliary",
+            "role": "Declared other-animal/other-ungulate negatives; source context is provenance only.",
+            "citation": "Lef\u00e8vre, R. A., Sypherd, C. C.-R., & Mandel-Briefer, \u00c9. F. (2025). Machine Learning Algorithms Can Predict Emotional Valence Across Ungulate Vocalizations [Data set]. Zenodo. https://doi.org/10.5281/zenodo.14636641",
+            "doi": "10.5281/zenodo.14636641",
+            "license": "CC BY 4.0",
+            "url": "https://doi.org/10.5281/zenodo.14636641"
+          },
+          {
+            "id": "inat-2026-evaluation",
+            "name": "iNaturalist observation sound media (evaluation only)",
+            "rows": 0,
+            "positive": 0,
+            "negative": 0,
+            "rights_lane": "core_releasable",
+            "role": "Held-out evaluation lanes only: domestic chicken weak-positive challenge 42, domestic cat negative 26, domestic dog negative 26; not used for fitting.",
+            "citation": "iNaturalist contributors (2026). Observation sound media accessed through the iNaturalist API; snapshots 2026-07-15 for domestic chicken, domestic cat, and domestic dog. Per-observation licenses CC0 or CC BY only.",
+            "license": "Per-observation CC0 or CC BY; no blanket dataset license",
+            "url": "https://www.inaturalist.org",
+            "notes": "Not training rows; evaluation-only citation included for transparency."
+          },
+          {
+            "id": "private-local-research",
+            "name": "Private local acoustic research collection; location withheld",
+            "rows": 4435,
+            "positive": 1245,
+            "negative": 3190,
+            "rights_lane": "private_local_research",
+            "role": "Local confirmed chicken-positive rows plus field hard negatives: frog-negative 1564, insect-negative 528, other-animal 962, no-other 136.",
+            "citation": "The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-confirmed local acoustic curation decisions; audio and exact local manifests are not redistributed.",
+            "license": "Private local research material; no redistribution",
+            "url": null,
+            "note": "Local family counts: chicken-positive 1245; frog-negative 1564; insect-negative 528; no-other-head 136; other-animal 962. Local positives span Jul\u2013Dec 2026; no audio, coordinates, private paths, or private observation locations are published."
+          },
+          {
+            "id": "perch2-backbone",
+            "name": "Perch 2.0 frozen feature backbone",
+            "rows": 0,
+            "positive": 0,
+            "negative": 0,
+            "rights_lane": "external_dependency_not_redistributed",
+            "role": "External frozen feature backbone; weights are not included in this release.",
+            "citation": "van Merri\u00ebnboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665",
+            "license": "Not redistributed; see upstream Google Research model terms",
+            "url": "https://arxiv.org/abs/2508.04665"
+          }
+        ]
+      }
+    }
+  }
+}

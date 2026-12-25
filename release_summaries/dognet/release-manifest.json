@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "release_id": "dognet-research-0.1.0-perch2",
+  "release_kind": "public_noncommercial_research_prototype",
+  "source_repository": "https://github.com/vortexpjeff/dognet",
+  "hub_repository": "TheVortexProject/dognet-research-0.1.0-perch2",
+  "created_at": "2026-12-25T00:00:00+00:00",
+  "custody": {
+    "coordinates_included": false,
+    "exact_deployed_bundle_public": false,
+    "note": "Offline research prototype, not a deployed field bundle.",
+    "private_paths_included": false,
+    "source_audio_included": false,
+    "source_joblib_public": false,
+    "training_audio_included": false,
+    "uploader_identities_included": false
+  },
+  "model": {
+    "bundle_id": "597f0c6211e1394c4e3ae044837ccfe7189c4964d12bedd1e63b970fabc0fbae",
+    "class_name": "dog_vocalization_present",
+    "deployed_threshold": null,
+    "deployment_status": "research prototype; not deployed",
+    "feature_dimension": 1536,
+    "logical_dataset_hash": "bec94dea0ed6ac2e9cd5835fb153ec084165383b54519b600f6b785bd3488863",
+    "research_threshold": 0.57,
+    "runtime_slug": "dognet-research-candidate",
+    "source_artifact_sha256": "68c92f91c1f2755bef8bbeb830080be3708dd2bbb872333e95ae3c6b82cb8756",
+    "training_manifest_jsonl_sha256": "39714ccc2d7dfffa528b6dd8238082e3e4f28b876450905d5bd9bbba00bd6a0b"
+  },
+  "bundle_files": {
+    "model_json_sha256": "255f28c8a8d3ebbded6db9b0199ac57eea294e1b57c39da6e65bce8b8bf7daab",
+    "weights_npz_sha256": "4898476d4c0ed3dcb77e48dafc7d43ba6d8585ddd0f238743a582ae99f2e5405",
+    "nested_inventory_sha256": "2aa3dafb488f9105acef290c9e59df43cd5ea2d8f729bbf7067246e4a8526a01"
+  },
+  "rights": {
+    "exact_training_manifest_public": false,
+    "license": "CC BY-NC-SA 4.0",
+    "perch_weights_included": false,
+    "public_audio_redistributed": false,
+    "rights_lane_counts": {
+      "core_releasable": 671,
+      "private_local": 262,
+      "research_noncommercial": 2000
+    }
+  },
+  "training_code_repository": "https://github.com/vortexpjeff/insectnet"
+}

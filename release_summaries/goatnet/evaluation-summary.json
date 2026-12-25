@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "release_id": "goatnet-research-0.1.0-perch2",
+  "status": "prototype_only_not_field_validation",
+  "threshold": 0.63,
+  "threshold_policy": "max F1 on validation partition only",
+  "combined_test": {
+    "macro_average_precision": 0.9993729452184328,
+    "macro_f1": 0.9665653495440729,
+    "per_class": {
+      "goat_vocalization_present": {
+        "average_precision": 0.9993729452184328,
+        "evaluated_samples": 584,
+        "f1": 0.9665653495440729,
+        "precision": 1.0,
+        "recall": 0.9352941176470588,
+        "support": 170
+      }
+    },
+    "samples": 584
+  },
+  "source_domain_diagnostics": {
+    "esc50_negative|test": {
+      "false_positive": 0,
+      "false_positive_rate": 0.0,
+      "flagged": 0,
+      "max_score": 0.5701113275647512,
+      "mean_score": 0.1321931604022184,
+      "min_score": 0.03654597360892254,
+      "n": 289,
+      "negative": 289,
+      "positive": 0,
+      "recall": null,
+      "true_positive": 0
+    },
+    "esc50_negative|validation": {
+      "false_positive": 0,
+      "false_positive_rate": 0.0,
+      "flagged": 0,
+      "max_score": 0.6269845380754536,
+      "mean_score": 0.14818138269541356,
+      "min_score": 0.0342098085781073,
+      "n": 277,
+      "negative": 277,
+      "positive": 0,
+      "recall": null,
+      "true_positive": 0
+    },
+    "fsd50k_negative|test": {
+      "false_positive": 0,
+      "false_positive_rate": 0.0,
+      "flagged": 0,
+      "max_score": 0.5649846169305898,
+      "mean_score": 0.1437482059702309,
+      "min_score": 0.025174503301402074,
+      "n": 125,
+      "negative": 125,
+      "positive": 0,
+      "recall": null,
+      "true_positive": 0
+    },
+    "fsd50k_negative|validation": {
+      "false_positive": 0,
+      "false_positive_rate": 0.0,
+      "flagged": 0,
+      "max_score": 0.5705108639489362,
+      "mean_score": 0.17427631509315517,
+      "min_score": 0.03407508284503489,
+      "n": 87,
+      "negative": 87,
+      "positive": 0,
+      "recall": null,
+      "true_positive": 0
+    },
+    "goat_bleatings|test": {
+      "false_positive": 0,
+      "false_positive_rate": null,
+      "flagged": 157,
+      "max_score": 0.9642782830820628,
+      "mean_score": 0.8339333264490569,
+      "min_score": 0.35433895883297317,
+      "n": 168,
+      "negative": 0,
+      "positive": 168,
+      "recall": 0.9345238095238095,
+      "true_positive": 157
+    },
+    "goat_bleatings|validation": {
+      "false_positive": 0,
+      "false_positive_rate": null,
+      "flagged": 113,
+      "max_score": 0.9507571088445533,
+      "mean_score": 0.8309039695157614,
+      "min_score": 0.4727558702073948,
+      "n": 117,
+      "negative": 0,
+      "positive": 117,
+      "recall": 0.9658119658119658,
+      "true_positive": 113
+    },
+    "local_private_field|test": {
+      "false_positive": 0,
+      "false_positive_rate": null,
+      "flagged": 2,
+      "max_score": 0.7393823835552927,
+      "mean_score": 0.7109721165506435,
+      "min_score": 0.6825618495459944,
+      "n": 2,
+      "negative": 0,
+      "positive": 2,
+      "recall": 1.0,
+      "true_positive": 2
+    }
+  },
+  "local_confirmed_target_recall": {
+    "local_positive_counts": {
+      "spans": 7,
+      "recordings": 7,
+      "dates": 3
+    },
+    "local_test": {
+      "flagged": 2,
+      "samples": 2,
+      "recall": 1.0
+    },
+    "local_validation": {
+      "flagged": null,
+      "samples": 0,
+      "recall": null
+    },
+    "note": "Combined test metrics include local positives; public test rows are not independent field estimates."
+  },
+  "caveats": [
+    "Local positives come from the 2026-12-24 human tag backfill; they are confirmed review tags, not independent new ear adjudications of each new lane.",
+    "There are no explicit local negatives for Dog/Duck/Goat yet; specificity is measured on public negatives only.",
+    "Duck and especially Goat local holdouts are very small; metrics are prototype evidence, not field validation.",
+    "Public clips are weakly labeled and center-cropped/padded to 5 s; do not use as deployment thresholds.",
+    "Model is an offline prototype; not imported into the listener, archive, or reviewed field lane."
+  ]
+}

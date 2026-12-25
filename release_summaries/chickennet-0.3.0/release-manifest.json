@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "release_id": "chickennet-research-0.3.0-perch2",
+  "release_kind": "public_noncommercial_research_candidate_not_deployed",
+  "source_repository": "https://github.com/vortexpjeff/chickennet",
+  "hub_repository": "TheVortexProject/chickennet-research-0.3.0-perch2",
+  "created_at": "2026-12-25T19:24:12Z",
+  "custody": {
+    "coordinates_included": false,
+    "private_paths_included": false,
+    "source_audio_included": false,
+    "source_joblib_public": false,
+    "training_audio_included": false,
+    "uploader_identities_included": false,
+    "exact_training_manifest_public": false,
+    "note": "Exact public JSON/NPZ bundle, sanitized summaries, and dataset-level citations are published; private audio, manifests, and joblib remain private."
+  },
+  "model": {
+    "bundle_id": "4532c9a2e6ce4677322abb97f2bd86028ee8c6f81798f0707086a0d101dc5f9c",
+    "class_name": "chicken_vocalization_present",
+    "feature_dimension": 1536,
+    "perch_model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff",
+    "runtime_slug": "chickennet-dev3-field-probe",
+    "selected_threshold": 0.6,
+    "threshold_status": "selected spring operating point; provisional; not calibrated on prospective field block",
+    "deployment_status": "not deployed",
+    "live_listener_relationship": "unchanged; new bundle not installed",
+    "source_artifact_sha256": "e1e28dce990340d0cdb2648e95fb48e04962a33c0703617965c3beda4e1ba1da",
+    "training_manifest_jsonl_sha256": "2c6cc5cdd62d0c0ef05a26ba705ce2b00d341d259dadc5166dadd8c7f0f1ece1",
+    "bundle_model_json_sha256": "5e14b74ff5fc2e57790fb8e4411c14f6edf4cdbea3447608cddf0e0d8fbfa513",
+    "bundle_weights_sha256": "4178fc0f0eee55a9444005eec57b46d4ec035bd5916355d337186f0a2c55911f"
+  },
+  "previous_release": {
+    "release_id": "chickennet-research-0.2.0-perch2",
+    "runtime_slug": "chickennet-dev2-field-probe",
+    "bundle_id": "d81cd5aee82176065f79abe4ae19db69f5c52c0ca4818d43fd981bf7781dcc41",
+    "threshold": 0.9999,
+    "status": "historical"
+  },
+  "rights": {
+    "license": "CC BY-NC-SA 4.0",
+    "training_audio_redistributed": false,
+    "perch_weights_included": false,
+    "rights_lane_counts": {
+      "research_noncommercial": 1434,
+      "core_releasable": 2328,
+      "private_local_research": 4435,
+      "public_cc_by_auxiliary": 199
+    }
+  },
+  "benchmark_summary": {
+    "local_oof_ap": 0.9697426726194455,
+    "local_oof_auc": 0.98806460953532,
+    "local_at_0.60": {
+      "tp": 1059,
+      "fn": 186,
+      "fp": 52,
+      "tn": 3138,
+      "precision": 0.9531953195319532,
+      "recall": 0.8506024096385543,
+      "fpr": 0.016300940438871474,
+      "f1": 0.8989813242784381,
+      "threshold": 0.6
+    },
+    "open_smartears_test_recall_at_0.60": 0.6954732510288066
+  }
+}

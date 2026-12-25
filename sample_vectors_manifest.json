@@ -1,0 +1,93 @@
+{
+  "schema": "vortex_sample_vectors_v1",
+  "description": "Two fixed 5 s Perch 2 vectors from CC BY 4.0 audio, with expected scores for the four published binary heads.",
+  "license_note": "Derived vectors and scores use CC BY 4.0 source audio; attribution is retained in the NPZ and this manifest. No raw audio is included.",
+  "npz_file": "sample_vectors.npz",
+  "npz_allow_pickle": false,
+  "npz_sha256": "2738e2d1371bfebbf4bbb6383a0e7a0974346190d6dedf45764262f7d00e0f10",
+  "model_order": [
+    "chickennet-dev2-field-probe",
+    "insectnet-dev2-field-probe",
+    "pignet-v3-research-candidate",
+    "frognet-dev4-field-probe"
+  ],
+  "models": [
+    {
+      "slug": "chickennet-dev2-field-probe",
+      "repository": "TheVortexProject/chickennet-research-0.2.0-perch2",
+      "threshold": 0.9999
+    },
+    {
+      "slug": "insectnet-dev2-field-probe",
+      "repository": "TheVortexProject/insectnet-research-0.3.0-perch2",
+      "threshold": 0.9995
+    },
+    {
+      "slug": "pignet-v3-research-candidate",
+      "repository": "TheVortexProject/pignet-research-0.3.0-perch2",
+      "threshold": 0.37692097058561097
+    },
+    {
+      "slug": "frognet-dev4-field-probe",
+      "repository": "TheVortexProject/frognet-research-0.1.0-perch2",
+      "threshold": 0.95
+    }
+  ],
+  "samples": [
+    {
+      "sample_id": "Ed_3p_10_F15_N_W_dw_ev1_M1_0-5s",
+      "source_file_name": "Ed_3p_10_F15_N_W_dw_ev1_M1.wav",
+      "source_audio_sha256": "7790d1aae9a9d73cd7988939f6591c94f3d468c8f4f53ac80043a72309203746",
+      "source_audio_bytes": 4000080,
+      "source_license": "CC BY 4.0",
+      "source_attribution": "Ramos-Romero, Green, Asensio, Torija Martinez (2024) DroneNoise Database, Univ. of Salford",
+      "source_url": "https://salford.figshare.com/articles/dataset/DroneNoise_Database/22133411",
+      "window_start_seconds": 0.0,
+      "window_seconds": 5.0,
+      "preprocess_recipe_id": "ffmpeg-mono-32khz-f32le-5s-nonoverlap-v1"
+    },
+    {
+      "sample_id": "Ed_Yn_10_H00_Y_C_nw_ev1_M6_0-5s",
+      "source_file_name": "Ed_Yn_10_H00_Y_C_nw_ev1_M6.wav",
+      "source_audio_sha256": "aedfcb394853084f3c80bb81891925750dba2e6b7cdcc47a17755dd6077fa62f",
+      "source_audio_bytes": 4000080,
+      "source_license": "CC BY 4.0",
+      "source_attribution": "Ramos-Romero, Green, Asensio, Torija Martinez (2024) DroneNoise Database, Univ. of Salford",
+      "source_url": "https://salford.figshare.com/articles/dataset/DroneNoise_Database/22133411",
+      "window_start_seconds": 0.0,
+      "window_seconds": 5.0,
+      "preprocess_recipe_id": "ffmpeg-mono-32khz-f32le-5s-nonoverlap-v1"
+    }
+  ],
+  "expected_raw_logits": [
+    [
+      -14.224246640495913,
+      -6.543591326017321,
+      -0.7505859515235114,
+      -8.499709151936662
+    ],
+    [
+      -12.99587917374068,
+      -13.360577197192965,
+      -0.5566456531638976,
+      -5.846867531044023
+    ]
+  ],
+  "expected_scores": [
+    [
+      6.644891380440851e-07,
+      0.0014372415376171105,
+      0.320693638327989,
+      0.0002034861409615652
+    ],
+    [
+      2.2696578983493706e-06,
+      1.5760658675675756e-06,
+      0.3643239455282681,
+      0.002880612595768222
+    ]
+  ],
+  "score_formula": "raw = intercept + sum((embedding - scaler_mean) / scaler_scale * coef); score = sigmoid(clip(raw, -60, 60))",
+  "vector_dtype": "float64",
+  "vector_dimension": 1536
+}

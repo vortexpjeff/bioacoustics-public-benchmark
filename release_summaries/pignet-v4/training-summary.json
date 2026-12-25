@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "release_id": "pignet-research-0.4.0-perch2",
+  "model_family": "PigNet",
+  "version": "0.4.0",
+  "runtime_slug": "pignet-v4-field-probe",
+  "class_name": "pig_vocalization_present",
+  "status": "active review-routing field probe; not calibrated; not a probability model",
+  "deployment_status": "active field probe in private local review-routing listener since 2026-12-25T06:22Z",
+  "bundle_id": "4cd1baba7425354e5e65d43a9707fa556354aa93eaa5ac59b75b6b701c15d517",
+  "bundle_files": {
+    "model_json_sha256": "1a37928033f1ef5365c91358766787a146e5c5a11f98eed2c66f8f45928ffb46",
+    "weights_npz_sha256": "fa41eeaa08ff732b46eb44f850f0c3382a49b75269c906376704bebb50ec6c7e",
+    "nested_inventory_sha256": "a787758a70aaf147903ce13bd399ccdd456c9077d5063bc5074c09380ce7d3d1"
+  },
+  "samples": 16570,
+  "positive": 5943,
+  "negative": 10627,
+  "local_training_rows_total": 4371,
+  "local_positive_rows": 849,
+  "local_negative_rows": 3522,
+  "local_new_rows": 3208,
+  "local_new_positive_rows": 774,
+  "local_new_dog_hard_negatives": 227,
+  "local_new_other_negative_rows": 2207,
+  "local_dates": 86,
+  "logical_dataset_hash": "7e4f2ca316490c270357ba852e8fc8de293a530787089b4af0eec13543a556f1",
+  "training_manifest_jsonl_sha256": "5ddbc4e5b761322711c67f030a4aca3033edeb26edb4ccbdd4beaf59fd9fb37b",
+  "source_artifact_sha256": "aad14b4751ad34d6955429b893c50ec09de05d1845e960f9c3bdce2ae269f63b",
+  "source_artifact_public": false,
+  "weighting_contract": "class_x_source_family_x_group_balanced_v1",
+  "model_C": 10.0,
+  "thresholds": {
+    "research_threshold": 0.8,
+    "field_review_threshold": 0.8
+  },
+  "threshold_policy": "provisional 0.80 selected from local OOF/open benchmark; not calibrated on a fresh prospective field block",
+  "rights": {
+    "external_bootstrap_only": 4375,
+    "research_noncommercial": 1434,
+    "core_releasable": 5516,
+    "public_cc_by_auxiliary": 874,
+    "private_local_training": 3371,
+    "private_local_diagnostic": 1000
+  },
+  "source_summary": [
+    {
+      "dataset": "esc50",
+      "rows": 1434,
+      "positive": 25,
+      "negative": 1409,
+      "rights_lane": "research_noncommercial",
+      "label_authority": "public_dataset_label"
+    },
+    {
+      "dataset": "fsd50k",
+      "rows": 19,
+      "positive": 19,
+      "negative": 0,
+      "rights_lane": "core_releasable",
+      "label_authority": "public_dataset_label"
+    },
+    {
+      "dataset": "inat-cat",
+      "rows": 18,
+      "positive": 0,
+      "negative": 18,
+      "rights_lane": "core_releasable",
+      "label_authority": "public_dataset_label"
+    },
+    {
+      "dataset": "inat-chicken",
+      "rows": 29,
+      "positive": 0,
+      "negative": 29,
+      "rights_lane": "core_releasable",
+      "label_authority": "public_dataset_label"
+    },
+    {
+      "dataset": "insectset459",
+      "rows": 1441,
+      "positive": 0,
+      "negative": 1441,
+      "rights_lane": "core_releasable",
+      "label_authority": "public_dataset_label"
+    },
+    {
+      "dataset": "laying-hen",
+      "rows": 96,
+      "positive": 0,
+      "negative": 96,
+      "rights_lane": "core_releasable",
+      "label_authority": "public_dataset_label"
+    },
+    {
+      "dataset": "local-dog-hard-negative",
+      "rows": 227,
+      "positive": 0,
+      "negative": 227,
+      "rights_lane": "private_local_training",
+      "label_authority": "human_confirmed_or_v3_local_lane"
+    },
+    {
+      "dataset": "local-pig-v3",
+      "rows": 163,
+      "positive": 75,
+      "negative": 88,
+      "rights_lane": "private_local_training",
+      "label_authority": "human_confirmed_or_v3_local_lane"
+    },
+    {
+      "dataset": "local-reviewed-negative",
+      "rows": 1000,
+      "positive": 0,
+      "negative": 1000,
+      "rights_lane": "private_local_diagnostic",
+      "label_authority": "human_confirmed_or_v3_local_lane"
+    },
+    {
+      "dataset": "local-reviewed-negative-new",
+      "rows": 2207,
+      "positive": 0,
+      "negative": 2207,
+      "rights_lane": "private_local_training",
+      "label_authority": "human_confirmed_or_v3_local_lane"
+    },
+    {
+      "dataset": "local-reviewed-positive-new",
+      "rows": 774,
+      "positive": 774,
+      "negative": 0,
+      "rights_lane": "private_local_training",
+      "label_authority": "human_confirmed_or_v3_local_lane"
+    },
+    {
+      "dataset": "oxfordshire",
+      "rows": 1656,
+      "positive": 0,
+      "negative": 1656,
+      "rights_lane": "core_releasable",
+      "label_authority": "public_dataset_label"
+    },
+    {
+      "dataset": "poultry-health",
+      "rows": 79,
+      "positive": 0,
+      "negative": 79,
+      "rights_lane": "core_releasable",
+      "label_authority": "public_dataset_label"
+    },
+    {
+      "dataset": "ross308",
+      "rows": 150,
+      "positive": 0,
+      "negative": 150,
+      "rights_lane": "core_releasable",
+      "label_authority": "public_dataset_label"
+    },
+    {
+      "dataset": "smartears",
+      "rows": 2028,
+      "positive": 0,
+      "negative": 2028,
+      "rights_lane": "core_releasable",
+      "label_authority": "public_dataset_label"
+    },
+    {
+      "dataset": "soundwel",
+      "rows": 4375,
+      "positive": 4375,
+      "negative": 0,
+      "rights_lane": "external_bootstrap_only",
+      "label_authority": "public_dataset_label"
+    },
+    {
+      "dataset": "zenodo",
+      "rows": 874,
+      "positive": 675,
+      "negative": 199,
+      "rights_lane": "public_cc_by_auxiliary",
+      "label_authority": "public_dataset_label"
+    }
+  ],
+  "training_code_repository": "https://github.com/vortexpjeff/insectnet",
+  "caveats": [
+    "Local positives for the new rows come from tag-backfilled human review, not independent new ear adjudications of every clip.",
+    "Local labels are candidate-enriched (review-queue selection at 0.60); local OOF is date-grouped but not a random field sample.",
+    "No fresh prospective field validation was completed before promotion; threshold 0.80 is provisional.",
+    "No explicit local-negative certainty for all old untagged archive clips; old decisions remain not_assessed.",
+    "Mixed pig+dog recall is lower than V3; other open-negative FPR at 0.80 is 6.2% test / 9.9% validation."
+  ]
+}

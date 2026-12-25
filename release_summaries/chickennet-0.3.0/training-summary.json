@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "release_id": "chickennet-research-0.3.0-perch2",
+  "model_family": "ChickenNet",
+  "version": "0.3.0",
+  "runtime_slug": "chickennet-dev3-field-probe",
+  "candidate_lineage": "ChickenNet 0.3.0 Candidate E (chickennet-0.3.0-candidate-e-20261225)",
+  "class_name": "chicken_vocalization_present",
+  "status": "public noncommercial research release; selected spring field candidate; NOT deployed; live listener unchanged",
+  "deployment_status": "not deployed",
+  "bundle_id": "4532c9a2e6ce4677322abb97f2bd86028ee8c6f81798f0707086a0d101dc5f9c",
+  "bundle_files": {
+    "model_json_sha256": "5e14b74ff5fc2e57790fb8e4411c14f6edf4cdbea3447608cddf0e0d8fbfa513",
+    "weights_npz_sha256": "4178fc0f0eee55a9444005eec57b46d4ec035bd5916355d337186f0a2c55911f",
+    "nested_inventory_sha256": "16ce0bf856afcb3d9c6d3685d94fe38c95e86cccf9b4cd103422956d68db44d9"
+  },
+  "threshold": 0.6,
+  "threshold_policy": "0.60 selected from local OOF and open-lane threshold benchmark; provisional; no prospective field block",
+  "samples": 8396,
+  "positive": 2981,
+  "negative": 5415,
+  "model_C": 10.0,
+  "local_training_rows": 4435,
+  "local_positive_rows": 1245,
+  "local_negative_rows": 3190,
+  "local_family_counts": {
+    "esc50": 1434,
+    "laying-hen": 96,
+    "poultry-health": 54,
+    "ross308": 150,
+    "smartears": 2028,
+    "local-insect-negative": 528,
+    "local-frog-negative": 1564,
+    "local-no-other-negative": 136,
+    "local-chicken-positive": 1245,
+    "local-other-animal-negative": 962,
+    "zenodo-other-animal-negative": 199
+  },
+  "source_summary": [
+    {
+      "id": "esc50",
+      "name": "ESC-50",
+      "rows": 1434,
+      "positive": 55,
+      "negative": 1379,
+      "rights_lane": "research_noncommercial",
+      "role": "Environmental-sound negatives plus ESC-50 chicken-call positives; official source groups preserved."
+    },
+    {
+      "id": "laying-hen",
+      "name": "Vocalization Patterns in Laying Hens",
+      "rows": 96,
+      "positive": 96,
+      "negative": 0,
+      "rights_lane": "core_releasable",
+      "role": "Laying-hen vocalization positives from weak recording-context labels; experimental stress labels are provenance only."
+    },
+    {
+      "id": "poultry-health",
+      "name": "Poultry Vocalization Signal Dataset for Early Disease Detection",
+      "rows": 54,
+      "positive": 54,
+      "negative": 0,
+      "rights_lane": "core_releasable",
+      "role": "Poultry-bearing positives; 25 candidate-noise/unknown windows excluded from fitting."
+    },
+    {
+      "id": "ross308",
+      "name": "Ross-308 broiler vocalization dataset",
+      "rows": 150,
+      "positive": 150,
+      "negative": 0,
+      "rights_lane": "core_releasable",
+      "role": "Ross-308 broiler positives from the grouped training partition; individual-bird groups preserved."
+    },
+    {
+      "id": "smartears",
+      "name": "SmartEars poultry respiratory dataset",
+      "rows": 2028,
+      "positive": 1381,
+      "negative": 647,
+      "rights_lane": "core_releasable",
+      "role": "SmartEars chicken-bearing and no-chicken audio from the grouped training partition."
+    },
+    {
+      "id": "zenodo-14636641",
+      "name": "Ungulate vocalization dataset (domestic pig, wild boar, other ungulates)",
+      "rows": 199,
+      "positive": 0,
+      "negative": 199,
+      "rights_lane": "public_cc_by_auxiliary",
+      "role": "Declared other-animal/other-ungulate negatives; source context is provenance only."
+    },
+    {
+      "id": "inat-2026-evaluation",
+      "name": "iNaturalist observation sound media (evaluation only)",
+      "rows": 0,
+      "positive": 0,
+      "negative": 0,
+      "rights_lane": "core_releasable",
+      "role": "Held-out evaluation lanes only: domestic chicken weak-positive challenge 42, domestic cat negative 26, domestic dog negative 26; not used for fitting."
+    },
+    {
+      "id": "private-local-research",
+      "name": "Private local acoustic research collection; location withheld",
+      "rows": 4435,
+      "positive": 1245,
+      "negative": 3190,
+      "rights_lane": "private_local_research",
+      "role": "Local confirmed chicken-positive rows plus field hard negatives: frog-negative 1564, insect-negative 528, other-animal 962, no-other 136.",
+      "note": "Local family counts: chicken-positive 1245; frog-negative 1564; insect-negative 528; no-other-head 136; other-animal 962. Local positives span Jul\u2013Dec 2026; no audio, coordinates, private paths, or private observation locations are published."
+    },
+    {
+      "id": "perch2-backbone",
+      "name": "Perch 2.0 frozen feature backbone",
+      "rows": 0,
+      "positive": 0,
+      "negative": 0,
+      "rights_lane": "external_dependency_not_redistributed",
+      "role": "External frozen feature backbone; weights are not included in this release."
+    }
+  ],
+  "rights": {
+    "research_noncommercial": 1434,
+    "core_releasable": 2328,
+    "private_local_research": 4435,
+    "public_cc_by_auxiliary": 199
+  },
+  "source_artifact_sha256": "e1e28dce990340d0cdb2648e95fb48e04962a33c0703617965c3beda4e1ba1da",
+  "source_artifact_public": false,
+  "training_manifest_jsonl_sha256": "2c6cc5cdd62d0c0ef05a26ba705ce2b00d341d259dadc5166dadd8c7f0f1ece1",
+  "training_manifest_public": false,
+  "training_manifest_note": "Exact row-level manifest retained privately and hashed by SHA-256; no private rows or paths are redistributed in the public release.",
+  "safe_bundle_vs_joblib_max_abs_score_diff": 0.0,
+  "caveats": [
+    "Local OOF labels are human-confirmed but candidate-enriched archival review rows; not a random field sample.",
+    "Local positives span Jul\u2013Dec 2026; seasonal/future shift is not validated.",
+    "Threshold 0.60 is selected from frozen local/OOF and open-lane sweeps; no prospective field block completed; not deployed.",
+    "iNaturalist chicken/dog/cat lanes are evaluation-only; iNat chicken challenge is taxon-associated weak-positive evidence, not exact-span truth.",
+    "Public open lanes include farm/poultry audio; they are not sanctuary/free-range field distributions."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "vortex_bioacoustics_evaluation_protocol_v1",
+  "scope": "Public provenance and evaluation-policy reference for the four current Perch 2 research bundles plus three offline research prototypes (DogNet, DuckNet, GoatNet); not a redistributable audio benchmark.",
+  "evaluation_units": [
+    "five-second mono 32 kHz windows",
+    "recording/event groups",
+    "exact adjudication spans where applicable"
+  ],
+  "mandatory_split_rules": [
+    "group by recording/event/source identity",
+    "group by capture date/site where available",
+    "never random-split overlapping windows from one recording across train/test",
+    "keep threshold-selection partitions separate from locked test partitions"
+  ],
+  "metrics": {
+    "ranking": [
+      "average_precision",
+      "roc_auc"
+    ],
+    "classification": [
+      "precision",
+      "recall",
+      "macro_f1",
+      "confusion_matrix"
+    ],
+    "localization": [
+      "box IoU at 0.1 and 0.3",
+      "IoMin at 0.5 where box boundaries are ambiguous"
+    ],
+    "field_activation": {
+      "field_activation_load": "threshold-crossing windows per processed recording-hour on all field audio (unlabelled operational load)",
+      "random_control_sample": "threshold-crossing windows per hour on deterministic 1-in-240 controls (unlabelled random-audio sample)",
+      "reviewed_negative_candidates": "human-confirmed absent items with head evidence; reviewed-candidate convenience sample, not continuous FPR"
+    }
+  },
+  "thresholds": {
+    "research_threshold": "reported per release in model_index.json / training summaries; not a calibrated probability",
+    "field_threshold": "runtime bundle event_threshold; review-routing only; distinct from research threshold where noted"
+  },
+  "privacy_boundary": [
+    "no private field audio",
+    "no exact local training manifest rows",
+    "no coordinates or private paths",
+    "no uploader identities"
+  ],
+  "reproducibility_checks": [
+    "verify model bundle SHA256SUMS and NPZ allow_pickle=False loading",
+    "compare source counts to release_summaries",
+    "re-run continuous-activation report read-only where private custody access exists",
+    "do not reinterpret public source labels as local human-confirmed absence"
+  ],
+  "prototype_scope_note": "DogNet, DuckNet, and GoatNet 0.1.0 are offline research prototypes with public plus tag-backfilled local positives and no explicit local negatives. Their metrics are small-sample diagnostics, not field validation; local specificity is unmeasured and they have no field activation telemetry.",
+  "frognet_0.2.0_note": "FrogNet Research 0.2.0 is a selected spring candidate at threshold 0.90, not deployed; its local OOF and open challenge metrics are frozen benchmark evidence, not a prospective field block."
+}

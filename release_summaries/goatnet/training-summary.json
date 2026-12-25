@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "release_id": "goatnet-research-0.1.0-perch2",
+  "model_family": "GoatNet",
+  "version": "0.1.0",
+  "runtime_slug": "goatnet-research-candidate",
+  "class_name": "goat_vocalization_present",
+  "status": "offline_research_prototype_not_deployed",
+  "bundle_id": "4875c3ab61a1fecedaa0a75451e46b3ec9396ca9abd72567902da6a97f289990",
+  "bundle_files": {
+    "model_json_sha256": "97a6c8b9391e935789c819b0867b5fabafd2a983c6c887e513096015b5ea573b",
+    "weights_npz_sha256": "d68873532dfa2d3e49a3eda69c4db46498dc120d6c9f054d3f65501b06ea891d",
+    "nested_inventory_sha256": "f845d13633c0a63d99a052bfcae7d1fe8a6aa756d014d29503b4ca1952627fa4"
+  },
+  "feature_contract": {
+    "backbone": "Google Perch 2 CPU",
+    "dimension": 1536,
+    "input": "5 s, 32 kHz, mono, float32"
+  },
+  "threshold": 0.63,
+  "threshold_policy": "max F1 on validation partition only",
+  "deployed_field_threshold": null,
+  "deployment_status": "research prototype; not deployed, not field-validated, not calibrated",
+  "counts": {
+    "by_partition_label": {
+      "test:negative": 414,
+      "test:positive": 170,
+      "train:negative": 1893,
+      "train:positive": 659,
+      "validation:negative": 364,
+      "validation:positive": 117
+    },
+    "by_source_label": {
+      "esc50_negative:negative": 2000,
+      "fsd50k_negative:negative": 671,
+      "goat_bleatings:positive": 939,
+      "local_private_field:positive": 7
+    },
+    "groups": 2425,
+    "labels": {
+      "negative": 2671,
+      "positive": 946
+    },
+    "rights_lanes": {
+      "core_releasable": 1610,
+      "private_local": 7,
+      "research_noncommercial": 2000
+    },
+    "total_rows": 3617
+  },
+  "metrics": {
+    "test": {
+      "macro_average_precision": 0.9993729452184328,
+      "macro_f1": 0.9665653495440729,
+      "per_class": {
+        "goat_vocalization_present": {
+          "average_precision": 0.9993729452184328,
+          "evaluated_samples": 584,
+          "f1": 0.9665653495440729,
+          "precision": 1.0,
+          "recall": 0.9352941176470588,
+          "support": 170
+        }
+      },
+      "samples": 584
+    },
+    "validation": {
+      "macro_average_precision": 0.998412498555721,
+      "macro_f1": 0.9826086956521739,
+      "per_class": {
+        "goat_vocalization_present": {
+          "average_precision": 0.998412498555721,
+          "evaluated_samples": 481,
+          "f1": 0.9826086956521739,
+          "precision": 1.0,
+          "recall": 0.9658119658119658,
+          "support": 117
+        }
+      },
+      "samples": 481
+    }
+  },
+  "source_domain_diagnostics": {
+    "esc50_negative|test": {
+      "false_positive": 0,
+      "false_positive_rate": 0.0,
+      "flagged": 0,
+      "max_score": 0.5701113275647512,
+      "mean_score": 0.1321931604022184,
+      "min_score": 0.03654597360892254,
+      "n": 289,
+      "negative": 289,
+      "positive": 0,
+      "recall": null,
+      "true_positive": 0
+    },
+    "esc50_negative|validation": {
+      "false_positive": 0,
+      "false_positive_rate": 0.0,
+      "flagged": 0,
+      "max_score": 0.6269845380754536,
+      "mean_score": 0.14818138269541356,
+      "min_score": 0.0342098085781073,
+      "n": 277,
+      "negative": 277,
+      "positive": 0,
+      "recall": null,
+      "true_positive": 0
+    },
+    "fsd50k_negative|test": {
+      "false_positive": 0,
+      "false_positive_rate": 0.0,
+      "flagged": 0,
+      "max_score": 0.5649846169305898,
+      "mean_score": 0.1437482059702309,
+      "min_score": 0.025174503301402074,
+      "n": 125,
+      "negative": 125,
+      "positive": 0,
+      "recall": null,
+      "true_positive": 0
+    },
+    "fsd50k_negative|validation": {
+      "false_positive": 0,
+      "false_positive_rate": 0.0,
+      "flagged": 0,
+      "max_score": 0.5705108639489362,
+      "mean_score": 0.17427631509315517,
+      "min_score": 0.03407508284503489,
+      "n": 87,
+      "negative": 87,
+      "positive": 0,
+      "recall": null,
+      "true_positive": 0
+    },
+    "goat_bleatings|test": {
+      "false_positive": 0,
+      "false_positive_rate": null,
+      "flagged": 157,
+      "max_score": 0.9642782830820628,
+      "mean_score": 0.8339333264490569,
+      "min_score": 0.35433895883297317,
+      "n": 168,
+      "negative": 0,
+      "positive": 168,
+      "recall": 0.9345238095238095,
+      "true_positive": 157
+    },
+    "goat_bleatings|validation": {
+      "false_positive": 0,
+      "false_positive_rate": null,
+      "flagged": 113,
+      "max_score": 0.9507571088445533,
+      "mean_score": 0.8309039695157614,
+      "min_score": 0.4727558702073948,
+      "n": 117,
+      "negative": 0,
+      "positive": 117,
+      "recall": 0.9658119658119658,
+      "true_positive": 113
+    },
+    "local_private_field|test": {
+      "false_positive": 0,
+      "false_positive_rate": null,
+      "flagged": 2,
+      "max_score": 0.7393823835552927,
+      "mean_score": 0.7109721165506435,
+      "min_score": 0.6825618495459944,
+      "n": 2,
+      "negative": 0,
+      "positive": 2,
+      "recall": 1.0,
+      "true_positive": 2
+    }
+  },
+  "source_summary": [
+    {
+      "dataset": "esc50",
+      "name": "ESC-50",
+      "role": "2,000 environmental and animal-sound clips as negatives.",
+      "rows": 2000,
+      "positive": 0,
+      "negative": 2000,
+      "groups": 1524,
+      "partitions": {
+        "train": 1434,
+        "validation": 277,
+        "test": 289
+      },
+      "rights_lane": "research_noncommercial",
+      "license": "CC BY-NC 3.0",
+      "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015–1018). ACM. https://doi.org/10.1145/2733373.2806390"
+    },
+    {
+      "dataset": "fsd50k",
+      "name": "FSD50K",
+      "role": "671 clips as negatives, including dog/bark and non-dog clips; only CC0/CC BY items admitted.",
+      "rows": 671,
+      "positive": 0,
+      "negative": 671,
+      "groups": 392,
+      "partitions": {
+        "train": 459,
+        "validation": 87,
+        "test": 125
+      },
+      "rights_lane": "core_releasable",
+      "license": "Dataset curation CC BY 4.0; item-level Freesound licenses vary; only CC0/CC BY items used",
+      "citation": "Fonseca, E., Favory, X., Pons, J., Font, F., & Serra, X. (2022). FSD50K: An Open Dataset of Human-Labeled Sound Events. IEEE/ACM Transactions on Audio, Speech, and Language Processing, 30, 829–852. https://doi.org/10.1109/TASLP.2021.3133208"
+    },
+    {
+      "dataset": "goat_bleatings",
+      "name": "Goat Bleatings (VOCAPRA)",
+      "role": "939 public goat vocalization clips balanced across eight emission contexts (120 each except social isolation 99); context labels are provenance only. Source is a four-dairy-farm dataset, not a sanctuary/free-range corpus.",
+      "rows": 939,
+      "positive": 939,
+      "negative": 0,
+      "groups": 502,
+      "partitions": {
+        "train": 654,
+        "validation": 117,
+        "test": 168
+      },
+      "rights_lane": "core_releasable",
+      "license": "CC BY 4.0",
+      "citation": "Ntalampiras, S., Ludovico, L. A., Presti, G., Vena, M. V., Fantini, D., Ogel, T., Celozzi, S., Battini, M., & Mattiello, S. (2023). Goat Bleatings [Data set]. Zenodo. https://doi.org/10.5281/zenodo.7530401"
+    },
+    {
+      "dataset": "local",
+      "name": "Private local acoustic research collection; location withheld",
+      "role": "Local positive field clips from the 2026-12-24 human tag backfill; grouped by source recording. No local negatives are included in this prototype.",
+      "rows": 7,
+      "positive": 7,
+      "negative": 0,
+      "groups": 7,
+      "partitions": {
+        "train": 5,
+        "validation": 0,
+        "test": 2
+      },
+      "rights_lane": "private_local",
+      "license": "Private local research material; no redistribution",
+      "citation": "The Vortex Project (2026). Private local acoustic research collection; location withheld. Human-reviewed acoustic curation decisions; audio and exact local manifests are not redistributed."
+    },
+    {
+      "dataset": "perch2",
+      "name": "Google Perch 2.0 feature backbone",
+      "role": "Frozen 1,536-dimensional feature backbone; weights not redistributed.",
+      "rows": null,
+      "rights_lane": "external_dependency_not_redistributed",
+      "citation": "van Merriënboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665"
+    }
+  ],
+  "source_groups_total": 2425,
+  "local_positive_counts": {
+    "spans": 7,
+    "recordings": 7,
+    "dates": 3
+  },
+  "logical_dataset_hash": "1301217f2223142fa43601b53c7f0db285f5b23876b3e27dd349df64229f3523",
+  "training_manifest_jsonl_sha256": "ba683011aebb49609976cbc211663d9acd8e5a092dc06fd3cba25d0332558aed",
+  "source_artifact_sha256": "334a55eee6f17bbbb8e5ed7c6a714c83ae87def9e15ae4e3e6e92b0232ba837f",
+  "source_artifact_public": false,
+  "bundle_serialization": "checked JSON metadata + NPZ numeric arrays (allow_pickle=False); no pickled object",
+  "safe_bundle_vs_joblib_max_abs_score_diff": 0.0,
+  "caveats": [
+    "Local positives come from the 2026-12-24 human tag backfill; they are confirmed review tags, not independent new ear adjudications of each new lane.",
+    "There are no explicit local negatives for Dog/Duck/Goat yet; specificity is measured on public negatives only.",
+    "Duck and especially Goat local holdouts are very small; metrics are prototype evidence, not field validation.",
+    "Public clips are weakly labeled and center-cropped/padded to 5 s; do not use as deployment thresholds.",
+    "Model is an offline prototype; not imported into the listener, archive, or reviewed field lane."
+  ],
+  "perch_model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff"
+}

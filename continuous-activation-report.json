@@ -1,0 +1,357 @@
+{
+  "schema": "vortex_continuous_activation_report_v1",
+  "generated_at_utc": "2026-12-16T04:48:44.870214+00:00",
+  "privacy": "aggregate metrics only; no paths, hashes, coordinates, or audio",
+  "definitions": {
+    "field_activation_load": "threshold-crossing windows/hour over all field-ledger scored audio; unlabelled, not false-positive rate",
+    "random_control_sample": "saved 1-in-240 deterministic field-listener controls; unlabelled random-audio activation sample",
+    "reviewed_negative_candidates": "archive decision-form items with this head marked absent (certainty confirmed) and this head's evidence attached; non-target/pre-filled absences may not be independently adjudicated; reviewed-candidate convenience sample, not continuous FPR"
+  },
+  "models": {
+    "chickennet-dev2-field-probe": {
+      "head": "chicken",
+      "bundle_id": "d81cd5aee82176065f79abe4ae19db69f5c52c0ca4818d43fd981bf7781dcc41",
+      "field": {
+        "threshold": 0.9999,
+        "processed_windows": 944442,
+        "distinct_recordings": 314814,
+        "observed_hours": 1311.725,
+        "threshold_crossing_windows": 3163,
+        "threshold_crossing_windows_per_hour": 2.411,
+        "merged_events": 2525,
+        "merged_events_per_hour": 1.925,
+        "capture_start_utc": "2026-07-16T00:11:31.997921+00:00",
+        "capture_end_utc": "2026-10-22T14:48:49.030992+00:00",
+        "label_status": "all field-processed windows; unlabelled operational activation load",
+        "diurnal_strata_local_time": {
+          "night_00_05_local": {
+            "processed_windows": 174942,
+            "threshold_crossing_windows": 10,
+            "observed_hours": 242.975,
+            "threshold_crossing_windows_per_hour": 0.041
+          },
+          "morning_06_11_local": {
+            "processed_windows": 214200,
+            "threshold_crossing_windows": 1048,
+            "observed_hours": 297.5,
+            "threshold_crossing_windows_per_hour": 3.523
+          },
+          "afternoon_12_17_local": {
+            "processed_windows": 276291,
+            "threshold_crossing_windows": 1638,
+            "observed_hours": 383.738,
+            "threshold_crossing_windows_per_hour": 4.269
+          },
+          "evening_18_23_local": {
+            "processed_windows": 279009,
+            "threshold_crossing_windows": 467,
+            "observed_hours": 387.512,
+            "threshold_crossing_windows_per_hour": 1.205
+          }
+        },
+        "diurnal_strata_note": "local clock-hour bins from source filename timestamp within this report snapshot; unlabelled operational activation load, not acoustic or habitat stratification"
+      },
+      "random_controls": {
+        "threshold": 0.9999,
+        "control_recordings": 1255,
+        "control_windows": 3765,
+        "control_hours": 5.2292,
+        "threshold_crossing_windows": 0,
+        "threshold_crossing_windows_per_hour": 0.0,
+        "max_observed_score": 0.999899,
+        "note": "1-in-240 deterministic listener controls; unlabelled random-audio activation sample"
+      },
+      "reviewed_negative_candidates": {
+        "reviewed_negative_items_with_head_evidence": 1914,
+        "reviewed_negative_hours": 2.6583,
+        "threshold_crossing_items": 128,
+        "threshold_crossing_items_per_hour": 48.15,
+        "note": "archive decision-form items with this head marked absent (certainty confirmed) and this head's evidence attached; non-target/pre-filled absences may not be independently adjudicated; reviewed-candidate convenience sample, NOT random continuous FPR"
+      }
+    },
+    "insectnet-dev2-field-probe": {
+      "head": "insect",
+      "bundle_id": "ff8d28f5e8d0416eb63e7b958b6b950b69dd89a0baca0089f399b20cbc3c529f",
+      "field": {
+        "threshold": 0.9995,
+        "processed_windows": 806499,
+        "distinct_recordings": 268833,
+        "observed_hours": 1120.138,
+        "threshold_crossing_windows": 11236,
+        "threshold_crossing_windows_per_hour": 10.031,
+        "merged_events": 4253,
+        "merged_events_per_hour": 3.797,
+        "capture_start_utc": "2026-07-16T00:11:31.997921+00:00",
+        "capture_end_utc": "2026-10-03T00:37:28.978863+00:00",
+        "label_status": "all field-processed windows; unlabelled operational activation load",
+        "diurnal_strata_local_time": {
+          "night_00_05_local": {
+            "processed_windows": 146844,
+            "threshold_crossing_windows": 2678,
+            "observed_hours": 203.95,
+            "threshold_crossing_windows_per_hour": 13.131
+          },
+          "morning_06_11_local": {
+            "processed_windows": 180861,
+            "threshold_crossing_windows": 1661,
+            "observed_hours": 251.196,
+            "threshold_crossing_windows_per_hour": 6.612
+          },
+          "afternoon_12_17_local": {
+            "processed_windows": 240720,
+            "threshold_crossing_windows": 1306,
+            "observed_hours": 334.333,
+            "threshold_crossing_windows_per_hour": 3.906
+          },
+          "evening_18_23_local": {
+            "processed_windows": 238074,
+            "threshold_crossing_windows": 5591,
+            "observed_hours": 330.658,
+            "threshold_crossing_windows_per_hour": 16.909
+          }
+        },
+        "diurnal_strata_note": "local clock-hour bins from source filename timestamp within this report snapshot; unlabelled operational activation load, not acoustic or habitat stratification"
+      },
+      "random_controls": {
+        "threshold": 0.9995,
+        "control_recordings": 1055,
+        "control_windows": 3165,
+        "control_hours": 4.3958,
+        "threshold_crossing_windows": 17,
+        "threshold_crossing_windows_per_hour": 3.867,
+        "max_observed_score": 0.99999,
+        "note": "1-in-240 deterministic listener controls; unlabelled random-audio activation sample"
+      },
+      "reviewed_negative_candidates": {
+        "reviewed_negative_items_with_head_evidence": 1633,
+        "reviewed_negative_hours": 2.2681,
+        "threshold_crossing_items": 13,
+        "threshold_crossing_items_per_hour": 5.732,
+        "note": "archive decision-form items with this head marked absent (certainty confirmed) and this head's evidence attached; non-target/pre-filled absences may not be independently adjudicated; reviewed-candidate convenience sample, NOT random continuous FPR"
+      }
+    },
+    "frognet-dev4-field-probe": {
+      "head": "frog",
+      "bundle_id": "db54359b42526010a2e7782837d2ff8a5e7d98beeebba9214211a2ee83572fa8",
+      "field": {
+        "threshold": 0.95,
+        "processed_windows": 698052,
+        "distinct_recordings": 232684,
+        "observed_hours": 969.517,
+        "threshold_crossing_windows": 12404,
+        "threshold_crossing_windows_per_hour": 12.794,
+        "merged_events": 1347,
+        "merged_events_per_hour": 1.389,
+        "capture_start_utc": "2026-07-23T01:16:09.618704+00:00",
+        "capture_end_utc": "2026-10-03T00:37:28.978863+00:00",
+        "label_status": "all field-processed windows; unlabelled operational activation load",
+        "diurnal_strata_local_time": {
+          "night_00_05_local": {
+            "processed_windows": 120927,
+            "threshold_crossing_windows": 1210,
+            "observed_hours": 167.954,
+            "threshold_crossing_windows_per_hour": 7.204
+          },
+          "morning_06_11_local": {
+            "processed_windows": 154944,
+            "threshold_crossing_windows": 49,
+            "observed_hours": 215.2,
+            "threshold_crossing_windows_per_hour": 0.228
+          },
+          "afternoon_12_17_local": {
+            "processed_windows": 210774,
+            "threshold_crossing_windows": 75,
+            "observed_hours": 292.742,
+            "threshold_crossing_windows_per_hour": 0.256
+          },
+          "evening_18_23_local": {
+            "processed_windows": 211407,
+            "threshold_crossing_windows": 11070,
+            "observed_hours": 293.621,
+            "threshold_crossing_windows_per_hour": 37.702
+          }
+        },
+        "diurnal_strata_note": "local clock-hour bins from source filename timestamp within this report snapshot; unlabelled operational activation load, not acoustic or habitat stratification"
+      },
+      "random_controls": {
+        "threshold": 0.95,
+        "control_recordings": 907,
+        "control_windows": 2721,
+        "control_hours": 3.7792,
+        "threshold_crossing_windows": 64,
+        "threshold_crossing_windows_per_hour": 16.935,
+        "max_observed_score": 0.99994,
+        "note": "1-in-240 deterministic listener controls; unlabelled random-audio activation sample"
+      },
+      "reviewed_negative_candidates": {
+        "reviewed_negative_items_with_head_evidence": 1194,
+        "reviewed_negative_hours": 1.6583,
+        "threshold_crossing_items": 51,
+        "threshold_crossing_items_per_hour": 30.754,
+        "note": "archive decision-form items with this head marked absent (certainty confirmed) and this head's evidence attached; non-target/pre-filled absences may not be independently adjudicated; reviewed-candidate convenience sample, NOT random continuous FPR"
+      }
+    },
+    "pignet-v3-field-probe": {
+      "head": "pig",
+      "bundle_id": "fea71e40cb1387babaec248dd2f0c639e4c6cde79273e4e51470acd7c3d1a2c4",
+      "field": {
+        "threshold": 0.6,
+        "processed_windows": 6084,
+        "distinct_recordings": 2028,
+        "observed_hours": 8.45,
+        "threshold_crossing_windows": 68,
+        "threshold_crossing_windows_per_hour": 8.047,
+        "merged_events": 44,
+        "merged_events_per_hour": 5.207,
+        "capture_start_utc": "2026-12-15T20:21:59.421840+00:00",
+        "capture_end_utc": "2026-12-16T04:48:47.077864+00:00",
+        "label_status": "all field-processed windows; unlabelled operational activation load",
+        "diurnal_strata_local_time": {
+          "night_00_05_local": {
+            "processed_windows": 0,
+            "threshold_crossing_windows": 0,
+            "observed_hours": 0.0,
+            "threshold_crossing_windows_per_hour": null
+          },
+          "morning_06_11_local": {
+            "processed_windows": 0,
+            "threshold_crossing_windows": 0,
+            "observed_hours": 0.0,
+            "threshold_crossing_windows_per_hour": null
+          },
+          "afternoon_12_17_local": {
+            "processed_windows": 1899,
+            "threshold_crossing_windows": 67,
+            "observed_hours": 2.638,
+            "threshold_crossing_windows_per_hour": 25.403
+          },
+          "evening_18_23_local": {
+            "processed_windows": 4185,
+            "threshold_crossing_windows": 1,
+            "observed_hours": 5.812,
+            "threshold_crossing_windows_per_hour": 0.172
+          }
+        },
+        "diurnal_strata_note": "local clock-hour bins from source filename timestamp within this report snapshot; unlabelled operational activation load, not acoustic or habitat stratification"
+      },
+      "random_controls": {
+        "threshold": 0.6,
+        "control_recordings": 6,
+        "control_windows": 18,
+        "control_hours": 0.025,
+        "threshold_crossing_windows": 0,
+        "threshold_crossing_windows_per_hour": 0.0,
+        "max_observed_score": 0.236611,
+        "note": "1-in-240 deterministic listener controls; unlabelled random-audio activation sample"
+      },
+      "reviewed_negative_candidates": {
+        "reviewed_negative_items_with_head_evidence": 0,
+        "reviewed_negative_hours": 0.0,
+        "threshold_crossing_items": 0,
+        "threshold_crossing_items_per_hour": null,
+        "note": "archive decision-form items with this head marked absent (certainty confirmed) and this head's evidence attached; non-target/pre-filled absences may not be independently adjudicated; reviewed-candidate convenience sample, NOT random continuous FPR"
+      }
+    }
+  },
+  "research_only_bundles": {
+    "pignet-v3-research-candidate": {
+      "head": "pig",
+      "bundle_id": "91321ea5533456443d180296506ad0428f07a36958deaa442d1299a88288fdcf",
+      "field": {
+        "threshold": 0.37692097058561097,
+        "processed_windows": 78,
+        "distinct_recordings": 26,
+        "observed_hours": 0.108,
+        "threshold_crossing_windows": 5,
+        "threshold_crossing_windows_per_hour": 46.154,
+        "merged_events": 5,
+        "merged_events_per_hour": 46.154,
+        "capture_start_utc": "2026-12-15T20:15:30.567371+00:00",
+        "capture_end_utc": "2026-12-15T20:21:44.580379+00:00",
+        "label_status": "all field-processed windows; unlabelled operational activation load",
+        "diurnal_strata_local_time": {
+          "night_00_05_local": {
+            "processed_windows": 0,
+            "threshold_crossing_windows": 0,
+            "observed_hours": 0.0,
+            "threshold_crossing_windows_per_hour": null
+          },
+          "morning_06_11_local": {
+            "processed_windows": 0,
+            "threshold_crossing_windows": 0,
+            "observed_hours": 0.0,
+            "threshold_crossing_windows_per_hour": null
+          },
+          "afternoon_12_17_local": {
+            "processed_windows": 78,
+            "threshold_crossing_windows": 5,
+            "observed_hours": 0.108,
+            "threshold_crossing_windows_per_hour": 46.154
+          },
+          "evening_18_23_local": {
+            "processed_windows": 0,
+            "threshold_crossing_windows": 0,
+            "observed_hours": 0.0,
+            "threshold_crossing_windows_per_hour": null
+          }
+        },
+        "diurnal_strata_note": "local clock-hour bins from source filename timestamp within this report snapshot; unlabelled operational activation load, not acoustic or habitat stratification"
+      },
+      "random_controls": {
+        "threshold": 0.37692097058561097,
+        "control_recordings": 1,
+        "control_windows": 3,
+        "control_hours": 0.0042,
+        "threshold_crossing_windows": 0,
+        "threshold_crossing_windows_per_hour": 0.0,
+        "max_observed_score": 0.269212,
+        "note": "1-in-240 deterministic listener controls; unlabelled random-audio activation sample"
+      },
+      "reviewed_negative_candidates": {
+        "reviewed_negative_items_with_head_evidence": 1,
+        "reviewed_negative_hours": 0.0014,
+        "threshold_crossing_items": 1,
+        "threshold_crossing_items_per_hour": 720.0,
+        "note": "archive decision-form items with this head marked absent (certainty confirmed) and this head's evidence attached; non-target/pre-filled absences may not be independently adjudicated; reviewed-candidate convenience sample, NOT random continuous FPR"
+      },
+      "note": "published research bundle; not the live field bundle"
+    }
+  },
+  "coverage_and_domain_notes": {
+    "recording_date_ranges": {
+      "chickennet-dev2-field-probe": {
+        "head": "chicken",
+        "capture_start_utc": "2026-07-16T00:11:31.997921+00:00",
+        "capture_end_utc": "2026-10-22T14:48:49.030992+00:00",
+        "observed_hours": 1311.725,
+        "processed_windows": 944442
+      },
+      "insectnet-dev2-field-probe": {
+        "head": "insect",
+        "capture_start_utc": "2026-07-16T00:11:31.997921+00:00",
+        "capture_end_utc": "2026-10-03T00:37:28.978863+00:00",
+        "observed_hours": 1120.138,
+        "processed_windows": 806499
+      },
+      "frognet-dev4-field-probe": {
+        "head": "frog",
+        "capture_start_utc": "2026-07-23T01:16:09.618704+00:00",
+        "capture_end_utc": "2026-10-03T00:37:28.978863+00:00",
+        "observed_hours": 969.517,
+        "processed_windows": 698052
+      },
+      "pignet-v3-field-probe": {
+        "head": "pig",
+        "capture_start_utc": "2026-12-15T20:21:59.421840+00:00",
+        "capture_end_utc": "2026-12-16T04:48:47.077864+00:00",
+        "observed_hours": 8.45,
+        "processed_windows": 6084
+      }
+    },
+    "diurnal_acoustic_strata": "Not stratified in this aggregate snapshot. Local hour and acoustic covariates are not persisted in this report; pooled activation load must not be read as diurnal, seasonal, or habitat-specific effect.",
+    "precision_at_top_k": "Not computed in this aggregate snapshot. Top-k precision requires per-window scores plus reviewed labels and a fixed review budget; field activation load, deterministic 1-in-240 controls, and reviewed-negative candidates are separate non-equivalent lanes.",
+    "domain_shift": "ChickenNet training sources include the IRTA Audio Dataset of Ross-308 Broiler Chickens (DOI 10.34810/DATA3437), indoor commercial broiler acoustics. Field reporting here is an outdoor, stationary-microphone soundscape domain. Do not read public/source-domain results as field performance or vice versa.",
+    "note": "Added for release transparency; raw field audio, paths, coordinates, and exact local manifests are not included.",
+    "diurnal_strata": "Local clock-hour bins (night 00-05, morning 06-11, afternoon 12-17, evening 18-23) are included per field lane from source filename timestamps within each snapshot capture window. These are unlabelled operational activation loads, not acoustic or habitat strata; acoustic covariates are not persisted in this report."
+  }
+}
