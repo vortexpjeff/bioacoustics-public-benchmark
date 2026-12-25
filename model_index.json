@@ -333,7 +333,11 @@
         "load_rule": "numpy.load(..., allow_pickle=False)",
         "note": "Binary broad-head linear parameters; exact active PigNet V4 field bundle."
       },
-      "summary_only_metric_labels": []
+      "summary_only_metric_labels": [],
+      "zenodo_concept_doi": "10.5281/zenodo.25640307",
+      "zenodo_version_doi": "10.5281/zenodo.25640308",
+      "zenodo_record_id": 25640308,
+      "zenodo_record_url": "https://zenodo.org/record/25640308"
     },
     {
       "release_id": "frognet-research-0.2.0-perch2",
@@ -465,8 +469,8 @@
       "threshold_status": "selected_0.60_from_local_oof_and_open_lane_sweep_provisional"
     }
   ],
-  "index_revision": 8,
-  "updated_at_utc": "2026-12-25T19:30:38Z",
+  "index_revision": 9,
+  "updated_at_utc": "2026-12-25T20:22:21Z",
   "shared_backbone_contract": {
     "name": "Google Perch 2.0 (Perch v2, TensorFlow 2 CPU release)",
     "checkpoint_identifier": "google/bird-vocalization-classifier/tensorFlow2/perch_v2_cpu/1",
