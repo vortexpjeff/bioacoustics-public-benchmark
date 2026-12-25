@@ -427,7 +427,11 @@
       "summary_only_metric_labels": [],
       "deployment_status": "not_deployed",
       "field_validation": "no_prospective_field_block",
-      "threshold_status": "selected_0.85_from_local_oof_and_open_lane_sweep_provisional"
+      "threshold_status": "selected_0.85_from_local_oof_and_open_lane_sweep_provisional",
+      "zenodo_concept_doi": "10.5281/zenodo.25640404",
+      "zenodo_version_doi": "10.5281/zenodo.25640405",
+      "zenodo_record_id": 25640405,
+      "zenodo_record_url": "https://zenodo.org/record/25640405"
     },
     {
       "release_id": "chickennet-research-0.3.0-perch2",
@@ -473,8 +477,8 @@
       "threshold_status": "selected_0.60_from_local_oof_and_open_lane_sweep_provisional"
     }
   ],
-  "index_revision": 10,
-  "updated_at_utc": "2026-12-25T20:23:56Z",
+  "index_revision": 11,
+  "updated_at_utc": "2026-12-25T20:24:51Z",
   "shared_backbone_contract": {
     "name": "Google Perch 2.0 (Perch v2, TensorFlow 2 CPU release)",
     "checkpoint_identifier": "google/bird-vocalization-classifier/tensorFlow2/perch_v2_cpu/1",
