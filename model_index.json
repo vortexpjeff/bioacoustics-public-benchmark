@@ -337,7 +337,8 @@
       "zenodo_concept_doi": "10.5281/zenodo.25640307",
       "zenodo_version_doi": "10.5281/zenodo.25640308",
       "zenodo_record_id": 25640308,
-      "zenodo_record_url": "https://zenodo.org/record/25640308"
+      "zenodo_record_url": "https://zenodo.org/records/25640308",
+      "deployment_status": "active_field_probe"
     },
     {
       "release_id": "frognet-research-0.2.0-perch2",
@@ -384,7 +385,7 @@
       "zenodo_concept_doi": "10.5281/zenodo.25640378",
       "zenodo_version_doi": "10.5281/zenodo.25640379",
       "zenodo_record_id": 25640379,
-      "zenodo_record_url": "https://zenodo.org/record/25640379"
+      "zenodo_record_url": "https://zenodo.org/records/25640379"
     },
     {
       "release_id": "insectnet-research-0.4.0-perch2",
@@ -431,7 +432,7 @@
       "zenodo_concept_doi": "10.5281/zenodo.25640404",
       "zenodo_version_doi": "10.5281/zenodo.25640405",
       "zenodo_record_id": 25640405,
-      "zenodo_record_url": "https://zenodo.org/record/25640405"
+      "zenodo_record_url": "https://zenodo.org/records/25640405"
     },
     {
       "release_id": "chickennet-research-0.3.0-perch2",
@@ -478,11 +479,11 @@
       "zenodo_concept_doi": "10.5281/zenodo.25640414",
       "zenodo_version_doi": "10.5281/zenodo.25640415",
       "zenodo_record_id": 25640415,
-      "zenodo_record_url": "https://zenodo.org/record/25640415"
+      "zenodo_record_url": "https://zenodo.org/records/25640415"
     }
   ],
-  "index_revision": 13,
-  "updated_at_utc": "2026-12-25T20:26:37Z",
+  "index_revision": 14,
+  "updated_at_utc": "2026-12-25T23:24:32Z",
   "shared_backbone_contract": {
     "name": "Google Perch 2.0 (Perch v2, TensorFlow 2 CPU release)",
     "checkpoint_identifier": "google/bird-vocalization-classifier/tensorFlow2/perch_v2_cpu/1",
@@ -515,12 +516,12 @@
   "zenodo_concept_doi": "10.5281/zenodo.25640433",
   "zenodo_version_doi": "10.5281/zenodo.25640434",
   "zenodo_record_id": 25640434,
-  "zenodo_record_url": "https://zenodo.org/record/25640434",
+  "zenodo_record_url": "https://zenodo.org/records/25640434",
   "zenodo": {
     "concept_doi": "10.5281/zenodo.25640433",
     "version_doi": "10.5281/zenodo.25640434",
     "record_id": 25640434,
-    "record_url": "https://zenodo.org/record/25640434",
+    "record_url": "https://zenodo.org/records/25640434",
     "github_release_url": "https://github.com/vortexpjeff/bioacoustics-public-benchmark/releases/tag/bioacoustics-public-benchmark-v1.0",
     "huggingface_url": "https://huggingface.co/datasets/TheVortexProject/bioacoustics-public-benchmark"
   }
