@@ -17,6 +17,8 @@ tags:
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25640433.svg)](https://doi.org/10.5281/zenodo.25640433)
 
+The Vortex Project builds non-invasive, edge-first bioacoustic monitoring tools for animal sanctuaries, shelters, homesteads, and companion-pet environments — not industrial or factory-farm setups. All models run locally on Raspberry Pi 4 hardware as human-in-the-loop review aids over frozen Google Perch 2.0 embeddings.
+
 This dataset is a **public provenance and evaluation-protocol reference** for the four current Perch 2 bioacoustics research releases (with PigNet V4 active and InsectNet 0.4.0 + FrogNet 0.2.0 + ChickenNet 0.3.0 selected as spring candidates, not yet deployed) and three offline research prototypes (DogNet, DuckNet, GoatNet). It is not a redistribution of private field audio or private local training manifests.
 
 ## What is here
