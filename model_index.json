@@ -179,7 +179,7 @@
       "research_thresholds": {
         "dog_vocalization_present": 0.57
       },
-      "field_review_threshold": null,
+      "field_review_threshold": 0.57,
       "samples": 2933,
       "source_artifact_sha256": "68c92f91c1f2755bef8bbeb830080be3708dd2bbb872333e95ae3c6b82cb8756",
       "logical_dataset_hash": "bec94dea0ed6ac2e9cd5835fb153ec084165383b54519b600f6b785bd3488863",
@@ -187,7 +187,7 @@
       "source_repository": "https://github.com/vortexpjeff/dognet",
       "source_tag": "dognet-research-0.1.0-perch2",
       "license": "CC BY-NC-SA 4.0",
-      "release_kind": "offline_research_prototype_not_deployed",
+      "release_kind": "public_noncommercial_active_field_probe",
       "status": "Active noncommercial research field probe since 2026-12-28; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
       "model_family_key": "dognet",
       "hub_repository": "TheVortexProject/dognet-research-0.1.0-perch2",
@@ -215,13 +215,13 @@
     {
       "release_id": "ducknet-research-0.1.0-perch2",
       "model_family": "DuckNet",
-      "runtime_slug": "ducknet-research-candidate",
+      "runtime_slug": "ducknet-0.1.0-field-probe",
       "bundle_id": "d1accae9b5d739c3c39c0e15682fb533689c05e4586e1a0cb46bae669b6da0db",
       "class_name": "duck_vocalization_present",
       "research_thresholds": {
         "duck_vocalization_present": 0.63
       },
-      "field_review_threshold": null,
+      "field_review_threshold": 0.7,
       "samples": 2994,
       "source_artifact_sha256": "aa5b176e46f7a78edd50ed51e91987acd9858e5c787fb83311d051b1eb0c6568",
       "logical_dataset_hash": "754a59a27ad847afd2c711e3ae130f2816a347afe3ed2e20bb7fec28db4b8f8e",
@@ -229,7 +229,7 @@
       "source_repository": "https://github.com/vortexpjeff/ducknet",
       "source_tag": "ducknet-research-0.1.0-perch2",
       "license": "CC BY-NC-SA 4.0",
-      "release_kind": "offline_research_prototype_not_deployed",
+      "release_kind": "public_noncommercial_active_field_probe",
       "status": "Active noncommercial research field probe since 2026-12-28; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
       "model_family_key": "ducknet",
       "hub_repository": "TheVortexProject/ducknet-research-0.1.0-perch2",
@@ -247,12 +247,13 @@
           "intercept"
         ],
         "load_rule": "numpy.load(..., allow_pickle=False)",
-        "note": "Binary broad-head linear parameters only; offline research prototype, not a deployed field bundle."
+        "note": "Binary broad-head linear parameters; deployed field derivative ducknet-0.1.0-field-probe uses these same weights at threshold 0.70."
       },
       "summary_only_metric_labels": [],
       "deployment_status": "active_field_probe",
       "field_validation": "none",
-      "local_negative_status": "no_explicit_local_negatives"
+      "local_negative_status": "no_explicit_local_negatives",
+      "field_bundle_id": "733bfcd3576c754ab0319f49efd5937fdb4d1f25ea349f1dd1d1032fdc09cdf1"
     },
     {
       "release_id": "goatnet-research-0.1.0-perch2",
@@ -263,7 +264,7 @@
       "research_thresholds": {
         "goat_vocalization_present": 0.63
       },
-      "field_review_threshold": null,
+      "field_review_threshold": 0.63,
       "samples": 3617,
       "source_artifact_sha256": "334a55eee6f17bbbb8e5ed7c6a714c83ae87def9e15ae4e3e6e92b0232ba837f",
       "logical_dataset_hash": "1301217f2223142fa43601b53c7f0db285f5b23876b3e27dd349df64229f3523",
@@ -271,7 +272,7 @@
       "source_repository": "https://github.com/vortexpjeff/goatnet",
       "source_tag": "goatnet-research-0.1.0-perch2",
       "license": "CC BY-NC-SA 4.0",
-      "release_kind": "offline_research_prototype_not_deployed",
+      "release_kind": "public_noncommercial_active_field_probe",
       "status": "Active noncommercial research field probe since 2026-12-28; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
       "model_family_key": "goatnet",
       "hub_repository": "TheVortexProject/goatnet-research-0.1.0-perch2",
@@ -482,8 +483,8 @@
       "zenodo_record_url": "https://zenodo.org/records/25640415"
     }
   ],
-  "index_revision": 15,
-  "updated_at_utc": "2026-12-28T05:16:49Z",
+  "index_revision": 16,
+  "updated_at_utc": "2026-12-28T05:40:43Z",
   "shared_backbone_contract": {
     "name": "Google Perch 2.0 (Perch v2, TensorFlow 2 CPU release)",
     "checkpoint_identifier": "google/bird-vocalization-classifier/tensorFlow2/perch_v2_cpu/1",
