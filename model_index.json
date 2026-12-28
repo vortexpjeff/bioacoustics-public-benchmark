@@ -188,7 +188,7 @@
       "source_tag": "dognet-research-0.1.0-perch2",
       "license": "CC BY-NC-SA 4.0",
       "release_kind": "offline_research_prototype_not_deployed",
-      "status": "Offline research prototype; not deployed; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
+      "status": "Active noncommercial research field probe since 2026-12-28; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
       "model_family_key": "dognet",
       "hub_repository": "TheVortexProject/dognet-research-0.1.0-perch2",
       "release_summaries_dir": "release_summaries/dognet",
@@ -208,7 +208,7 @@
         "note": "Binary broad-head linear parameters only; offline research prototype, not a deployed field bundle."
       },
       "summary_only_metric_labels": [],
-      "deployment_status": "not_deployed",
+      "deployment_status": "active_field_probe",
       "field_validation": "none",
       "local_negative_status": "no_explicit_local_negatives"
     },
@@ -230,7 +230,7 @@
       "source_tag": "ducknet-research-0.1.0-perch2",
       "license": "CC BY-NC-SA 4.0",
       "release_kind": "offline_research_prototype_not_deployed",
-      "status": "Offline research prototype; not deployed; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
+      "status": "Active noncommercial research field probe since 2026-12-28; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
       "model_family_key": "ducknet",
       "hub_repository": "TheVortexProject/ducknet-research-0.1.0-perch2",
       "release_summaries_dir": "release_summaries/ducknet",
@@ -250,7 +250,7 @@
         "note": "Binary broad-head linear parameters only; offline research prototype, not a deployed field bundle."
       },
       "summary_only_metric_labels": [],
-      "deployment_status": "not_deployed",
+      "deployment_status": "active_field_probe",
       "field_validation": "none",
       "local_negative_status": "no_explicit_local_negatives"
     },
@@ -272,7 +272,7 @@
       "source_tag": "goatnet-research-0.1.0-perch2",
       "license": "CC BY-NC-SA 4.0",
       "release_kind": "offline_research_prototype_not_deployed",
-      "status": "Offline research prototype; not deployed; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
+      "status": "Active noncommercial research field probe since 2026-12-28; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
       "model_family_key": "goatnet",
       "hub_repository": "TheVortexProject/goatnet-research-0.1.0-perch2",
       "release_summaries_dir": "release_summaries/goatnet",
@@ -292,7 +292,7 @@
         "note": "Binary broad-head linear parameters only; offline research prototype, not a deployed field bundle."
       },
       "summary_only_metric_labels": [],
-      "deployment_status": "not_deployed",
+      "deployment_status": "active_field_probe",
       "field_validation": "none",
       "local_negative_status": "no_explicit_local_negatives"
     },
@@ -482,8 +482,8 @@
       "zenodo_record_url": "https://zenodo.org/records/25640415"
     }
   ],
-  "index_revision": 14,
-  "updated_at_utc": "2026-12-25T23:24:32Z",
+  "index_revision": 15,
+  "updated_at_utc": "2026-12-28T05:16:49Z",
   "shared_backbone_contract": {
     "name": "Google Perch 2.0 (Perch v2, TensorFlow 2 CPU release)",
     "checkpoint_identifier": "google/bird-vocalization-classifier/tensorFlow2/perch_v2_cpu/1",
