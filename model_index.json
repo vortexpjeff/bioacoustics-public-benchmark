@@ -187,8 +187,8 @@
       "source_repository": "https://github.com/vortexpjeff/dognet",
       "source_tag": "dognet-research-0.1.0-perch2",
       "license": "CC BY-NC-SA 4.0",
-      "release_kind": "public_noncommercial_active_field_probe",
-      "status": "Active noncommercial research field probe since 2026-12-28; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
+      "release_kind": "public_noncommercial_research_prototype_not_deployed",
+      "status": "Withdrawn from field after a 2026-12-28 field probe trial; not currently deployed; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
       "model_family_key": "dognet",
       "hub_repository": "TheVortexProject/dognet-research-0.1.0-perch2",
       "release_summaries_dir": "release_summaries/dognet",
@@ -205,17 +205,24 @@
           "intercept"
         ],
         "load_rule": "numpy.load(..., allow_pickle=False)",
-        "note": "Binary broad-head linear parameters only; offline research prototype, not a deployed field bundle."
+        "note": "Binary broad-head linear parameters; research prototype not currently deployed (2026-12-28 field probe trial withdrawn)."
       },
       "summary_only_metric_labels": [],
-      "deployment_status": "active_field_probe",
+      "deployment_status": "withdrawn_field_probe_not_deployed",
       "field_validation": "none",
-      "local_negative_status": "no_explicit_local_negatives"
+      "local_negative_status": "no_explicit_local_negatives",
+      "field_probe_trial": {
+        "status": "withdrawn",
+        "date": "2026-12-28",
+        "runtime_slug": "dognet-research-candidate",
+        "field_review_threshold": 0.57,
+        "result": "unsatisfactory field precision; removed from live listener"
+      }
     },
     {
       "release_id": "ducknet-research-0.1.0-perch2",
       "model_family": "DuckNet",
-      "runtime_slug": "ducknet-0.1.0-field-probe",
+      "runtime_slug": "ducknet-research-candidate",
       "bundle_id": "d1accae9b5d739c3c39c0e15682fb533689c05e4586e1a0cb46bae669b6da0db",
       "class_name": "duck_vocalization_present",
       "research_thresholds": {
@@ -229,8 +236,8 @@
       "source_repository": "https://github.com/vortexpjeff/ducknet",
       "source_tag": "ducknet-research-0.1.0-perch2",
       "license": "CC BY-NC-SA 4.0",
-      "release_kind": "public_noncommercial_active_field_probe",
-      "status": "Active noncommercial research field probe since 2026-12-28; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
+      "release_kind": "public_noncommercial_research_prototype_not_deployed",
+      "status": "Withdrawn from field after a 2026-12-28 field probe trial; not currently deployed; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
       "model_family_key": "ducknet",
       "hub_repository": "TheVortexProject/ducknet-research-0.1.0-perch2",
       "release_summaries_dir": "release_summaries/ducknet",
@@ -247,13 +254,20 @@
           "intercept"
         ],
         "load_rule": "numpy.load(..., allow_pickle=False)",
-        "note": "Binary broad-head linear parameters; deployed field derivative ducknet-0.1.0-field-probe uses these same weights at threshold 0.70."
+        "note": "Binary broad-head linear parameters; research prototype not currently deployed (2026-12-28 field probe trial withdrawn)."
       },
       "summary_only_metric_labels": [],
-      "deployment_status": "active_field_probe",
+      "deployment_status": "withdrawn_field_probe_not_deployed",
       "field_validation": "none",
       "local_negative_status": "no_explicit_local_negatives",
-      "field_bundle_id": "733bfcd3576c754ab0319f49efd5937fdb4d1f25ea349f1dd1d1032fdc09cdf1"
+      "field_bundle_id": "733bfcd3576c754ab0319f49efd5937fdb4d1f25ea349f1dd1d1032fdc09cdf1",
+      "field_probe_trial": {
+        "status": "withdrawn",
+        "date": "2026-12-28",
+        "runtime_slug": "ducknet-0.1.0-field-probe",
+        "field_review_threshold": 0.7,
+        "result": "unsatisfactory field precision; removed from live listener"
+      }
     },
     {
       "release_id": "goatnet-research-0.1.0-perch2",
@@ -272,8 +286,8 @@
       "source_repository": "https://github.com/vortexpjeff/goatnet",
       "source_tag": "goatnet-research-0.1.0-perch2",
       "license": "CC BY-NC-SA 4.0",
-      "release_kind": "public_noncommercial_active_field_probe",
-      "status": "Active noncommercial research field probe since 2026-12-28; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
+      "release_kind": "public_noncommercial_research_prototype_not_deployed",
+      "status": "Withdrawn from field after a 2026-12-28 field probe trial; not currently deployed; not field-validated; no explicit local negatives; local specificity unmeasured; research threshold selected on validation only, not calibrated.",
       "model_family_key": "goatnet",
       "hub_repository": "TheVortexProject/goatnet-research-0.1.0-perch2",
       "release_summaries_dir": "release_summaries/goatnet",
@@ -290,12 +304,19 @@
           "intercept"
         ],
         "load_rule": "numpy.load(..., allow_pickle=False)",
-        "note": "Binary broad-head linear parameters only; offline research prototype, not a deployed field bundle."
+        "note": "Binary broad-head linear parameters; research prototype not currently deployed (2026-12-28 field probe trial withdrawn)."
       },
       "summary_only_metric_labels": [],
-      "deployment_status": "active_field_probe",
+      "deployment_status": "withdrawn_field_probe_not_deployed",
       "field_validation": "none",
-      "local_negative_status": "no_explicit_local_negatives"
+      "local_negative_status": "no_explicit_local_negatives",
+      "field_probe_trial": {
+        "status": "withdrawn",
+        "date": "2026-12-28",
+        "runtime_slug": "goatnet-research-candidate",
+        "field_review_threshold": 0.63,
+        "result": "unsatisfactory field precision; removed from live listener"
+      }
     },
     {
       "release_id": "pignet-research-0.4.0-perch2",
@@ -483,8 +504,8 @@
       "zenodo_record_url": "https://zenodo.org/records/25640415"
     }
   ],
-  "index_revision": 16,
-  "updated_at_utc": "2026-12-28T05:40:43Z",
+  "index_revision": 17,
+  "updated_at_utc": "2026-12-28T17:09:36Z",
   "shared_backbone_contract": {
     "name": "Google Perch 2.0 (Perch v2, TensorFlow 2 CPU release)",
     "checkpoint_identifier": "google/bird-vocalization-classifier/tensorFlow2/perch_v2_cpu/1",
